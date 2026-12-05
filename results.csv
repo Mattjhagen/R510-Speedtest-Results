@@ -85,3 +85,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-05T08:34:42.769316Z,r510,124.676,26.179,16.563,73028,Cúcuta,R&C SAS,"Cúcuta, CO",,http://www.speedtest.net/result/19989862404.png
 2026-12-05T08:39:42.833159Z,r510,127.629,31.850,15.278,73028,Cúcuta,R&C SAS,"Cúcuta, CO",,http://www.speedtest.net/result/19989873819.png
 2026-12-05T08:44:42.749156Z,r510,125.032,29.667,14.501,73028,Cúcuta,R&C SAS,"Cúcuta, CO",,http://www.speedtest.net/result/19989885503.png
+2026-12-05T08:49:43.311329Z,r510,124.64,22.826,12.746,73028,Cúcuta,R&C SAS,"Cúcuta, CO",,http://www.speedtest.net/result/19989896840.png
