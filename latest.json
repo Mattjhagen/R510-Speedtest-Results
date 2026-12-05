@@ -1,7 +1,7 @@
 {
-  "download": 90653184.58108006,
-  "upload": 5714334.4854673855,
-  "ping": 38.048,
+  "download": 69249069.36830468,
+  "upload": 16163409.048734374,
+  "ping": 38.028,
   "server": {
     "url": "http://ewr-csq2-ookla-1.99.network:8080/speedtest/upload.php",
     "lat": "40.7128",
@@ -13,12 +13,12 @@
     "id": "72164",
     "host": "ewr-csq2-ookla-1.99.network:8080",
     "d": 1839.012047505879,
-    "latency": 38.048
+    "latency": 38.028
   },
-  "timestamp": "2026-12-05T13:39:12.923341Z",
+  "timestamp": "2026-12-05T13:44:12.997927Z",
   "bytes_sent": 3407872,
-  "bytes_received": 117728778,
-  "share": "http://www.speedtest.net/result/19990691993.png",
+  "bytes_received": 86706047,
+  "share": "http://www.speedtest.net/result/19990708359.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T13:39:30Z",
+  "recorded_at": "2026-12-05T13:44:27Z",
   "host": "r510"
 }
