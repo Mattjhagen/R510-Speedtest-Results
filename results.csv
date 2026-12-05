@@ -99,3 +99,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-05T09:44:42.791861Z,r510,1800000.0,95.045,15.555,57112,"Ashburn, VA",Clouvider Limited,"Ashburn, VA, US",,http://www.speedtest.net/result/19990027628.png
 2026-12-05T09:49:43.185840Z,r510,1800000.0,69.511,16.141,57112,"Ashburn, VA",Clouvider Limited,"Ashburn, VA, US",,http://www.speedtest.net/result/19990040146.png
 2026-12-05T09:54:42.665490Z,r510,1800000.0,70.539,14.486,57112,"Ashburn, VA",Clouvider Limited,"Ashburn, VA, US",,http://www.speedtest.net/result/19990052378.png
+2026-12-05T09:59:12.633896Z,r510,46.983,68.037,16.391,57112,"Ashburn, VA",Clouvider Limited,"Ashburn, VA, US",,http://www.speedtest.net/result/19990063523.png
