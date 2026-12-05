@@ -1,24 +1,24 @@
 {
-  "download": 1872804.3439072384,
-  "upload": 1306873.7629877676,
-  "ping": 222.341,
+  "download": 1472498.6991675277,
+  "upload": 2806055.5544609334,
+  "ping": 236.368,
   "server": {
-    "url": "http://ooklaserver01.nipbr.com.br:8080/speedtest/upload.php",
-    "lat": "-23.0250",
-    "lon": "-45.5639",
-    "name": "Taubat\u00e9",
+    "url": "http://test.vitortelecom.com.br:8080/speedtest/upload.php",
+    "lat": "-23.6201",
+    "lon": "-45.4121",
+    "name": "Caraguatatuba",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "NipBr Telecom",
-    "id": "56792",
-    "host": "ooklaserver01.nipbr.com.br:8080",
-    "d": 8833.25371156068,
-    "latency": 222.341
+    "sponsor": "Seja Fibra Internet",
+    "id": "59198",
+    "host": "test.vitortelecom.com.br:8080",
+    "d": 8895.845473312267,
+    "latency": 236.368
   },
-  "timestamp": "2026-12-05T00:54:16.420818+00:00Z",
-  "bytes_sent": 3235840,
-  "bytes_received": 2521708,
-  "share": "http://www.speedtest.net/result/19988995422.png",
+  "timestamp": "2026-12-05T00:59:15.014377+00:00Z",
+  "bytes_sent": 4841472,
+  "bytes_received": 2468580,
+  "share": "http://www.speedtest.net/result/19989004844.png",
   "client": {
     "ip": "68.106.211.95",
     "lat": "41.2442",
@@ -31,6 +31,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T00:55:00Z",
+  "recorded_at": "2026-12-05T01:00:31Z",
   "host": "Mattys-MacBook-Air-683"
 }
