@@ -22,3 +22,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-05T03:01:52.318697Z,r510,160.017,11.892,11.393,8412,Lorena,Velloznet,"Lorena, BR",,http://www.speedtest.net/result/19989213850.png
 2026-12-05T03:06:52.493819Z,r510,167.214,30.778,7.064,65552,Ubatuba,LITORAL NET,"Ubatuba, BR",,http://www.speedtest.net/result/19989222387.png
 2026-12-05T03:29:42.888659Z,r510,161.262,67.158,11.859,8412,Lorena,Velloznet,"Lorena, BR",,http://www.speedtest.net/result/19989261485.png
+2026-12-05T03:34:43.036016Z,r510,166.189,12.457,13.175,73836,Ubatuba,Trixnet,"Ubatuba, BR",,http://www.speedtest.net/result/19989270027.png

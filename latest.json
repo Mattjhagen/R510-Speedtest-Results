@@ -1,24 +1,24 @@
 {
-  "download": 67158300.29377383,
-  "upload": 11858674.823282247,
-  "ping": 161.262,
+  "download": 12456891.283310201,
+  "upload": 13175238.541353712,
+  "ping": 166.189,
   "server": {
-    "url": "http://speed1.velloznet.com.br:8080/speedtest/upload.php",
-    "lat": "-22.7308",
-    "lon": "-45.1247",
-    "name": "Lorena",
+    "url": "http://speedtest02.trixnet.com.br:8080/speedtest/upload.php",
+    "lat": "-23.4338",
+    "lon": "-45.0859",
+    "name": "Ubatuba",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "Velloznet",
-    "id": "8412",
-    "host": "speed1.velloznet.com.br:8080",
-    "d": 8833.468065787298,
-    "latency": 161.262
+    "sponsor": "Trixnet",
+    "id": "73836",
+    "host": "speedtest02.trixnet.com.br:8080",
+    "d": 8898.784347723338,
+    "latency": 166.189
   },
-  "timestamp": "2026-12-05T03:29:42.888659Z",
-  "bytes_sent": 15007744,
-  "bytes_received": 84271056,
-  "share": "http://www.speedtest.net/result/19989261485.png",
+  "timestamp": "2026-12-05T03:34:43.036016Z",
+  "bytes_sent": 16588800,
+  "bytes_received": 15808180,
+  "share": "http://www.speedtest.net/result/19989270027.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T03:30:09Z",
+  "recorded_at": "2026-12-05T03:35:09Z",
   "host": "r510"
 }
