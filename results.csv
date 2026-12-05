@@ -45,3 +45,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-05T05:14:43.403403Z,r510,33.753,105.930,23.849,73659,"Byron Center, MI","Interconnecx, LLC","Byron Center, MI, US",,http://www.speedtest.net/result/19989452176.png
 2026-12-05T05:19:42.953045Z,r510,30.327,105.301,23.582,77065,"Grand Rapids, MI",EdgeFox Studios,"Grand Rapids, MI, US",,http://www.speedtest.net/result/19989461485.png
 2026-12-05T05:24:43.078194Z,r510,29.769,106.352,22.100,77065,"Grand Rapids, MI",EdgeFox Studios,"Grand Rapids, MI, US",,http://www.speedtest.net/result/19989470898.png
+2026-12-05T05:29:43.254290Z,r510,30.785,104.721,23.585,77065,"Grand Rapids, MI",EdgeFox Studios,"Grand Rapids, MI, US",,http://www.speedtest.net/result/19989480728.png
