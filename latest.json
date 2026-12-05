@@ -1,7 +1,7 @@
 {
-  "download": 93927401.84440382,
-  "upload": 22990725.184470456,
-  "ping": 50.83,
+  "download": 83130953.91805758,
+  "upload": 21575807.310103275,
+  "ping": 49.571,
   "server": {
     "url": "http://stkanata.rogers.com:8080/speedtest/upload.php",
     "lat": "45.3088",
@@ -13,12 +13,12 @@
     "id": "47539",
     "host": "stkanata.rogers.com:8080",
     "d": 1680.8076657089505,
-    "latency": 50.83
+    "latency": 49.571
   },
-  "timestamp": "2026-12-05T21:14:13.106283Z",
-  "bytes_sent": 29417472,
-  "bytes_received": 117552528,
-  "share": "http://www.speedtest.net/result/19992115397.png",
+  "timestamp": "2026-12-05T21:19:13.429619Z",
+  "bytes_sent": 27009024,
+  "bytes_received": 104100122,
+  "share": "http://www.speedtest.net/result/19992128477.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T21:14:36Z",
+  "recorded_at": "2026-12-05T21:19:36Z",
   "host": "r510"
 }
