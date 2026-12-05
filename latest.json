@@ -1,24 +1,24 @@
 {
-  "download": 30778040.089022603,
-  "upload": 7063525.358632955,
-  "ping": 167.214,
+  "download": 67158300.29377383,
+  "upload": 11858674.823282247,
+  "ping": 161.262,
   "server": {
-    "url": "http://teste10ge-ubt.litoral.net.br:8080/speedtest/upload.php",
-    "lat": "-23.6201",
-    "lon": "-45.4121",
-    "name": "Ubatuba",
+    "url": "http://speed1.velloznet.com.br:8080/speedtest/upload.php",
+    "lat": "-22.7308",
+    "lon": "-45.1247",
+    "name": "Lorena",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "LITORAL NET",
-    "id": "65552",
-    "host": "teste10ge-ubt.litoral.net.br:8080",
-    "d": 8895.845473312267,
-    "latency": 167.214
+    "sponsor": "Velloznet",
+    "id": "8412",
+    "host": "speed1.velloznet.com.br:8080",
+    "d": 8833.468065787298,
+    "latency": 161.262
   },
-  "timestamp": "2026-12-05T03:06:52.493819Z",
-  "bytes_sent": 8912896,
-  "bytes_received": 38803752,
-  "share": "http://www.speedtest.net/result/19989222387.png",
+  "timestamp": "2026-12-05T03:29:42.888659Z",
+  "bytes_sent": 15007744,
+  "bytes_received": 84271056,
+  "share": "http://www.speedtest.net/result/19989261485.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T03:07:19Z",
+  "recorded_at": "2026-12-05T03:30:09Z",
   "host": "r510"
 }
