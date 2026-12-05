@@ -1,24 +1,24 @@
 {
-  "download": 86663151.1090762,
-  "upload": 17481731.44218452,
-  "ping": 50.278,
+  "download": 94016238.08442575,
+  "upload": 17597030.435682774,
+  "ping": 52.683,
   "server": {
-    "url": "http://stkanata.rogers.com:8080/speedtest/upload.php",
-    "lat": "45.3088",
-    "lon": "-75.8987",
-    "name": "Kanata, ON",
+    "url": "http://stgatineauwireless.rogers.com:8080/speedtest/upload.php",
+    "lat": "45.4765",
+    "lon": "-75.7013",
+    "name": "Gatineau, QC",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "Rogers",
-    "id": "47539",
-    "host": "stkanata.rogers.com:8080",
-    "d": 1680.8076657089505,
-    "latency": 50.278
+    "sponsor": "Rogers Wireless",
+    "id": "46427",
+    "host": "stgatineauwireless.rogers.com:8080",
+    "d": 1698.85834001872,
+    "latency": 52.683
   },
-  "timestamp": "2026-12-05T21:34:12.759816Z",
-  "bytes_sent": 21946368,
-  "bytes_received": 108441294,
-  "share": "http://www.speedtest.net/result/19992165380.png",
+  "timestamp": "2026-12-05T21:39:12.876714Z",
+  "bytes_sent": 22216704,
+  "bytes_received": 117690474,
+  "share": "http://www.speedtest.net/result/19992177122.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T21:34:35Z",
+  "recorded_at": "2026-12-05T21:39:35Z",
   "host": "r510"
 }
