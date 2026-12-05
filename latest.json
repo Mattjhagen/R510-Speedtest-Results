@@ -1,24 +1,24 @@
 {
-  "download": 93284348.91709338,
-  "upload": 23099434.052721713,
-  "ping": 29.794,
+  "download": 31401362.286435187,
+  "upload": 12370280.238556068,
+  "ping": 127.395,
   "server": {
-    "url": "http://speedtest.edgefox.net:8080/speedtest/upload.php",
-    "lat": "42.9634",
-    "lon": "-85.6681",
-    "name": "Grand Rapids, MI",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "EdgeFox Studios",
-    "id": "77065",
-    "host": "speedtest.edgefox.net:8080",
-    "d": 869.7090773172894,
-    "latency": 29.794
+    "url": "http://speedtest.ryc-sas.com:8080/speedtest/upload.php",
+    "lat": "7.8891",
+    "lon": "-72.4967",
+    "name": "C\u00facuta",
+    "country": "Colombia",
+    "cc": "CO",
+    "sponsor": "R&C SAS",
+    "id": "73028",
+    "host": "speedtest.ryc-sas.com:8080",
+    "d": 4371.403382648341,
+    "latency": 127.395
   },
-  "timestamp": "2026-12-05T06:34:42.641131Z",
-  "bytes_sent": 29868032,
-  "bytes_received": 116759128,
-  "share": "http://www.speedtest.net/result/19989605938.png",
+  "timestamp": "2026-12-05T06:39:43.256707Z",
+  "bytes_sent": 15605760,
+  "bytes_received": 39611956,
+  "share": "http://www.speedtest.net/result/19989615863.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T06:35:05Z",
+  "recorded_at": "2026-12-05T06:40:08Z",
   "host": "r510"
 }
