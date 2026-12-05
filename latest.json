@@ -1,24 +1,24 @@
 {
-  "download": 12456891.283310201,
-  "upload": 13175238.541353712,
-  "ping": 166.189,
+  "download": 104661245.2042977,
+  "upload": 23386717.961253453,
+  "ping": 38.79,
   "server": {
-    "url": "http://speedtest02.trixnet.com.br:8080/speedtest/upload.php",
-    "lat": "-23.4338",
-    "lon": "-45.0859",
-    "name": "Ubatuba",
-    "country": "Brazil",
-    "cc": "BR",
-    "sponsor": "Trixnet",
-    "id": "73836",
-    "host": "speedtest02.trixnet.com.br:8080",
-    "d": 8898.784347723338,
-    "latency": 166.189
+    "url": "http://speedtest.edgefox.net:8080/speedtest/upload.php",
+    "lat": "42.9634",
+    "lon": "-85.6681",
+    "name": "Grand Rapids, MI",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "EdgeFox Studios",
+    "id": "77065",
+    "host": "speedtest.edgefox.net:8080",
+    "d": 869.7090773172894,
+    "latency": 38.79
   },
-  "timestamp": "2026-12-05T03:34:43.036016Z",
-  "bytes_sent": 16588800,
-  "bytes_received": 15808180,
-  "share": "http://www.speedtest.net/result/19989270027.png",
+  "timestamp": "2026-12-05T03:39:43.073018Z",
+  "bytes_sent": 29384704,
+  "bytes_received": 131154202,
+  "share": "http://www.speedtest.net/result/19989278491.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T03:35:09Z",
+  "recorded_at": "2026-12-05T03:40:05Z",
   "host": "r510"
 }
