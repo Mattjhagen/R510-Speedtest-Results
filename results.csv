@@ -157,3 +157,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-05T14:34:12.739221Z,r510,37.56,94.316,16.963,72164,"New York, NY",x99.cloud,"New York, NY, US",,http://www.speedtest.net/result/19990875727.png
 2026-12-05T14:39:13.168203Z,r510,37.516,93.096,16.525,72164,"New York, NY",x99.cloud,"New York, NY, US",,http://www.speedtest.net/result/19990892805.png
 2026-12-05T14:44:12.561565Z,r510,36.808,88.447,17.768,72164,"New York, NY",x99.cloud,"New York, NY, US",,http://www.speedtest.net/result/19990910170.png
+2026-12-05T14:49:12.869201Z,r510,37.097,97.264,16.987,72164,"New York, NY",x99.cloud,"New York, NY, US",,http://www.speedtest.net/result/19990927112.png
