@@ -1,24 +1,24 @@
 {
-  "download": 71332334.4813218,
-  "upload": 17141910.20219161,
-  "ping": 43.699,
+  "download": 92071217.63443075,
+  "upload": 16823620.33685484,
+  "ping": 37.643,
   "server": {
-    "url": "http://ash.speedtest.clouvider.net:8080/speedtest/upload.php",
-    "lat": "39.0516",
-    "lon": "-77.4832",
-    "name": "Ashburn, VA",
+    "url": "http://ewr-csq2-ookla-1.99.network:8080/speedtest/upload.php",
+    "lat": "40.7128",
+    "lon": "-74.0060",
+    "name": "New York, NY",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Clouvider Limited",
-    "id": "57112",
-    "host": "ash.speedtest.clouvider.net:8080",
-    "d": 1586.1399766794157,
-    "latency": 43.699
+    "sponsor": "x99.cloud",
+    "id": "72164",
+    "host": "ewr-csq2-ookla-1.99.network:8080",
+    "d": 1839.012047505879,
+    "latency": 37.643
   },
-  "timestamp": "2026-12-05T12:34:12.675149Z",
-  "bytes_sent": 3358720,
-  "bytes_received": 89334536,
-  "share": "http://www.speedtest.net/result/19990487391.png",
+  "timestamp": "2026-12-05T12:39:12.920714Z",
+  "bytes_sent": 3440640,
+  "bytes_received": 115388934,
+  "share": "http://www.speedtest.net/result/19990502621.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T12:34:26Z",
+  "recorded_at": "2026-12-05T12:39:27Z",
   "host": "r510"
 }
