@@ -95,3 +95,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-05T09:24:43.161585Z,r510,124.474,24.006,13.928,73028,Cúcuta,R&C SAS,"Cúcuta, CO",,http://www.speedtest.net/result/19989979106.png
 2026-12-05T09:29:43.300492Z,r510,124.305,21.472,13.641,73028,Cúcuta,R&C SAS,"Cúcuta, CO",,http://www.speedtest.net/result/19989990950.png
 2026-12-05T09:34:43.225612Z,r510,124.365,23.715,12.812,73028,Cúcuta,R&C SAS,"Cúcuta, CO",,http://www.speedtest.net/result/19990003087.png
+2026-12-05T09:39:43.468591Z,r510,1800000.0,84.912,16.988,57112,"Ashburn, VA",Clouvider Limited,"Ashburn, VA, US",,http://www.speedtest.net/result/19990014791.png
