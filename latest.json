@@ -1,7 +1,7 @@
 {
-  "download": 106841008.0147987,
-  "upload": 23902331.29033613,
-  "ping": 33.821,
+  "download": 99673614.95551197,
+  "upload": 23569307.669671543,
+  "ping": 33.885,
   "server": {
     "url": "http://sttoronto.rogers.com:8080/speedtest/upload.php",
     "lat": "43.6481",
@@ -13,12 +13,12 @@
     "id": "46143",
     "host": "sttoronto.rogers.com:8080",
     "d": 1382.0142405219935,
-    "latency": 33.821
+    "latency": 33.885
   },
-  "timestamp": "2026-12-05T17:49:12.689679Z",
-  "bytes_sent": 30023680,
-  "bytes_received": 133895568,
-  "share": "http://www.speedtest.net/result/19991533374.png",
+  "timestamp": "2026-12-05T17:54:12.754164Z",
+  "bytes_sent": 29827072,
+  "bytes_received": 124784922,
+  "share": "http://www.speedtest.net/result/19991548658.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T17:49:35Z",
+  "recorded_at": "2026-12-05T17:54:35Z",
   "host": "r510"
 }
