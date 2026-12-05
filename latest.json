@@ -1,24 +1,24 @@
 {
-  "download": 2685552.2956065545,
-  "upload": 9080101.783695513,
-  "ping": 171.07,
+  "download": 3423067.4822554938,
+  "upload": 7774071.496858146,
+  "ping": 249.761,
   "server": {
-    "url": "http://teste10ge-ubt.litoral.net.br:8080/speedtest/upload.php",
-    "lat": "-23.6201",
-    "lon": "-45.4121",
+    "url": "http://speedtest02.trixnet.com.br:8080/speedtest/upload.php",
+    "lat": "-23.4338",
+    "lon": "-45.0859",
     "name": "Ubatuba",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "LITORAL NET",
-    "id": "65552",
-    "host": "teste10ge-ubt.litoral.net.br:8080",
-    "d": 8895.845473312267,
-    "latency": 171.07
+    "sponsor": "Trixnet",
+    "id": "73836",
+    "host": "speedtest02.trixnet.com.br:8080",
+    "d": 8898.784347723338,
+    "latency": 249.761
   },
-  "timestamp": "2026-12-05T01:44:14.756673+00:00Z",
-  "bytes_sent": 13869056,
-  "bytes_received": 3511944,
-  "share": "http://www.speedtest.net/result/19989079614.png",
+  "timestamp": "2026-12-05T01:49:15.220685+00:00Z",
+  "bytes_sent": 10379264,
+  "bytes_received": 4621648,
+  "share": "http://www.speedtest.net/result/19989088479.png",
   "client": {
     "ip": "68.106.211.95",
     "lat": "41.2442",
@@ -31,6 +31,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T01:44:48Z",
+  "recorded_at": "2026-12-05T01:50:08Z",
   "host": "Mattys-MacBook-Air-683"
 }
