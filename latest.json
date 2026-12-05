@@ -1,24 +1,24 @@
 {
-  "download": 1472498.6991675277,
-  "upload": 2806055.5544609334,
-  "ping": 236.368,
+  "download": 1645455.521549179,
+  "upload": 6073449.105324417,
+  "ping": 168.09,
   "server": {
-    "url": "http://test.vitortelecom.com.br:8080/speedtest/upload.php",
+    "url": "http://teste10ge-ubt.litoral.net.br:8080/speedtest/upload.php",
     "lat": "-23.6201",
     "lon": "-45.4121",
-    "name": "Caraguatatuba",
+    "name": "Ubatuba",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "Seja Fibra Internet",
-    "id": "59198",
-    "host": "test.vitortelecom.com.br:8080",
+    "sponsor": "LITORAL NET",
+    "id": "65552",
+    "host": "teste10ge-ubt.litoral.net.br:8080",
     "d": 8895.845473312267,
-    "latency": 236.368
+    "latency": 168.09
   },
-  "timestamp": "2026-12-05T00:59:15.014377+00:00Z",
-  "bytes_sent": 4841472,
-  "bytes_received": 2468580,
-  "share": "http://www.speedtest.net/result/19989004844.png",
+  "timestamp": "2026-12-05T01:04:15.149520+00:00Z",
+  "bytes_sent": 8159232,
+  "bytes_received": 2740160,
+  "share": "http://www.speedtest.net/result/19989012266.png",
   "client": {
     "ip": "68.106.211.95",
     "lat": "41.2442",
@@ -31,6 +31,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T01:00:31Z",
+  "recorded_at": "2026-12-05T01:04:46Z",
   "host": "Mattys-MacBook-Air-683"
 }
