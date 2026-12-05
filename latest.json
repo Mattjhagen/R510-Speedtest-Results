@@ -1,7 +1,7 @@
 {
-  "download": 3509403.79336544,
-  "upload": 7181939.748808604,
-  "ping": 186.367,
+  "download": 2685552.2956065545,
+  "upload": 9080101.783695513,
+  "ping": 171.07,
   "server": {
     "url": "http://teste10ge-ubt.litoral.net.br:8080/speedtest/upload.php",
     "lat": "-23.6201",
@@ -13,12 +13,12 @@
     "id": "65552",
     "host": "teste10ge-ubt.litoral.net.br:8080",
     "d": 8895.845473312267,
-    "latency": 186.367
+    "latency": 171.07
   },
-  "timestamp": "2026-12-05T01:39:14.742616+00:00Z",
-  "bytes_sent": 9084928,
-  "bytes_received": 4812424,
-  "share": "http://www.speedtest.net/result/19989070708.png",
+  "timestamp": "2026-12-05T01:44:14.756673+00:00Z",
+  "bytes_sent": 13869056,
+  "bytes_received": 3511944,
+  "share": "http://www.speedtest.net/result/19989079614.png",
   "client": {
     "ip": "68.106.211.95",
     "lat": "41.2442",
@@ -31,6 +31,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T01:39:42Z",
+  "recorded_at": "2026-12-05T01:44:48Z",
   "host": "Mattys-MacBook-Air-683"
 }
