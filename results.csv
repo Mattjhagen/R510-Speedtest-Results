@@ -80,3 +80,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-05T08:09:43.072715Z,r510,125.128,17.869,14.347,73028,Cúcuta,R&C SAS,"Cúcuta, CO",,http://www.speedtest.net/result/19989806322.png
 2026-12-05T08:14:42.514173Z,r510,124.279,27.920,13.355,73028,Cúcuta,R&C SAS,"Cúcuta, CO",,http://www.speedtest.net/result/19989817929.png
 2026-12-05T08:19:42.498299Z,r510,123.943,78.986,12.759,72480,Aguachica,Start Codex SAS,"Aguachica, CO",,http://www.speedtest.net/result/19989828939.png
+2026-12-05T08:24:43.730095Z,r510,121.935,72.866,11.441,72480,Aguachica,Start Codex SAS,"Aguachica, CO",,http://www.speedtest.net/result/19989840086.png
