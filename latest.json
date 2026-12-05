@@ -1,7 +1,7 @@
 {
-  "download": 17869146.405926142,
-  "upload": 14347379.99788095,
-  "ping": 125.128,
+  "download": 27919794.823074296,
+  "upload": 13354825.341478316,
+  "ping": 124.279,
   "server": {
     "url": "http://speedtest.ryc-sas.com:8080/speedtest/upload.php",
     "lat": "7.8891",
@@ -12,24 +12,24 @@
     "sponsor": "R&C SAS",
     "id": "73028",
     "host": "speedtest.ryc-sas.com:8080",
-    "d": 12413.057127088448,
-    "latency": 125.128
+    "d": 4371.403382648341,
+    "latency": 124.279
   },
-  "timestamp": "2026-12-05T08:09:43.072715Z",
-  "bytes_sent": 18096128,
-  "bytes_received": 22466032,
-  "share": "http://www.speedtest.net/result/19989806322.png",
+  "timestamp": "2026-12-05T08:14:42.514173Z",
+  "bytes_sent": 16859136,
+  "bytes_received": 35225072,
+  "share": "http://www.speedtest.net/result/19989817929.png",
   "client": {
-    "lat": "35.698",
-    "lon": "51.4115",
-    "isp": "Aria Shatel Company",
+    "lat": "41.2442",
+    "lon": "-95.9599",
+    "isp": "Cox Communications",
     "isprating": "3.7",
     "rating": "0",
     "ispdlavg": "0",
     "ispulavg": "0",
     "loggedin": "0",
-    "country": "IR"
+    "country": "US"
   },
-  "recorded_at": "2026-12-05T08:10:08Z",
+  "recorded_at": "2026-12-05T08:15:07Z",
   "host": "r510"
 }
