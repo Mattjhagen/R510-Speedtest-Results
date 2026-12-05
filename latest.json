@@ -1,24 +1,24 @@
 {
-  "download": 91467562.4056358,
-  "upload": 23136338.858162425,
-  "ping": 33.588,
+  "download": 106493559.15764736,
+  "upload": 23593367.360776905,
+  "ping": 33.606,
   "server": {
-    "url": "http://speedtest.edgefox.net:8080/speedtest/upload.php",
-    "lat": "42.9634",
-    "lon": "-85.6681",
-    "name": "Grand Rapids, MI",
+    "url": "http://speedtest.grr1-mi.incx.net:8080/speedtest/upload.php",
+    "lat": "42.8123",
+    "lon": "-85.7228",
+    "name": "Byron Center, MI",
     "country": "United States",
     "cc": "US",
-    "sponsor": "EdgeFox Studios",
-    "id": "77065",
-    "host": "speedtest.edgefox.net:8080",
-    "d": 869.7090773172894,
-    "latency": 33.588
+    "sponsor": "Interconnecx, LLC",
+    "id": "73659",
+    "host": "speedtest.grr1-mi.incx.net:8080",
+    "d": 862.7637816803169,
+    "latency": 33.606
   },
-  "timestamp": "2026-12-05T05:54:42.640575Z",
-  "bytes_sent": 29687808,
-  "bytes_received": 114491262,
-  "share": "http://www.speedtest.net/result/19989527904.png",
+  "timestamp": "2026-12-05T05:59:43.223705Z",
+  "bytes_sent": 29671424,
+  "bytes_received": 133294362,
+  "share": "http://www.speedtest.net/result/19989537347.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T05:55:05Z",
+  "recorded_at": "2026-12-05T06:00:05Z",
   "host": "r510"
 }
