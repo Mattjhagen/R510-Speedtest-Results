@@ -1,24 +1,24 @@
 {
-  "download": 1645455.521549179,
-  "upload": 6073449.105324417,
-  "ping": 168.09,
+  "download": 1742038.906982216,
+  "upload": 7765668.106432709,
+  "ping": 170.391,
   "server": {
-    "url": "http://teste10ge-ubt.litoral.net.br:8080/speedtest/upload.php",
-    "lat": "-23.6201",
-    "lon": "-45.4121",
-    "name": "Ubatuba",
+    "url": "http://speed1.velloznet.com.br:8080/speedtest/upload.php",
+    "lat": "-22.7308",
+    "lon": "-45.1247",
+    "name": "Lorena",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "LITORAL NET",
-    "id": "65552",
-    "host": "teste10ge-ubt.litoral.net.br:8080",
-    "d": 8895.845473312267,
-    "latency": 168.09
+    "sponsor": "Velloznet",
+    "id": "8412",
+    "host": "speed1.velloznet.com.br:8080",
+    "d": 8833.468065787298,
+    "latency": 170.391
   },
-  "timestamp": "2026-12-05T01:04:15.149520+00:00Z",
-  "bytes_sent": 8159232,
-  "bytes_received": 2740160,
-  "share": "http://www.speedtest.net/result/19989012266.png",
+  "timestamp": "2026-12-05T01:09:16.176968+00:00Z",
+  "bytes_sent": 9904128,
+  "bytes_received": 2467836,
+  "share": "http://www.speedtest.net/result/19989020762.png",
   "client": {
     "ip": "68.106.211.95",
     "lat": "41.2442",
@@ -31,6 +31,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T01:04:46Z",
+  "recorded_at": "2026-12-05T01:09:50Z",
   "host": "Mattys-MacBook-Air-683"
 }
