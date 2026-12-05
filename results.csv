@@ -263,3 +263,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-05T23:24:13.415752Z,r510,51.519,72.558,17.591,46427,"Gatineau, QC",Rogers Wireless,"Gatineau, QC, CA",,http://www.speedtest.net/result/19992390111.png
 2026-12-05T23:29:12.560148Z,r510,52.25,71.485,17.660,46427,"Gatineau, QC",Rogers Wireless,"Gatineau, QC, CA",,http://www.speedtest.net/result/19992398727.png
 2026-12-05T23:34:13.391490Z,r510,51.83,91.842,18.866,46427,"Gatineau, QC",Rogers Wireless,"Gatineau, QC, CA",,http://www.speedtest.net/result/19992407621.png
+2026-12-05T23:39:12.641812Z,r510,60.902,82.949,24.363,46427,"Gatineau, QC",Rogers Wireless,"Gatineau, QC, CA",,http://www.speedtest.net/result/19992416124.png
