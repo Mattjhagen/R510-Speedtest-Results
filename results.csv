@@ -7,3 +7,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-05T01:09:16.176968+00:00Z,Mattys-MacBook-Air-683,170.391,1.742,7.766,8412,Lorena,Velloznet,"Lorena, BR",68.106.211.95,http://www.speedtest.net/result/19989020762.png
 2026-12-05T01:14:15.366705+00:00Z,Mattys-MacBook-Air-683,177.566,1.164,7.107,73836,Ubatuba,Trixnet,"Ubatuba, BR",68.106.211.95,http://www.speedtest.net/result/19989030369.png
 2026-12-05T01:19:14.661679+00:00Z,Mattys-MacBook-Air-683,171.525,5.174,12.482,73836,Ubatuba,Trixnet,"Ubatuba, BR",68.106.211.95,http://www.speedtest.net/result/19989038027.png
+2026-12-05T01:24:14.671025+00:00Z,Mattys-MacBook-Air-683,167.43,6.039,8.355,65552,Ubatuba,LITORAL NET,"Ubatuba, BR",68.106.211.95,http://www.speedtest.net/result/19989046201.png
