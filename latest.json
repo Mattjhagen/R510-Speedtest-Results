@@ -1,24 +1,24 @@
 {
-  "download": 72866467.75060724,
-  "upload": 11440817.333944201,
-  "ping": 121.935,
+  "download": 20415227.527125116,
+  "upload": 13097311.886447527,
+  "ping": 123.616,
   "server": {
-    "url": "http://ookla.startcodex.net:8080/speedtest/upload.php",
-    "lat": "8.3097",
-    "lon": "-73.6145",
-    "name": "Aguachica",
+    "url": "http://speedtest.ryc-sas.com:8080/speedtest/upload.php",
+    "lat": "7.8891",
+    "lon": "-72.4967",
+    "name": "C\u00facuta",
     "country": "Colombia",
     "cc": "CO",
-    "sponsor": "Start Codex SAS",
-    "id": "72480",
-    "host": "ookla.startcodex.net:8080",
-    "d": 4272.650064611252,
-    "latency": 121.935
+    "sponsor": "R&C SAS",
+    "id": "73028",
+    "host": "speedtest.ryc-sas.com:8080",
+    "d": 4371.403382648341,
+    "latency": 123.616
   },
-  "timestamp": "2026-12-05T08:24:43.730095Z",
-  "bytes_sent": 14450688,
-  "bytes_received": 92334856,
-  "share": "http://www.speedtest.net/result/19989840086.png",
+  "timestamp": "2026-12-05T08:29:42.913407Z",
+  "bytes_sent": 16474112,
+  "bytes_received": 25660912,
+  "share": "http://www.speedtest.net/result/19989851210.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-05T08:25:08Z",
+  "recorded_at": "2026-12-05T08:30:07Z",
   "host": "r510"
 }
