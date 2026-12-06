@@ -1,24 +1,24 @@
 {
-  "download": 82511076.84368193,
-  "upload": 23792810.767479125,
-  "ping": 43.513,
+  "download": 41053027.25091133,
+  "upload": 24817770.915544115,
+  "ping": 56.844,
   "server": {
-    "url": "http://crls-speedtest-02.brightspeed.com:8080/speedtest/upload.php",
-    "lat": "40.2010",
-    "lon": "-77.2003",
-    "name": "Carlisle, PA",
+    "url": "http://speedtest01-cty-gfld-ma-prod.gcet.net:8080/speedtest/upload.php",
+    "lat": "42.5879",
+    "lon": "-72.5994",
+    "name": "Greenfield, MA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Brightspeed",
-    "id": "68990",
-    "host": "crls-speedtest-02.brightspeed.com:8080",
-    "d": 1582.0759424255489,
-    "latency": 43.513
+    "sponsor": "GCET",
+    "id": "34463",
+    "host": "speedtest01-cty-gfld-ma-prod.gcet.net:8080",
+    "d": 1932.5228270201198,
+    "latency": 56.844
   },
-  "timestamp": "2026-12-06T03:34:12.692215Z",
-  "bytes_sent": 30031872,
-  "bytes_received": 103473022,
-  "share": "http://www.speedtest.net/result/19992790197.png",
+  "timestamp": "2026-12-06T03:39:12.773006Z",
+  "bytes_sent": 31285248,
+  "bytes_received": 51792814,
+  "share": "http://www.speedtest.net/result/19992798878.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T03:34:35Z",
+  "recorded_at": "2026-12-06T03:40:07Z",
   "host": "r510"
 }
