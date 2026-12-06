@@ -1,7 +1,7 @@
 {
-  "download": 50622674.60414214,
-  "upload": 23437808.72585191,
-  "ping": 47.953,
+  "download": 66327336.426859304,
+  "upload": 23038484.479387555,
+  "ping": 49.87,
   "server": {
     "url": "http://speedtest01-cty-gfld-ma-prod.gcet.net:8080/speedtest/upload.php",
     "lat": "42.5879",
@@ -12,17 +12,17 @@
     "sponsor": "GCET",
     "id": "34463",
     "host": "speedtest01-cty-gfld-ma-prod.gcet.net:8080",
-    "d": 336.8098141057964,
-    "latency": 47.953
+    "d": 1932.5228270201198,
+    "latency": 49.87
   },
-  "timestamp": "2026-12-06T04:09:13.074454Z",
-  "bytes_sent": 30531584,
-  "bytes_received": 63371216,
-  "share": "http://www.speedtest.net/result/19992847598.png",
+  "timestamp": "2026-12-06T04:14:12.785486Z",
+  "bytes_sent": 28917760,
+  "bytes_received": 83377716,
+  "share": "http://www.speedtest.net/result/19992856293.png",
   "client": {
-    "lat": "40.0713",
-    "lon": "-74.8449",
-    "isp": "Comcast Cable",
+    "lat": "41.2442",
+    "lon": "-95.9599",
+    "isp": "Cox Communications",
     "isprating": "3.7",
     "rating": "0",
     "ispdlavg": "0",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T04:10:06Z",
+  "recorded_at": "2026-12-06T04:15:05Z",
   "host": "r510"
 }
