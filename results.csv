@@ -402,3 +402,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-06T10:59:13.165045Z,r510,166.918,29.446,12.986,15496,Taubaté,Master Internet,"Taubaté, BR",,http://www.speedtest.net/result/19993657253.png
 2026-12-06T11:04:12.732563Z,r510,167.925,60.135,7.903,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/19993669580.png
 2026-12-06T11:09:13.194434Z,r510,164.85,56.872,9.668,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/19993681544.png
+2026-12-06T11:14:13.140362Z,r510,167.991,29.287,11.184,54872,Cruzeiro,Velloznet,"Cruzeiro, BR",,http://www.speedtest.net/result/19993694281.png
