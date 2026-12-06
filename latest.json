@@ -1,24 +1,24 @@
 {
-  "download": 42664387.04000366,
-  "upload": 7989914.217929088,
-  "ping": 164.831,
+  "download": 33281277.63351416,
+  "upload": 11409452.472823642,
+  "ping": 162.318,
   "server": {
-    "url": "http://vel-tte.soumaster.com.br:8080/speedtest/upload.php",
-    "lat": "-23.0205",
-    "lon": "-45.5564",
-    "name": "Taubat\u00e9",
+    "url": "http://speed10ge.velloznet.com.br:8080/speedtest/upload.php",
+    "lat": "-22.5768",
+    "lon": "-44.9592",
+    "name": "Cruzeiro",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "Master Internet",
-    "id": "15496",
-    "host": "vel-tte.soumaster.com.br:8080",
-    "d": 8833.30179738584,
-    "latency": 164.831
+    "sponsor": "Velloznet",
+    "id": "54872",
+    "host": "speed10ge.velloznet.com.br:8080",
+    "d": 8829.772809798847,
+    "latency": 162.318
   },
-  "timestamp": "2026-12-06T09:39:13.015397Z",
-  "bytes_sent": 10199040,
-  "bytes_received": 53415476,
-  "share": "http://www.speedtest.net/result/19993469435.png",
+  "timestamp": "2026-12-06T09:44:12.871936Z",
+  "bytes_sent": 14475264,
+  "bytes_received": 41895752,
+  "share": "http://www.speedtest.net/result/19993481107.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T09:39:42Z",
+  "recorded_at": "2026-12-06T09:44:39Z",
   "host": "r510"
 }
