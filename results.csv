@@ -547,3 +547,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-06T23:13:05.210816Z,r510,76.53,29.917,16.581,73940,Mexico City,VINOC,"Mexico City, MX",,http://www.speedtest.net/result/19995575019.png
 2026-12-06T23:18:04.535874Z,r510,68.811,17.202,14.783,73940,Mexico City,VINOC,"Mexico City, MX",,http://www.speedtest.net/result/19995582896.png
 2026-12-06T23:23:05.248077Z,r510,62.054,35.723,16.085,73940,Mexico City,VINOC,"Mexico City, MX",,http://www.speedtest.net/result/19995591010.png
+2026-12-06T23:28:05.316316Z,r510,61.364,55.850,17.696,73940,Mexico City,VINOC,"Mexico City, MX",,http://www.speedtest.net/result/19995598743.png
