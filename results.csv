@@ -352,3 +352,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-06T06:49:13.278210Z,r510,87.405,82.962,18.840,52505,San Felipe,Thundernet,"San Felipe, VE",,http://www.speedtest.net/result/19993124727.png
 2026-12-06T06:54:12.989316Z,r510,85.464,86.085,15.578,52505,San Felipe,Thundernet,"San Felipe, VE",,http://www.speedtest.net/result/19993134157.png
 2026-12-06T06:59:12.896837Z,r510,86.672,79.918,16.462,52505,San Felipe,Thundernet,"San Felipe, VE",,http://www.speedtest.net/result/19993143451.png
+2026-12-06T07:04:13.064668Z,r510,100.542,19.246,15.088,70284,Valencia,"Abraham Network, CA","Valencia, VE",,http://www.speedtest.net/result/19993153080.png
