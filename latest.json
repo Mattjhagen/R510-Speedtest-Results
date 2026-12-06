@@ -1,24 +1,24 @@
 {
-  "download": 13584331.552580599,
-  "upload": 7666122.06028669,
-  "ping": 168.013,
+  "download": 35343808.97493027,
+  "upload": 11127760.707866766,
+  "ping": 151.52,
   "server": {
-    "url": "http://vel-tte.soumaster.com.br:8080/speedtest/upload.php",
-    "lat": "-23.0205",
-    "lon": "-45.5564",
-    "name": "Taubat\u00e9",
+    "url": "http://teste.facilitude.net.br:8080/speedtest/upload.php",
+    "lat": "-23.1864",
+    "lon": "-45.8786",
+    "name": "S\u00e3o Jos\u00e9 dos Campos",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "Master Internet",
-    "id": "15496",
-    "host": "vel-tte.soumaster.com.br:8080",
-    "d": 8833.30179738584,
-    "latency": 168.013
+    "sponsor": "Facilitude",
+    "id": "43275",
+    "host": "teste.facilitude.net.br:8080",
+    "d": 8828.84491913433,
+    "latency": 151.52
   },
-  "timestamp": "2026-12-06T12:04:12.665800Z",
-  "bytes_sent": 9961472,
-  "bytes_received": 17172780,
-  "share": "http://www.speedtest.net/result/19993821047.png",
+  "timestamp": "2026-12-06T12:09:13.193308Z",
+  "bytes_sent": 16252928,
+  "bytes_received": 44328995,
+  "share": "http://www.speedtest.net/result/19993834113.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T12:04:39Z",
+  "recorded_at": "2026-12-06T12:09:41Z",
   "host": "r510"
 }
