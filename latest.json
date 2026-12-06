@@ -1,7 +1,7 @@
 {
-  "download": 29286611.82047369,
-  "upload": 11183870.175385542,
-  "ping": 167.991,
+  "download": 22425142.267941386,
+  "upload": 9062999.123791618,
+  "ping": 163.969,
   "server": {
     "url": "http://speed10ge.velloznet.com.br:8080/speedtest/upload.php",
     "lat": "-22.5768",
@@ -13,12 +13,12 @@
     "id": "54872",
     "host": "speed10ge.velloznet.com.br:8080",
     "d": 8829.772809798847,
-    "latency": 167.991
+    "latency": 163.969
   },
-  "timestamp": "2026-12-06T11:14:13.140362Z",
-  "bytes_sent": 14254080,
-  "bytes_received": 37994036,
-  "share": "http://www.speedtest.net/result/19993694281.png",
+  "timestamp": "2026-12-06T11:19:12.478889Z",
+  "bytes_sent": 11493376,
+  "bytes_received": 28378113,
+  "share": "http://www.speedtest.net/result/19993706827.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T11:14:39Z",
+  "recorded_at": "2026-12-06T11:19:39Z",
   "host": "r510"
 }
