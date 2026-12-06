@@ -1,24 +1,24 @@
 {
-  "download": 73229585.63802919,
-  "upload": 13291269.474143902,
-  "ping": 137.421,
+  "download": 82961997.91495447,
+  "upload": 18839662.500681587,
+  "ping": 87.405,
   "server": {
-    "url": "http://speedtest.sfp.inter.com.ve:8080/speedtest/upload.php",
+    "url": "http://speedsanfelipe.somosthunder.net:8080/speedtest/upload.php",
     "lat": "10.3402",
     "lon": "-68.7453",
     "name": "San Felipe",
     "country": "Venezuela",
     "cc": "VE",
-    "sponsor": "Inter - Corporacion Telemic",
-    "id": "63291",
-    "host": "speedtest.sfp.inter.com.ve:8080",
+    "sponsor": "Thundernet",
+    "id": "52505",
+    "host": "speedsanfelipe.somosthunder.net:8080",
     "d": 4346.7285246933625,
-    "latency": 137.421
+    "latency": 87.405
   },
-  "timestamp": "2026-12-06T06:44:12.599587Z",
-  "bytes_sent": 16736256,
-  "bytes_received": 91671622,
-  "share": "http://www.speedtest.net/result/19993115724.png",
+  "timestamp": "2026-12-06T06:49:13.278210Z",
+  "bytes_sent": 26009600,
+  "bytes_received": 105282548,
+  "share": "http://www.speedtest.net/result/19993124727.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T06:44:36Z",
+  "recorded_at": "2026-12-06T06:49:38Z",
   "host": "r510"
 }
