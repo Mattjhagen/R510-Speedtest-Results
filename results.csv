@@ -398,3 +398,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-06T10:39:13.298884Z,r510,152.818,31.442,10.800,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/19993608521.png
 2026-12-06T10:44:12.669625Z,r510,162.395,18.550,8.319,54872,Cruzeiro,Velloznet,"Cruzeiro, BR",,http://www.speedtest.net/result/19993621065.png
 2026-12-06T10:49:12.798669Z,r510,153.882,56.131,13.001,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/19993633365.png
+2026-12-06T10:54:13.278151Z,r510,163.25,26.530,11.455,54872,Cruzeiro,Velloznet,"Cruzeiro, BR",,http://www.speedtest.net/result/19993645307.png
