@@ -445,3 +445,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-06T14:34:12.887795Z,r510,37.857,86.479,15.983,35467,"Troy, OH",Metronet,"Troy, OH, US",,http://www.speedtest.net/result/19994247607.png
 2026-12-06T14:39:12.584281Z,r510,37.951,90.649,17.424,35467,"Troy, OH",Metronet,"Troy, OH, US",,http://www.speedtest.net/result/19994262627.png
 2026-12-06T14:44:13.263197Z,r510,35.915,98.425,17.618,35467,"Troy, OH",Metronet,"Troy, OH, US",,http://www.speedtest.net/result/19994278167.png
+2026-12-06T14:49:12.602579Z,r510,35.763,99.035,5.996,35467,"Troy, OH",Metronet,"Troy, OH, US",,http://www.speedtest.net/result/19994293200.png
