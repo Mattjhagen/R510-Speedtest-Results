@@ -492,3 +492,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-06T18:29:12.585527Z,r510,21.469,106.982,22.508,71947,"Chicago, IL",EZEE Fiber,"Chicago, IL, US",,http://www.speedtest.net/result/19994948495.png
 2026-12-06T18:34:13.101635Z,r510,20.7,105.882,22.572,71947,"Chicago, IL",EZEE Fiber,"Chicago, IL, US",,http://www.speedtest.net/result/19994961890.png
 2026-12-06T18:39:12.667556Z,r510,24.833,75.820,20.310,72799,"Chicago, IL",RippleFiber,"Chicago, IL, US",,http://www.speedtest.net/result/19994974640.png
+2026-12-06T18:44:12.784307Z,r510,24.015,100.776,6.363,72799,"Chicago, IL",RippleFiber,"Chicago, IL, US",,http://www.speedtest.net/result/19994988607.png
