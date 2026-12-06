@@ -1,24 +1,24 @@
 {
-  "download": 105881522.02984546,
-  "upload": 22571878.819980647,
-  "ping": 20.7,
+  "download": 75820359.09816985,
+  "upload": 20309722.754687827,
+  "ping": 24.833,
   "server": {
-    "url": "http://sp-chi-01.ezeefiber.net:8080/speedtest/upload.php",
+    "url": "http://speedtest-chicago.ripplefiber.com:8080/speedtest/upload.php",
     "lat": "41.8369",
     "lon": "-87.6847",
     "name": "Chicago, IL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "EZEE Fiber",
-    "id": "71947",
-    "host": "sp-chi-01.ezeefiber.net:8080",
+    "sponsor": "RippleFiber",
+    "id": "72799",
+    "host": "speedtest-chicago.ripplefiber.com:8080",
     "d": 691.601103150883,
-    "latency": 20.7
+    "latency": 24.833
   },
-  "timestamp": "2026-12-06T18:34:13.101635Z",
-  "bytes_sent": 28368896,
-  "bytes_received": 132518292,
-  "share": "http://www.speedtest.net/result/19994961890.png",
+  "timestamp": "2026-12-06T18:39:12.667556Z",
+  "bytes_sent": 3375104,
+  "bytes_received": 94976776,
+  "share": "http://www.speedtest.net/result/19994974640.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T18:34:35Z",
+  "recorded_at": "2026-12-06T18:39:26Z",
   "host": "r510"
 }
