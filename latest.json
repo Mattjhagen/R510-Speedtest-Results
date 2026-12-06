@@ -1,7 +1,7 @@
 {
-  "download": 83960595.67017949,
-  "upload": 14337752.753362684,
-  "ping": 86.067,
+  "download": 40536246.06836081,
+  "upload": 16665133.606587287,
+  "ping": 85.999,
   "server": {
     "url": "http://speedsanfelipe.somosthunder.net:8080/speedtest/upload.php",
     "lat": "10.3402",
@@ -13,12 +13,12 @@
     "id": "52505",
     "host": "speedsanfelipe.somosthunder.net:8080",
     "d": 4346.7285246933625,
-    "latency": 86.067
+    "latency": 85.999
   },
-  "timestamp": "2026-12-06T07:14:12.713501Z",
-  "bytes_sent": 19283968,
-  "bytes_received": 106408948,
-  "share": "http://www.speedtest.net/result/19993172310.png",
+  "timestamp": "2026-12-06T07:19:13.231264Z",
+  "bytes_sent": 21946368,
+  "bytes_received": 50959195,
+  "share": "http://www.speedtest.net/result/19993181738.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T07:14:37Z",
+  "recorded_at": "2026-12-06T07:19:38Z",
   "host": "r510"
 }
