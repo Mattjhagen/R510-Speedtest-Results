@@ -1,24 +1,24 @@
 {
-  "download": 41833104.038361475,
-  "upload": 9191808.696164705,
-  "ping": 98.871,
+  "download": 42664387.04000366,
+  "upload": 7989914.217929088,
+  "ping": 164.831,
   "server": {
-    "url": "http://lb12.datapacket.contact:8080/speedtest/upload.php",
-    "lat": "10.1579",
-    "lon": "-67.9972",
-    "name": "Valencia",
-    "country": "Venezuela",
-    "cc": "VE",
-    "sponsor": "Abraham Network, CA",
-    "id": "70284",
-    "host": "lb12.datapacket.contact:8080",
-    "d": 4408.6090147795985,
-    "latency": 98.871
+    "url": "http://vel-tte.soumaster.com.br:8080/speedtest/upload.php",
+    "lat": "-23.0205",
+    "lon": "-45.5564",
+    "name": "Taubat\u00e9",
+    "country": "Brazil",
+    "cc": "BR",
+    "sponsor": "Master Internet",
+    "id": "15496",
+    "host": "vel-tte.soumaster.com.br:8080",
+    "d": 8833.30179738584,
+    "latency": 164.831
   },
-  "timestamp": "2026-12-06T09:34:12.566015Z",
-  "bytes_sent": 12173312,
-  "bytes_received": 52346915,
-  "share": "http://www.speedtest.net/result/19993458462.png",
+  "timestamp": "2026-12-06T09:39:13.015397Z",
+  "bytes_sent": 10199040,
+  "bytes_received": 53415476,
+  "share": "http://www.speedtest.net/result/19993469435.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T09:34:39Z",
+  "recorded_at": "2026-12-06T09:39:42Z",
   "host": "r510"
 }
