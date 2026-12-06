@@ -312,3 +312,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-06T03:29:12.691931Z,r510,41.823,91.563,23.545,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/19992782048.png
 2026-12-06T03:34:12.692215Z,r510,43.513,82.511,23.793,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/19992790197.png
 2026-12-06T03:39:12.773006Z,r510,56.844,41.053,24.818,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/19992798878.png
+2026-12-06T03:44:13.510331Z,r510,48.496,44.681,24.792,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/19992807383.png
