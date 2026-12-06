@@ -1,24 +1,24 @@
 {
-  "download": 83093447.86096144,
-  "upload": 17234316.80512834,
-  "ping": 86.272,
+  "download": 41833104.038361475,
+  "upload": 9191808.696164705,
+  "ping": 98.871,
   "server": {
-    "url": "http://speedsanfelipe.somosthunder.net:8080/speedtest/upload.php",
-    "lat": "10.3402",
-    "lon": "-68.7453",
-    "name": "San Felipe",
+    "url": "http://lb12.datapacket.contact:8080/speedtest/upload.php",
+    "lat": "10.1579",
+    "lon": "-67.9972",
+    "name": "Valencia",
     "country": "Venezuela",
     "cc": "VE",
-    "sponsor": "Thundernet",
-    "id": "52505",
-    "host": "speedsanfelipe.somosthunder.net:8080",
-    "d": 4346.7285246933625,
-    "latency": 86.272
+    "sponsor": "Abraham Network, CA",
+    "id": "70284",
+    "host": "lb12.datapacket.contact:8080",
+    "d": 4408.6090147795985,
+    "latency": 98.871
   },
-  "timestamp": "2026-12-06T09:29:12.461298Z",
-  "bytes_sent": 22544384,
-  "bytes_received": 103991814,
-  "share": "http://www.speedtest.net/result/19993447255.png",
+  "timestamp": "2026-12-06T09:34:12.566015Z",
+  "bytes_sent": 12173312,
+  "bytes_received": 52346915,
+  "share": "http://www.speedtest.net/result/19993458462.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T09:29:37Z",
+  "recorded_at": "2026-12-06T09:34:39Z",
   "host": "r510"
 }
