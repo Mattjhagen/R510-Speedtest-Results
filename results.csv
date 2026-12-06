@@ -455,3 +455,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-06T15:24:12.864527Z,r510,37.937,90.414,20.413,35467,"Troy, OH",Metronet,"Troy, OH, US",,http://www.speedtest.net/result/19994399775.png
 2026-12-06T15:29:13.311409Z,r510,36.646,98.814,18.620,35467,"Troy, OH",Metronet,"Troy, OH, US",,http://www.speedtest.net/result/19994414749.png
 2026-12-06T15:34:12.649398Z,r510,36.336,91.828,19.767,35467,"Troy, OH",Metronet,"Troy, OH, US",,http://www.speedtest.net/result/19994429840.png
+2026-12-06T15:39:13.358116Z,r510,20.338,107.483,16.786,71947,"Chicago, IL",EZEE Fiber,"Chicago, IL, US",,http://www.speedtest.net/result/19994443892.png

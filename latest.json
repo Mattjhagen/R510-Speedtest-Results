@@ -1,24 +1,24 @@
 {
-  "download": 91828451.74845782,
-  "upload": 19767203.287297193,
-  "ping": 36.336,
+  "download": 107483173.96319906,
+  "upload": 16785553.427046444,
+  "ping": 20.338,
   "server": {
-    "url": "http://speedtest.troyohaa.metronetinc.com:8080/speedtest/upload.php",
-    "lat": "40.0395",
-    "lon": "-84.2033",
-    "name": "Troy, OH",
+    "url": "http://sp-chi-01.ezeefiber.net:8080/speedtest/upload.php",
+    "lat": "41.8369",
+    "lon": "-87.6847",
+    "name": "Chicago, IL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Metronet",
-    "id": "35467",
-    "host": "speedtest.troyohaa.metronetinc.com:8080",
-    "d": 1000.1668787362406,
-    "latency": 36.336
+    "sponsor": "EZEE Fiber",
+    "id": "71947",
+    "host": "sp-chi-01.ezeefiber.net:8080",
+    "d": 691.601103150883,
+    "latency": 20.338
   },
-  "timestamp": "2026-12-06T15:34:12.649398Z",
-  "bytes_sent": 3432448,
-  "bytes_received": 120657912,
-  "share": "http://www.speedtest.net/result/19994429840.png",
+  "timestamp": "2026-12-06T15:39:13.358116Z",
+  "bytes_sent": 21094400,
+  "bytes_received": 134739580,
+  "share": "http://www.speedtest.net/result/19994443892.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T15:34:56Z",
+  "recorded_at": "2026-12-06T15:39:35Z",
   "host": "r510"
 }
