@@ -394,3 +394,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-06T10:19:12.824780Z,r510,152.648,36.455,13.939,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/19993561690.png
 2026-12-06T10:24:12.559512Z,r510,152.608,52.892,13.454,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/19993573288.png
 2026-12-06T10:29:13.415150Z,r510,152.222,54.279,11.003,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/19993584898.png
+2026-12-06T10:34:12.964075Z,r510,170.316,17.773,12.467,15496,Taubaté,Master Internet,"Taubaté, BR",,http://www.speedtest.net/result/19993596698.png
