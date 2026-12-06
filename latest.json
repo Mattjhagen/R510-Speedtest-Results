@@ -1,24 +1,24 @@
 {
-  "download": 111301648.0228413,
-  "upload": 23607074.868501488,
-  "ping": 35.524,
+  "download": 108489189.65064967,
+  "upload": 23704162.962942235,
+  "ping": 20.917,
   "server": {
-    "url": "http://speedtest.rackoona.com:8080/speedtest/upload.php",
-    "lat": "41.8832",
-    "lon": "-87.6324",
+    "url": "http://sp-chi-01.ezeefiber.net:8080/speedtest/upload.php",
+    "lat": "41.8369",
+    "lon": "-87.6847",
     "name": "Chicago, IL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Rackoona LLC",
-    "id": "72017",
-    "host": "speedtest.rackoona.com:8080",
-    "d": 696.1868736711656,
-    "latency": 35.524
+    "sponsor": "EZEE Fiber",
+    "id": "71947",
+    "host": "sp-chi-01.ezeefiber.net:8080",
+    "d": 691.601103150883,
+    "latency": 20.917
   },
-  "timestamp": "2026-12-06T16:39:13.324330Z",
-  "bytes_sent": 29671424,
-  "bytes_received": 140527350,
-  "share": "http://www.speedtest.net/result/19994627424.png",
+  "timestamp": "2026-12-06T16:44:13.457982Z",
+  "bytes_sent": 29908992,
+  "bytes_received": 135875436,
+  "share": "http://www.speedtest.net/result/19994643213.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T16:39:36Z",
+  "recorded_at": "2026-12-06T16:44:35Z",
   "host": "r510"
 }
