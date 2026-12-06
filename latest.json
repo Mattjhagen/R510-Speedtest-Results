@@ -1,24 +1,24 @@
 {
-  "download": 107461703.49624844,
-  "upload": 21277761.702857114,
-  "ping": 25.093,
+  "download": 60887556.37314612,
+  "upload": 15762964.489456583,
+  "ping": 58.403,
   "server": {
-    "url": "http://speedtest-chicago.ripplefiber.com:8080/speedtest/upload.php",
-    "lat": "41.8369",
-    "lon": "-87.6847",
-    "name": "Chicago, IL",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "RippleFiber",
-    "id": "72799",
-    "host": "speedtest-chicago.ripplefiber.com:8080",
-    "d": 691.601103150883,
-    "latency": 25.093
+    "url": "http://speedtest-cdmx.vinoc.mx:8080/speedtest/upload.php",
+    "lat": "19.4326",
+    "lon": "-99.1332",
+    "name": "Mexico City",
+    "country": "Mexico",
+    "cc": "MX",
+    "sponsor": "VINOC",
+    "id": "73940",
+    "host": "speedtest-cdmx.vinoc.mx:8080",
+    "d": 2443.9144005475628,
+    "latency": 58.403
   },
-  "timestamp": "2026-12-06T21:33:03.643243Z",
-  "bytes_sent": 3473408,
-  "bytes_received": 134663568,
-  "share": "http://www.speedtest.net/result/19995391132.png",
+  "timestamp": "2026-12-06T21:38:04.262888Z",
+  "bytes_sent": 3432448,
+  "bytes_received": 76243721,
+  "share": "http://www.speedtest.net/result/19995401078.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T21:33:16Z",
+  "recorded_at": "2026-12-06T21:38:21Z",
   "host": "r510"
 }
