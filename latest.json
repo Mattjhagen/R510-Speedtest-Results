@@ -1,24 +1,24 @@
 {
-  "download": 47456731.49634269,
-  "upload": 18456973.879690886,
-  "ping": 52.815,
+  "download": 83164161.25682971,
+  "upload": 23344951.534110215,
+  "ping": 40.976,
   "server": {
-    "url": "http://stgatineauwireless.rogers.com:8080/speedtest/upload.php",
-    "lat": "45.4765",
-    "lon": "-75.7013",
-    "name": "Gatineau, QC",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "Rogers Wireless",
-    "id": "46427",
-    "host": "stgatineauwireless.rogers.com:8080",
-    "d": 1698.85834001872,
-    "latency": 52.815
+    "url": "http://crls-speedtest-02.brightspeed.com:8080/speedtest/upload.php",
+    "lat": "40.2010",
+    "lon": "-77.2003",
+    "name": "Carlisle, PA",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "Brightspeed",
+    "id": "68990",
+    "host": "crls-speedtest-02.brightspeed.com:8080",
+    "d": 1582.0759424255489,
+    "latency": 40.976
   },
-  "timestamp": "2026-12-06T00:34:13.066937Z",
-  "bytes_sent": 23388160,
-  "bytes_received": 59541456,
-  "share": "http://www.speedtest.net/result/19992505810.png",
+  "timestamp": "2026-12-06T00:39:13.305766Z",
+  "bytes_sent": 30474240,
+  "bytes_received": 104857882,
+  "share": "http://www.speedtest.net/result/19992513466.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T00:34:37Z",
+  "recorded_at": "2026-12-06T00:39:37Z",
   "host": "r510"
 }
