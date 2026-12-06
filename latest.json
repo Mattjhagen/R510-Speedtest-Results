@@ -1,24 +1,24 @@
 {
-  "download": 19246294.954017527,
-  "upload": 15087630.116992144,
-  "ping": 100.542,
+  "download": 49734822.73005943,
+  "upload": 10841695.487472732,
+  "ping": 137.16,
   "server": {
-    "url": "http://lb12.datapacket.contact:8080/speedtest/upload.php",
-    "lat": "10.1579",
-    "lon": "-67.9972",
-    "name": "Valencia",
+    "url": "http://speedtest.sfp.inter.com.ve:8080/speedtest/upload.php",
+    "lat": "10.3402",
+    "lon": "-68.7453",
+    "name": "San Felipe",
     "country": "Venezuela",
     "cc": "VE",
-    "sponsor": "Abraham Network, CA",
-    "id": "70284",
-    "host": "lb12.datapacket.contact:8080",
-    "d": 4408.6090147795985,
-    "latency": 100.542
+    "sponsor": "Inter - Corporacion Telemic",
+    "id": "63291",
+    "host": "speedtest.sfp.inter.com.ve:8080",
+    "d": 4346.7285246933625,
+    "latency": 137.16
   },
-  "timestamp": "2026-12-06T07:04:13.064668Z",
-  "bytes_sent": 19963904,
-  "bytes_received": 24258308,
-  "share": "http://www.speedtest.net/result/19993153080.png",
+  "timestamp": "2026-12-06T07:09:13.239014Z",
+  "bytes_sent": 16875520,
+  "bytes_received": 62732735,
+  "share": "http://www.speedtest.net/result/19993162400.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T07:04:38Z",
+  "recorded_at": "2026-12-06T07:09:41Z",
   "host": "r510"
 }
