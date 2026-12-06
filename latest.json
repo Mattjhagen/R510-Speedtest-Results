@@ -1,24 +1,24 @@
 {
-  "download": 20981974.108441137,
-  "upload": 14957440.386873813,
-  "ping": 162.892,
+  "download": 60786459.6802064,
+  "upload": 12945734.676918566,
+  "ping": 152.094,
   "server": {
-    "url": "http://speed10ge.velloznet.com.br:8080/speedtest/upload.php",
-    "lat": "-22.5768",
-    "lon": "-44.9592",
-    "name": "Cruzeiro",
+    "url": "http://teste.facilitude.net.br:8080/speedtest/upload.php",
+    "lat": "-23.1864",
+    "lon": "-45.8786",
+    "name": "S\u00e3o Jos\u00e9 dos Campos",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "Velloznet",
-    "id": "54872",
-    "host": "speed10ge.velloznet.com.br:8080",
-    "d": 8829.772809798847,
-    "latency": 162.892
+    "sponsor": "Facilitude",
+    "id": "43275",
+    "host": "teste.facilitude.net.br:8080",
+    "d": 8828.84491913433,
+    "latency": 152.094
   },
-  "timestamp": "2026-12-06T11:49:12.572255Z",
-  "bytes_sent": 18964480,
-  "bytes_received": 26647829,
-  "share": "http://www.speedtest.net/result/19993782440.png",
+  "timestamp": "2026-12-06T11:54:12.449023Z",
+  "bytes_sent": 16302080,
+  "bytes_received": 77832556,
+  "share": "http://www.speedtest.net/result/19993795006.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T11:49:39Z",
+  "recorded_at": "2026-12-06T11:54:39Z",
   "host": "r510"
 }
