@@ -1,24 +1,24 @@
 {
-  "download": 49881262.18655884,
-  "upload": 12358756.562634056,
-  "ping": 47.374,
+  "download": 76903531.52892716,
+  "upload": 15739648.309332602,
+  "ping": 86.496,
   "server": {
-    "url": "http://speedtest01-cty-gfld-ma-prod.gcet.net:8080/speedtest/upload.php",
-    "lat": "42.5879",
-    "lon": "-72.5994",
-    "name": "Greenfield, MA",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "GCET",
-    "id": "34463",
-    "host": "speedtest01-cty-gfld-ma-prod.gcet.net:8080",
-    "d": 1932.5228270201198,
-    "latency": 47.374
+    "url": "http://speedsanfelipe.somosthunder.net:8080/speedtest/upload.php",
+    "lat": "10.3402",
+    "lon": "-68.7453",
+    "name": "San Felipe",
+    "country": "Venezuela",
+    "cc": "VE",
+    "sponsor": "Thundernet",
+    "id": "52505",
+    "host": "speedsanfelipe.somosthunder.net:8080",
+    "d": 4346.7285246933625,
+    "latency": 86.496
   },
-  "timestamp": "2026-12-06T06:34:13.304953Z",
-  "bytes_sent": 15695872,
-  "bytes_received": 62764596,
-  "share": "http://www.speedtest.net/result/19993098211.png",
+  "timestamp": "2026-12-06T06:39:12.614688Z",
+  "bytes_sent": 21389312,
+  "bytes_received": 98417416,
+  "share": "http://www.speedtest.net/result/19993106197.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-06T06:35:06Z",
+  "recorded_at": "2026-12-06T06:39:38Z",
   "host": "r510"
 }
