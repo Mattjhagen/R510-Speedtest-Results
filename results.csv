@@ -276,3 +276,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-06T00:29:12.894064Z,r510,57.268,88.847,23.652,46427,"Gatineau, QC",Rogers Wireless,"Gatineau, QC, CA",,http://www.speedtest.net/result/19992497734.png
 2026-12-06T00:34:13.066937Z,r510,52.815,47.457,18.457,46427,"Gatineau, QC",Rogers Wireless,"Gatineau, QC, CA",,http://www.speedtest.net/result/19992505810.png
 2026-12-06T00:39:13.305766Z,r510,40.976,83.164,23.345,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/19992513466.png
+2026-12-06T00:44:12.609721Z,r510,39.852,65.379,23.907,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/19992521793.png
