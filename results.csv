@@ -750,3 +750,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-07T16:13:12.505891Z,r510,33.082,105.280,23.662,2404,"Eau Claire, WI",Spectrum,"Eau Claire, WI, US",,http://www.speedtest.net/result/19998232774.png
 2026-12-07T16:18:12.467577Z,r510,35.056,104.104,21.905,2404,"Eau Claire, WI",Spectrum,"Eau Claire, WI, US",,http://www.speedtest.net/result/19998251977.png
 2026-12-07T16:23:12.322879Z,r510,34.058,105.780,23.248,2404,"Eau Claire, WI",Spectrum,"Eau Claire, WI, US",,http://www.speedtest.net/result/19998271213.png
+2026-12-07T16:28:12.529620Z,r510,34.74,102.242,22.649,2404,"Eau Claire, WI",Spectrum,"Eau Claire, WI, US",,http://www.speedtest.net/result/19998290422.png
