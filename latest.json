@@ -1,24 +1,24 @@
 {
-  "download": 30437352.427024644,
-  "upload": 11670280.25678999,
-  "ping": 153.515,
+  "download": 74043435.85673134,
+  "upload": 27132900.710016403,
+  "ping": 71.89,
   "server": {
-    "url": "http://ooklaserver01.nipbr.com.br:8080/speedtest/upload.php",
-    "lat": "-23.0250",
-    "lon": "-45.5639",
-    "name": "Taubat\u00e9",
-    "country": "Brazil",
-    "cc": "BR",
-    "sponsor": "NipBr Telecom",
-    "id": "56792",
-    "host": "ooklaserver01.nipbr.com.br:8080",
-    "d": 8833.25371156068,
-    "latency": 153.515
+    "url": "http://speed-server1.summit-broadband.com:8080/speedtest/upload.php",
+    "lat": "28.4158",
+    "lon": "-81.2989",
+    "name": "Orlando, FL",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "Summit Broadband",
+    "id": "28307",
+    "host": "speed-server1.summit-broadband.com:8080",
+    "d": 1950.3507744991705,
+    "latency": 71.89
   },
-  "timestamp": "2026-12-07T21:33:14.120370Z",
-  "bytes_sent": 14966784,
-  "bytes_received": 38147912,
-  "share": "http://www.speedtest.net/result/19999282773.png",
+  "timestamp": "2026-12-07T21:38:13.859653Z",
+  "bytes_sent": 36913152,
+  "bytes_received": 92757156,
+  "share": "http://www.speedtest.net/result/19999295941.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-07T21:33:40Z",
+  "recorded_at": "2026-12-07T21:39:07Z",
   "host": "r510"
 }
