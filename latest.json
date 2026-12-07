@@ -1,6 +1,6 @@
 {
-  "download": 76672153.91673157,
-  "upload": 4371319.862691852,
+  "download": 46846398.72865837,
+  "upload": 7051358.493977788,
   "ping": null,
   "server": {
     "url": "http://speedtest.inoc.net:8080/speedtest/upload.php",
@@ -15,10 +15,10 @@
     "d": 1837.5388739831437,
     "latency": null
   },
-  "timestamp": "2026-12-07T02:03:06.588813Z",
-  "bytes_sent": 8232960,
-  "bytes_received": 99161982,
-  "share": "http://www.speedtest.net/result/19995862246.png",
+  "timestamp": "2026-12-07T02:08:07.195573Z",
+  "bytes_sent": 10788864,
+  "bytes_received": 58806636,
+  "share": "http://www.speedtest.net/result/19995871476.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-07T02:03:34Z",
+  "recorded_at": "2026-12-07T02:08:32Z",
   "host": "r510"
 }
