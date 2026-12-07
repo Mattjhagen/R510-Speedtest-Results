@@ -740,3 +740,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-07T15:23:11.634404Z,r510,44.164,96.853,23.221,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/19998040504.png
 2026-12-07T15:28:12.136214Z,r510,45.185,100.094,23.562,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/19998060033.png
 2026-12-07T15:33:12.499945Z,r510,45.804,96.943,16.526,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/19998079834.png
+2026-12-07T15:38:12.204910Z,r510,35.554,104.724,23.349,2404,"Eau Claire, WI",Spectrum,"Eau Claire, WI, US",,http://www.speedtest.net/result/19998097274.png
