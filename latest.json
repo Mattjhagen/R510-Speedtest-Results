@@ -1,24 +1,24 @@
 {
-  "download": 71773805.01656488,
-  "upload": 23505537.35410625,
-  "ping": 50.154,
+  "download": 67270403.52203913,
+  "upload": 10158448.651548915,
+  "ping": null,
   "server": {
-    "url": "http://speedtest01-cty-gfld-ma-prod.gcet.net:8080/speedtest/upload.php",
-    "lat": "42.5879",
-    "lon": "-72.5994",
-    "name": "Greenfield, MA",
+    "url": "http://speedtest.inoc.net:8080/speedtest/upload.php",
+    "lat": "42.6525",
+    "lon": "-73.7572",
+    "name": "Albany, NY",
     "country": "United States",
     "cc": "US",
-    "sponsor": "GCET",
-    "id": "34463",
-    "host": "speedtest01-cty-gfld-ma-prod.gcet.net:8080",
-    "d": 1932.5228270201198,
-    "latency": 50.154
+    "sponsor": "INOC Data Centers",
+    "id": "11526",
+    "host": "speedtest.inoc.net:8080",
+    "d": 1837.5388739831437,
+    "latency": null
   },
-  "timestamp": "2026-12-07T01:23:07.008014Z",
-  "bytes_sent": 30425088,
-  "bytes_received": 89927672,
-  "share": "http://www.speedtest.net/result/19995787886.png",
+  "timestamp": "2026-12-07T01:28:06.921704Z",
+  "bytes_sent": 16367616,
+  "bytes_received": 84491016,
+  "share": "http://www.speedtest.net/result/19995796806.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-07T01:23:30Z",
+  "recorded_at": "2026-12-07T01:28:33Z",
   "host": "r510"
 }
