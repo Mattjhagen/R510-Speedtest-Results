@@ -661,3 +661,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-07T08:43:07.620810Z,r510,49.961,90.632,23.313,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/19996725626.png
 2026-12-07T08:48:07.617966Z,r510,43.553,84.536,24.023,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/19996738641.png
 2026-12-07T08:53:07.641040Z,r510,47.552,97.408,22.747,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/19996751900.png
+2026-12-07T08:58:07.668150Z,r510,46.702,97.529,24.581,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/19996765135.png
