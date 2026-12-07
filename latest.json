@@ -1,24 +1,24 @@
 {
-  "download": 106663737.67949533,
-  "upload": 23366322.86779563,
-  "ping": 33.265,
+  "download": 61322239.1195664,
+  "upload": 11240372.5901832,
+  "ping": 158.687,
   "server": {
-    "url": "http://euclwi-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
-    "lat": "44.8167",
-    "lon": "-91.5000",
-    "name": "Eau Claire, WI",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "Spectrum",
-    "id": "2404",
-    "host": "euclwi-speedtest-ookla-01.st.charter.com:8080",
-    "d": 537.6176319828134,
-    "latency": 33.265
+    "url": "http://ooklaserver01.nipbr.com.br:8080/speedtest/upload.php",
+    "lat": "-23.0250",
+    "lon": "-45.5639",
+    "name": "Taubat\u00e9",
+    "country": "Brazil",
+    "cc": "BR",
+    "sponsor": "NipBr Telecom",
+    "id": "56792",
+    "host": "ooklaserver01.nipbr.com.br:8080",
+    "d": 8833.25371156068,
+    "latency": 158.687
   },
-  "timestamp": "2026-12-07T18:33:13.682845Z",
-  "bytes_sent": 29294592,
-  "bytes_received": 134079104,
-  "share": "http://www.speedtest.net/result/19998744751.png",
+  "timestamp": "2026-12-07T18:38:13.608486Z",
+  "bytes_sent": 14434304,
+  "bytes_received": 77164496,
+  "share": "http://www.speedtest.net/result/19998762091.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-07T18:33:36Z",
+  "recorded_at": "2026-12-07T18:38:41Z",
   "host": "r510"
 }
