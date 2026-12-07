@@ -635,3 +635,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-07T06:33:08.017165Z,r510,43.978,78.465,19.468,16034,"South Royalton, VT",ECFiber,"South Royalton, VT, US",,http://www.speedtest.net/result/19996402835.png
 2026-12-07T06:38:08.000258Z,r510,44.022,91.577,23.366,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/19996414456.png
 2026-12-07T06:43:08.106706Z,r510,45.484,94.003,24.351,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/19996426594.png
+2026-12-07T06:48:08.222043Z,r510,50.913,67.040,24.098,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/19996438248.png
