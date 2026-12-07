@@ -563,3 +563,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-07T00:33:05.808279Z,r510,60.211,59.013,17.209,73940,Mexico City,VINOC,"Mexico City, MX",,http://www.speedtest.net/result/19995702469.png
 2026-12-07T00:38:05.983234Z,r510,49.417,89.254,12.006,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/19995710614.png
 2026-12-07T00:43:05.553534Z,r510,39.509,83.294,19.059,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/19995719069.png
+2026-12-07T00:48:06.568314Z,r510,,52.607,15.037,11526,"Albany, NY",INOC Data Centers,"Albany, NY, US",,http://www.speedtest.net/result/19995727290.png
