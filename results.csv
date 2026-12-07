@@ -588,3 +588,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-07T02:38:06.525456Z,r510,,62.583,7.757,11526,"Albany, NY",INOC Data Centers,"Albany, NY, US",,http://www.speedtest.net/result/19995927632.png
 2026-12-07T02:43:07.471222Z,r510,49.578,82.763,15.715,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/19995937335.png
 2026-12-07T02:48:07.574497Z,r510,44.741,88.277,19.325,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/19995947214.png
+2026-12-07T02:53:07.029616Z,r510,,72.565,8.733,11526,"Albany, NY",INOC Data Centers,"Albany, NY, US",,http://www.speedtest.net/result/19995957575.png
