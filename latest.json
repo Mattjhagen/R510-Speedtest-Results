@@ -1,24 +1,24 @@
 {
-  "download": 86603822.03183752,
-  "upload": 28055176.41921434,
-  "ping": 73.796,
+  "download": 59526470.87769039,
+  "upload": 3757358.5211684825,
+  "ping": 58.974,
   "server": {
-    "url": "http://speed-server1.summit-broadband.com:8080/speedtest/upload.php",
-    "lat": "28.4158",
-    "lon": "-81.2989",
-    "name": "Orlando, FL",
+    "url": "http://orl-vm-pro-app-ookl-01.smartcitytelecom.com:8080/speedtest/upload.php",
+    "lat": "28.3775",
+    "lon": "-81.5217",
+    "name": "Lake Buena Vista, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Summit Broadband",
-    "id": "28307",
-    "host": "speed-server1.summit-broadband.com:8080",
-    "d": 1950.3507744991705,
-    "latency": 73.796
+    "sponsor": "Smart City Telecom",
+    "id": "45489",
+    "host": "orl-vm-pro-app-ookl-01.smartcitytelecom.com:8080",
+    "d": 1939.9687109074273,
+    "latency": 58.974
   },
-  "timestamp": "2026-12-07T21:48:14.230924Z",
-  "bytes_sent": 35143680,
-  "bytes_received": 108434596,
-  "share": "http://www.speedtest.net/result/19999320176.png",
+  "timestamp": "2026-12-07T21:53:14.111721Z",
+  "bytes_sent": 6299648,
+  "bytes_received": 76060542,
+  "share": "http://www.speedtest.net/result/19999331986.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-07T21:49:07Z",
+  "recorded_at": "2026-12-07T21:54:10Z",
   "host": "r510"
 }

@@ -815,3 +815,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-07T21:38:13.859653Z,r510,71.89,74.043,27.133,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/19999295941.png
 2026-12-07T21:43:14.344307Z,r510,60.87,87.452,26.262,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/19999308443.png
 2026-12-07T21:48:14.230924Z,r510,73.796,86.604,28.055,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/19999320176.png
+2026-12-07T21:53:14.111721Z,r510,58.974,59.526,3.757,45489,"Lake Buena Vista, FL",Smart City Telecom,"Lake Buena Vista, FL, US",,http://www.speedtest.net/result/19999331986.png
