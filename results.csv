@@ -604,3 +604,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-07T03:58:07.085071Z,r510,44.704,97.573,16.110,16034,"South Royalton, VT",ECFiber,"South Royalton, VT, US",,http://www.speedtest.net/result/19996087029.png
 2026-12-07T04:03:06.586637Z,r510,44.693,88.882,16.612,16034,"South Royalton, VT",ECFiber,"South Royalton, VT, US",,http://www.speedtest.net/result/19996097011.png
 2026-12-07T04:08:07.526466Z,r510,48.626,89.998,18.241,16034,"South Royalton, VT",ECFiber,"South Royalton, VT, US",,http://www.speedtest.net/result/19996106383.png
+2026-12-07T04:13:07.472366Z,r510,44.864,75.933,16.388,16034,"South Royalton, VT",ECFiber,"South Royalton, VT, US",,http://www.speedtest.net/result/19996116237.png
