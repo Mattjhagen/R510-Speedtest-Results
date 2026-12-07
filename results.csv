@@ -570,3 +570,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-07T01:08:06.941664Z,r510,50.81,96.542,10.045,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/19995760317.png
 2026-12-07T01:13:07.494062Z,r510,47.372,81.487,13.628,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/19995769931.png
 2026-12-07T01:18:07.452464Z,r510,,52.870,4.946,11526,"Albany, NY",INOC Data Centers,"Albany, NY, US",,http://www.speedtest.net/result/19995779002.png
+2026-12-07T01:23:07.008014Z,r510,50.154,71.774,23.506,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/19995787886.png
