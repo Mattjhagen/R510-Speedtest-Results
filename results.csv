@@ -813,3 +813,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-07T21:28:13.987751Z,r510,153.74,36.115,6.057,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/19999270462.png
 2026-12-07T21:33:14.120370Z,r510,153.515,30.437,11.670,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/19999282773.png
 2026-12-07T21:38:13.859653Z,r510,71.89,74.043,27.133,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/19999295941.png
+2026-12-07T21:43:14.344307Z,r510,60.87,87.452,26.262,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/19999308443.png
