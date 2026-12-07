@@ -1,24 +1,24 @@
 {
-  "download": 52606698.54260969,
-  "upload": 15037231.258598544,
-  "ping": null,
+  "download": 79141758.23143397,
+  "upload": 16216250.41194726,
+  "ping": 49.46,
   "server": {
-    "url": "http://speedtest.inoc.net:8080/speedtest/upload.php",
-    "lat": "42.6525",
-    "lon": "-73.7572",
-    "name": "Albany, NY",
+    "url": "http://ewr.speedtest.contabo.net:8080/speedtest/upload.php",
+    "lat": "40.8356",
+    "lon": "-74.0857",
+    "name": "Carlstadt, NJ",
     "country": "United States",
     "cc": "US",
-    "sponsor": "INOC Data Centers",
-    "id": "11526",
-    "host": "speedtest.inoc.net:8080",
-    "d": 1837.5388739831437,
-    "latency": null
+    "sponsor": "Contabo",
+    "id": "73509",
+    "host": "ewr.speedtest.contabo.net:8080",
+    "d": 1830.2803795402463,
+    "latency": 49.46
   },
-  "timestamp": "2026-12-07T00:48:06.568314Z",
-  "bytes_sent": 24838144,
-  "bytes_received": 66054096,
-  "share": "http://www.speedtest.net/result/19995727290.png",
+  "timestamp": "2026-12-07T00:53:06.686077Z",
+  "bytes_sent": 23306240,
+  "bytes_received": 99225882,
+  "share": "http://www.speedtest.net/result/19995735127.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-07T00:48:32Z",
+  "recorded_at": "2026-12-07T00:53:32Z",
   "host": "r510"
 }
