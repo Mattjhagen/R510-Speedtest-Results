@@ -1,24 +1,24 @@
 {
-  "download": 39650171.1634836,
-  "upload": 12143521.218288628,
-  "ping": 153.868,
+  "download": 35067825.27656662,
+  "upload": 10689572.40079243,
+  "ping": 172.523,
   "server": {
-    "url": "http://ooklaserver01.nipbr.com.br:8080/speedtest/upload.php",
-    "lat": "-23.0250",
-    "lon": "-45.5639",
+    "url": "http://vel-tte.soumaster.com.br:8080/speedtest/upload.php",
+    "lat": "-23.0205",
+    "lon": "-45.5564",
     "name": "Taubat\u00e9",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "NipBr Telecom",
-    "id": "56792",
-    "host": "ooklaserver01.nipbr.com.br:8080",
-    "d": 8833.25371156068,
-    "latency": 153.868
+    "sponsor": "Master Internet",
+    "id": "15496",
+    "host": "vel-tte.soumaster.com.br:8080",
+    "d": 8833.30179738584,
+    "latency": 172.523
   },
-  "timestamp": "2026-12-07T19:53:13.998322Z",
-  "bytes_sent": 15769600,
-  "bytes_received": 50589236,
-  "share": "http://www.speedtest.net/result/19999005561.png",
+  "timestamp": "2026-12-07T19:58:14.120837Z",
+  "bytes_sent": 13582336,
+  "bytes_received": 45653556,
+  "share": "http://www.speedtest.net/result/19999020445.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-07T19:53:40Z",
+  "recorded_at": "2026-12-07T19:58:41Z",
   "host": "r510"
 }
