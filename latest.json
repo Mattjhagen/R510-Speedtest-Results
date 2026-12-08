@@ -1,24 +1,24 @@
 {
-  "download": 103662488.93045178,
-  "upload": 23452569.35309085,
-  "ping": 32.058,
+  "download": 83165463.41836356,
+  "upload": 22652831.80067578,
+  "ping": 39.542,
   "server": {
-    "url": "http://sttoronto.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.6481",
-    "lon": "-79.4042",
-    "name": "Toronto, ON",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "Rogers",
-    "id": "46143",
-    "host": "sttoronto.rogers.com:8080",
-    "d": 1382.0142405219935,
-    "latency": 32.058
+    "url": "http://ewr.speedtest.contabo.net:8080/speedtest/upload.php",
+    "lat": "40.8356",
+    "lon": "-74.0857",
+    "name": "Carlstadt, NJ",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "Contabo",
+    "id": "73509",
+    "host": "ewr.speedtest.contabo.net:8080",
+    "d": 1830.2803795402463,
+    "latency": 39.542
   },
-  "timestamp": "2026-12-08T21:33:21.137170Z",
-  "bytes_sent": 29425664,
-  "bytes_received": 129754276,
-  "share": "http://www.speedtest.net/result/20003247841.png",
+  "timestamp": "2026-12-08T21:38:20.942290Z",
+  "bytes_sent": 28499968,
+  "bytes_received": 104115188,
+  "share": "http://www.speedtest.net/result/20003259774.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-08T21:33:43Z",
+  "recorded_at": "2026-12-08T21:38:43Z",
   "host": "r510"
 }
