@@ -850,3 +850,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T00:33:15.267983Z,r510,48.257,92.351,22.794,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/19999651509.png
 2026-12-08T00:38:14.986740Z,r510,43.376,76.500,22.321,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/19999659824.png
 2026-12-08T00:43:15.447764Z,r510,38.103,74.027,23.009,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/19999669161.png
+2026-12-08T00:48:14.695487Z,r510,40.646,75.099,22.567,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/19999678022.png
