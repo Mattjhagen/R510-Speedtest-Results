@@ -1,24 +1,24 @@
 {
-  "download": 113141788.13549307,
-  "upload": 23489268.041856006,
-  "ping": 18.958,
+  "download": 79827529.48376562,
+  "upload": 22026428.4054555,
+  "ping": 51.113,
   "server": {
-    "url": "http://sp-chi-01.ezeefiber.net:8080/speedtest/upload.php",
-    "lat": "41.8369",
-    "lon": "-87.6847",
-    "name": "Chicago, IL",
+    "url": "http://charlotte02.speedtest.windstream.net:8080/speedtest/upload.php",
+    "lat": "35.2269",
+    "lon": "-80.8433",
+    "name": "Charlotte, NC",
     "country": "United States",
     "cc": "US",
-    "sponsor": "EZEE Fiber",
-    "id": "71947",
-    "host": "sp-chi-01.ezeefiber.net:8080",
-    "d": 691.601103150883,
-    "latency": 18.958
+    "sponsor": "Uniti",
+    "id": "27833",
+    "host": "charlotte02.speedtest.windstream.net:8080",
+    "d": 1477.2889375742648,
+    "latency": 51.113
   },
-  "timestamp": "2026-12-08T06:33:18.096779Z",
-  "bytes_sent": 29466624,
-  "bytes_received": 141657488,
-  "share": "http://www.speedtest.net/result/20000357454.png",
+  "timestamp": "2026-12-08T06:38:18.411669Z",
+  "bytes_sent": 29270016,
+  "bytes_received": 100007076,
+  "share": "http://www.speedtest.net/result/20000368967.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-08T06:33:40Z",
+  "recorded_at": "2026-12-08T06:38:42Z",
   "host": "r510"
 }
