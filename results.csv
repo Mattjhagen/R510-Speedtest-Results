@@ -999,3 +999,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T13:08:18.894617Z,r510,23.228,99.126,23.746,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20001460102.png
 2026-12-08T13:13:19.224616Z,r510,22.798,110.275,23.629,17384,"Chicago, IL",Uniti,"Chicago, IL, US",,http://www.speedtest.net/result/20001478698.png
 2026-12-08T13:18:18.832768Z,r510,23.188,112.962,23.837,17384,"Chicago, IL",Uniti,"Chicago, IL, US",,http://www.speedtest.net/result/20001496474.png
+2026-12-08T13:23:19.305243Z,r510,23.425,63.090,23.617,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20001514583.png
