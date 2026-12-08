@@ -1026,3 +1026,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T15:23:19.401131Z,r510,21.459,104.013,23.517,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20001970407.png
 2026-12-08T15:28:19.020668Z,r510,22.214,99.981,23.866,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20001989260.png
 2026-12-08T15:33:19.439661Z,r510,21.889,110.312,23.348,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20002008032.png
+2026-12-08T15:38:18.975313Z,r510,48.299,88.854,21.900,46422,"Ottawa, ON",Rogers Wireless,"Ottawa, ON, CA",,http://www.speedtest.net/result/20002029875.png

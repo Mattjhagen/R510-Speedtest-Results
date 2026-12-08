@@ -1,24 +1,24 @@
 {
-  "download": 110312102.53809759,
-  "upload": 23348423.954804707,
-  "ping": 21.889,
+  "download": 88854363.43880422,
+  "upload": 21900034.263417047,
+  "ping": 48.299,
   "server": {
-    "url": "http://speedtest.chie.fdcservers.net:8080/speedtest/upload.php",
-    "lat": "41.8369",
-    "lon": "-87.6847",
-    "name": "Chicago, IL",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "fdcservers.net",
-    "id": "11750",
-    "host": "speedtest.chie.fdcservers.net:8080",
-    "d": 691.601103150883,
-    "latency": 21.889
+    "url": "http://stottawawireless.rogers.com:8080/speedtest/upload.php",
+    "lat": "45.4167",
+    "lon": "-75.7000",
+    "name": "Ottawa, ON",
+    "country": "Canada",
+    "cc": "CA",
+    "sponsor": "Rogers Wireless",
+    "id": "46422",
+    "host": "stottawawireless.rogers.com:8080",
+    "d": 1697.9455782887123,
+    "latency": 48.299
   },
-  "timestamp": "2026-12-08T15:33:19.439661Z",
-  "bytes_sent": 29556736,
-  "bytes_received": 138172934,
-  "share": "http://www.speedtest.net/result/20002008032.png",
+  "timestamp": "2026-12-08T15:38:18.975313Z",
+  "bytes_sent": 27648000,
+  "bytes_received": 111434916,
+  "share": "http://www.speedtest.net/result/20002029875.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-08T15:33:41Z",
+  "recorded_at": "2026-12-08T15:39:31Z",
   "host": "r510"
 }
