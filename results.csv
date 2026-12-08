@@ -940,3 +940,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T08:03:19.291424Z,r510,47.767,85.911,21.228,27833,"Charlotte, NC",Uniti,"Charlotte, NC, US",,http://www.speedtest.net/result/20000575938.png
 2026-12-08T08:08:18.927854Z,r510,47.048,87.381,22.470,27833,"Charlotte, NC",Uniti,"Charlotte, NC, US",,http://www.speedtest.net/result/20000588360.png
 2026-12-08T08:13:18.609630Z,r510,50.845,76.214,22.555,27833,"Charlotte, NC",Uniti,"Charlotte, NC, US",,http://www.speedtest.net/result/20000601166.png
+2026-12-08T08:18:18.972754Z,r510,52.226,97.157,24.436,27833,"Charlotte, NC",Uniti,"Charlotte, NC, US",,http://www.speedtest.net/result/20000613625.png
