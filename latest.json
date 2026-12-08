@@ -1,7 +1,7 @@
 {
-  "download": 79838979.37273373,
-  "upload": 21828155.540102795,
-  "ping": 47.154,
+  "download": 88960152.66514747,
+  "upload": 22525840.843256287,
+  "ping": 49.303,
   "server": {
     "url": "http://charlotte02.speedtest.windstream.net:8080/speedtest/upload.php",
     "lat": "35.2269",
@@ -13,12 +13,12 @@
     "id": "27833",
     "host": "charlotte02.speedtest.windstream.net:8080",
     "d": 1477.2889375742648,
-    "latency": 47.154
+    "latency": 49.303
   },
-  "timestamp": "2026-12-08T08:28:19.425721Z",
-  "bytes_sent": 28778496,
-  "bytes_received": 100175742,
-  "share": "http://www.speedtest.net/result/20000638381.png",
+  "timestamp": "2026-12-08T08:33:18.517802Z",
+  "bytes_sent": 28237824,
+  "bytes_received": 111398288,
+  "share": "http://www.speedtest.net/result/20000651063.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-08T08:28:43Z",
+  "recorded_at": "2026-12-08T08:33:41Z",
   "host": "r510"
 }
