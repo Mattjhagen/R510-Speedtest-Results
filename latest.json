@@ -1,24 +1,24 @@
 {
-  "download": 88452160.66852118,
-  "upload": 23878065.92874563,
-  "ping": 48.01,
+  "download": 102623147.65814723,
+  "upload": 23535463.035002224,
+  "ping": 30.183,
   "server": {
-    "url": "http://stottawawireless.rogers.com:8080/speedtest/upload.php",
-    "lat": "45.4167",
-    "lon": "-75.7000",
-    "name": "Ottawa, ON",
+    "url": "http://st14.speedtest.techminds.ca:8080/speedtest/upload.php",
+    "lat": "43.6000",
+    "lon": "-79.6500",
+    "name": "Mississauga, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "Rogers Wireless",
-    "id": "46422",
-    "host": "stottawawireless.rogers.com:8080",
-    "d": 1697.9455782887123,
-    "latency": 48.01
+    "sponsor": "TechMinds.ca Internet",
+    "id": "77242",
+    "host": "st14.speedtest.techminds.ca:8080",
+    "d": 1361.81011481439,
+    "latency": 30.183
   },
-  "timestamp": "2026-12-08T18:33:20.607522Z",
-  "bytes_sent": 30072832,
-  "bytes_received": 110909432,
-  "share": "http://www.speedtest.net/result/20002664960.png",
+  "timestamp": "2026-12-08T18:38:21.119013Z",
+  "bytes_sent": 29507584,
+  "bytes_received": 128442474,
+  "share": "http://www.speedtest.net/result/20002681498.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-08T18:33:51Z",
+  "recorded_at": "2026-12-08T18:38:43Z",
   "host": "r510"
 }

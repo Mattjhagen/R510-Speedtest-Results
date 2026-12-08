@@ -1062,3 +1062,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T18:23:21.429323Z,r510,48.48,89.872,24.764,46422,"Ottawa, ON",Rogers Wireless,"Ottawa, ON, CA",,http://www.speedtest.net/result/20002630209.png
 2026-12-08T18:28:20.596653Z,r510,49.469,66.599,23.121,46422,"Ottawa, ON",Rogers Wireless,"Ottawa, ON, CA",,http://www.speedtest.net/result/20002647232.png
 2026-12-08T18:33:20.607522Z,r510,48.01,88.452,23.878,46422,"Ottawa, ON",Rogers Wireless,"Ottawa, ON, CA",,http://www.speedtest.net/result/20002664960.png
+2026-12-08T18:38:21.119013Z,r510,30.183,102.623,23.535,77242,"Mississauga, ON",TechMinds.ca Internet,"Mississauga, ON, CA",,http://www.speedtest.net/result/20002681498.png
