@@ -1012,3 +1012,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T14:13:19.408800Z,r510,21.966,108.118,23.849,17384,"Chicago, IL",Uniti,"Chicago, IL, US",,http://www.speedtest.net/result/20001702345.png
 2026-12-08T14:18:18.972431Z,r510,22.325,104.654,23.842,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20001721510.png
 2026-12-08T14:23:18.852587Z,r510,22.728,109.217,23.249,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20001739981.png
+2026-12-08T14:28:18.546517Z,r510,23.385,105.076,22.551,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20001759097.png
