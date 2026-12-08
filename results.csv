@@ -885,3 +885,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T03:28:15.494851Z,r510,36.653,89.778,23.234,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/19999978916.png
 2026-12-08T03:33:16.385785Z,r510,44.987,93.476,21.718,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/19999988520.png
 2026-12-08T03:38:15.610627Z,r510,24.448,104.690,27.756,14228,"Chicago, IL",Frontier,"Chicago, IL, US",,http://www.speedtest.net/result/19999998058.png
+2026-12-08T03:43:15.969820Z,r510,20.283,101.927,22.825,71947,"Chicago, IL",EZEE Fiber,"Chicago, IL, US",,http://www.speedtest.net/result/20000008119.png
