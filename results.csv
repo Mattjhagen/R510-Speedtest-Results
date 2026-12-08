@@ -968,3 +968,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T10:28:18.580886Z,r510,49.769,45.403,22.936,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/20000964768.png
 2026-12-08T10:33:18.805515Z,r510,49.684,42.879,23.098,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/20000979077.png
 2026-12-08T10:38:19.187599Z,r510,49.619,69.596,20.329,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/20000993272.png
+2026-12-08T10:43:18.823362Z,r510,50.889,44.463,23.935,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/20001007951.png
