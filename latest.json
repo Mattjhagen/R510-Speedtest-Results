@@ -1,24 +1,24 @@
 {
-  "download": 106877900.39177383,
-  "upload": 23867661.378791124,
-  "ping": 21.371,
+  "download": 112048724.05302817,
+  "upload": 23787401.591690343,
+  "ping": 22.945,
   "server": {
-    "url": "http://speedtest.chie.fdcservers.net:8080/speedtest/upload.php",
+    "url": "http://chicago02.speedtest.windstream.net:8080/speedtest/upload.php",
     "lat": "41.8369",
     "lon": "-87.6847",
     "name": "Chicago, IL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "fdcservers.net",
-    "id": "11750",
-    "host": "speedtest.chie.fdcservers.net:8080",
+    "sponsor": "Uniti",
+    "id": "17384",
+    "host": "chicago02.speedtest.windstream.net:8080",
     "d": 691.601103150883,
-    "latency": 21.371
+    "latency": 22.945
   },
-  "timestamp": "2026-12-08T13:28:18.769426Z",
-  "bytes_sent": 30154752,
-  "bytes_received": 133767572,
-  "share": "http://www.speedtest.net/result/20001532784.png",
+  "timestamp": "2026-12-08T13:33:19.253113Z",
+  "bytes_sent": 30056448,
+  "bytes_received": 140408208,
+  "share": "http://www.speedtest.net/result/20001551038.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-08T13:28:40Z",
+  "recorded_at": "2026-12-08T13:33:41Z",
   "host": "r510"
 }
