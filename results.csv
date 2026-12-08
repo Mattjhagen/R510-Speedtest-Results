@@ -861,3 +861,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T01:28:15.161948Z,r510,38.281,72.560,22.523,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/19999751076.png
 2026-12-08T01:33:15.150533Z,r510,41.718,73.602,22.413,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/19999760606.png
 2026-12-08T01:38:14.872501Z,r510,39.809,78.268,23.440,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/19999769823.png
+2026-12-08T01:43:14.724771Z,r510,46.289,95.693,22.706,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/19999779625.png
