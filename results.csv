@@ -956,3 +956,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T09:23:18.685239Z,r510,48.473,79.235,22.098,27833,"Charlotte, NC",Uniti,"Charlotte, NC, US",,http://www.speedtest.net/result/20000783589.png
 2026-12-08T09:28:19.074954Z,r510,48.268,81.831,22.250,27833,"Charlotte, NC",Uniti,"Charlotte, NC, US",,http://www.speedtest.net/result/20000796918.png
 2026-12-08T09:33:18.908048Z,r510,49.12,82.328,22.224,27833,"Charlotte, NC",Uniti,"Charlotte, NC, US",,http://www.speedtest.net/result/20000810514.png
+2026-12-08T09:38:18.726603Z,r510,49.746,53.210,23.249,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/20000825486.png

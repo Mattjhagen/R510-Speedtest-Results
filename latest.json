@@ -1,24 +1,24 @@
 {
-  "download": 82327649.01263092,
-  "upload": 22223551.743040416,
-  "ping": 49.12,
+  "download": 53209722.686306946,
+  "upload": 23249154.264500614,
+  "ping": 49.746,
   "server": {
-    "url": "http://charlotte02.speedtest.windstream.net:8080/speedtest/upload.php",
-    "lat": "35.2269",
-    "lon": "-80.8433",
-    "name": "Charlotte, NC",
+    "url": "http://speedtest01-cty-gfld-ma-prod.gcet.net:8080/speedtest/upload.php",
+    "lat": "42.5879",
+    "lon": "-72.5994",
+    "name": "Greenfield, MA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Uniti",
-    "id": "27833",
-    "host": "charlotte02.speedtest.windstream.net:8080",
-    "d": 1477.2889375742648,
-    "latency": 49.12
+    "sponsor": "GCET",
+    "id": "34463",
+    "host": "speedtest01-cty-gfld-ma-prod.gcet.net:8080",
+    "d": 1932.5228270201198,
+    "latency": 49.746
   },
-  "timestamp": "2026-12-08T09:33:18.908048Z",
-  "bytes_sent": 28835840,
-  "bytes_received": 103314596,
-  "share": "http://www.speedtest.net/result/20000810514.png",
+  "timestamp": "2026-12-08T09:38:18.726603Z",
+  "bytes_sent": 29859840,
+  "bytes_received": 66684234,
+  "share": "http://www.speedtest.net/result/20000825486.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-08T09:33:42Z",
+  "recorded_at": "2026-12-08T09:39:12Z",
   "host": "r510"
 }
