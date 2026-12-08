@@ -1083,3 +1083,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T20:08:21.044613Z,r510,33.409,102.350,23.169,46143,"Toronto, ON",Rogers,"Toronto, ON, CA",,http://www.speedtest.net/result/20002983748.png
 2026-12-08T20:13:20.838848Z,r510,31.546,103.459,23.843,46143,"Toronto, ON",Rogers,"Toronto, ON, CA",,http://www.speedtest.net/result/20003000777.png
 2026-12-08T20:18:20.542784Z,r510,31.057,105.474,23.770,46143,"Toronto, ON",Rogers,"Toronto, ON, CA",,http://www.speedtest.net/result/20003017664.png
+2026-12-08T20:23:21.334050Z,r510,31.743,107.378,23.307,46143,"Toronto, ON",Rogers,"Toronto, ON, CA",,http://www.speedtest.net/result/20003034994.png
