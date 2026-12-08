@@ -1015,3 +1015,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T14:28:18.546517Z,r510,23.385,105.076,22.551,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20001759097.png
 2026-12-08T14:33:18.650584Z,r510,21.941,105.792,23.182,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20001778063.png
 2026-12-08T14:38:19.159039Z,r510,22.838,111.494,22.750,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20001797700.png
+2026-12-08T14:43:18.920576Z,r510,22.331,97.411,23.060,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20001817033.png
