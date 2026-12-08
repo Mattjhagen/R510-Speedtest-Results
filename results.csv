@@ -902,3 +902,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T04:53:17.989438Z,r510,21.254,106.911,22.850,71947,"Chicago, IL",EZEE Fiber,"Chicago, IL, US",,http://www.speedtest.net/result/20000144811.png
 2026-12-08T04:58:18.360831Z,r510,19.391,107.919,23.841,71947,"Chicago, IL",EZEE Fiber,"Chicago, IL, US",,http://www.speedtest.net/result/20000154763.png
 2026-12-08T05:03:17.606723Z,r510,20.773,104.749,22.934,71947,"Chicago, IL",EZEE Fiber,"Chicago, IL, US",,http://www.speedtest.net/result/20000165224.png
+2026-12-08T05:08:18.249940Z,r510,25.075,109.168,22.883,71947,"Chicago, IL",EZEE Fiber,"Chicago, IL, US",,http://www.speedtest.net/result/20000175328.png
