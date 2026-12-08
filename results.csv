@@ -848,3 +848,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T00:23:14.757459Z,r510,50.594,82.422,25.399,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/19999633533.png
 2026-12-08T00:28:14.949126Z,r510,49.365,77.231,23.204,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/19999642410.png
 2026-12-08T00:33:15.267983Z,r510,48.257,92.351,22.794,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/19999651509.png
+2026-12-08T00:38:14.986740Z,r510,43.376,76.500,22.321,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/19999659824.png
