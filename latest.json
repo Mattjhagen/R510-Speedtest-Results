@@ -1,24 +1,24 @@
 {
-  "download": 111188790.50119829,
-  "upload": 23033495.469179537,
-  "ping": 22.672,
+  "download": 107924029.7221247,
+  "upload": 23052518.391505115,
+  "ping": 19.113,
   "server": {
-    "url": "http://chicago.il.speedtest.frontier.com:8080/speedtest/upload.php",
+    "url": "http://sp-chi-01.ezeefiber.net:8080/speedtest/upload.php",
     "lat": "41.8369",
     "lon": "-87.6847",
     "name": "Chicago, IL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Frontier",
-    "id": "14228",
-    "host": "chicago.il.speedtest.frontier.com:8080",
+    "sponsor": "EZEE Fiber",
+    "id": "71947",
+    "host": "sp-chi-01.ezeefiber.net:8080",
     "d": 691.601103150883,
-    "latency": 22.672
+    "latency": 19.113
   },
-  "timestamp": "2026-12-08T06:23:18.242608Z",
-  "bytes_sent": 31563776,
-  "bytes_received": 139120138,
-  "share": "http://www.speedtest.net/result/20000334861.png",
+  "timestamp": "2026-12-08T06:28:17.636384Z",
+  "bytes_sent": 29106176,
+  "bytes_received": 135216528,
+  "share": "http://www.speedtest.net/result/20000346222.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-08T06:23:42Z",
+  "recorded_at": "2026-12-08T06:28:39Z",
   "host": "r510"
 }
