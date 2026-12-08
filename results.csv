@@ -990,3 +990,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-08T12:23:19.054778Z,r510,47.435,52.045,23.949,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/20001309145.png
 2026-12-08T12:28:19.143883Z,r510,57.004,53.287,25.104,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/20001325179.png
 2026-12-08T12:33:18.528735Z,r510,48.367,45.505,24.114,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/20001341352.png
+2026-12-08T12:38:18.759971Z,r510,21.497,105.454,23.774,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20001355937.png

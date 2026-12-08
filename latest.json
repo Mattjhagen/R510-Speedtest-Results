@@ -1,24 +1,24 @@
 {
-  "download": 45504541.32104162,
-  "upload": 24114321.472856153,
-  "ping": 48.367,
+  "download": 105454215.9083203,
+  "upload": 23774472.244203407,
+  "ping": 21.497,
   "server": {
-    "url": "http://speedtest01-cty-gfld-ma-prod.gcet.net:8080/speedtest/upload.php",
-    "lat": "42.5879",
-    "lon": "-72.5994",
-    "name": "Greenfield, MA",
+    "url": "http://speedtest.chie.fdcservers.net:8080/speedtest/upload.php",
+    "lat": "41.8369",
+    "lon": "-87.6847",
+    "name": "Chicago, IL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "GCET",
-    "id": "34463",
-    "host": "speedtest01-cty-gfld-ma-prod.gcet.net:8080",
-    "d": 1932.5228270201198,
-    "latency": 48.367
+    "sponsor": "fdcservers.net",
+    "id": "11750",
+    "host": "speedtest.chie.fdcservers.net:8080",
+    "d": 691.601103150883,
+    "latency": 21.497
   },
-  "timestamp": "2026-12-08T12:33:18.528735Z",
-  "bytes_sent": 30294016,
-  "bytes_received": 57081396,
-  "share": "http://www.speedtest.net/result/20001341352.png",
+  "timestamp": "2026-12-08T12:38:18.759971Z",
+  "bytes_sent": 29990912,
+  "bytes_received": 132072848,
+  "share": "http://www.speedtest.net/result/20001355937.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-08T12:34:11Z",
+  "recorded_at": "2026-12-08T12:38:40Z",
   "host": "r510"
 }
