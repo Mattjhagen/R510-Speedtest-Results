@@ -1243,3 +1243,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-09T09:28:24.182319Z,r510,29.141,111.064,23.768,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20004887041.png
 2026-12-09T09:33:24.143261Z,r510,28.39,101.786,23.569,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20004901888.png
 2026-12-09T09:38:23.894631Z,r510,57.451,80.461,22.864,17170,"Tampa, FL",Spectrum,"Tampa, FL, US",,http://www.speedtest.net/result/20004916812.png
+2026-12-09T09:43:24.300489Z,r510,58.14,97.035,21.001,17170,"Tampa, FL",Spectrum,"Tampa, FL, US",,http://www.speedtest.net/result/20004932331.png
