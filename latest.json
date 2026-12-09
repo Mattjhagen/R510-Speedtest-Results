@@ -1,24 +1,24 @@
 {
-  "download": 102502089.17952588,
-  "upload": 21314779.882620364,
-  "ping": 33.226,
+  "download": 106745284.5928658,
+  "upload": 23807770.873103365,
+  "ping": 32.971,
   "server": {
-    "url": "http://speedtest.tor.fdcservers.net:8080/speedtest/upload.php",
+    "url": "http://falcon.its.utoronto.ca:8080/speedtest/upload.php",
     "lat": "43.6481",
     "lon": "-79.4042",
     "name": "Toronto, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "fdcservers.net",
-    "id": "9911",
-    "host": "speedtest.tor.fdcservers.net:8080",
+    "sponsor": "University of Toronto",
+    "id": "22138",
+    "host": "falcon.its.utoronto.ca:8080",
     "d": 1382.0142405219935,
-    "latency": 33.226
+    "latency": 32.971
   },
-  "timestamp": "2026-12-09T18:37:08.768165Z",
-  "bytes_sent": 26968064,
-  "bytes_received": 129823002,
-  "share": "http://www.speedtest.net/result/20006914144.png",
+  "timestamp": "2026-12-09T18:42:08.978786Z",
+  "bytes_sent": 29941760,
+  "bytes_received": 133560602,
+  "share": "http://www.speedtest.net/result/20006931827.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-09T18:37:31Z",
+  "recorded_at": "2026-12-09T18:42:31Z",
   "host": "r510"
 }
