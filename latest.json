@@ -1,24 +1,24 @@
 {
-  "download": 102322445.90736891,
-  "upload": 23704503.577489916,
-  "ping": 28.034,
+  "download": 94780797.66864789,
+  "upload": 24532003.872898363,
+  "ping": 29.049,
   "server": {
-    "url": "http://speedtest.minneapolis.intrepidfiber.com:8080/speedtest/upload.php",
-    "lat": "44.8480",
-    "lon": "-93.1387",
-    "name": "Minneapolis, MN",
+    "url": "http://ookla.martekcomm.com:8080/speedtest/upload.php",
+    "lat": "45.4894",
+    "lon": "-93.2476",
+    "name": "Isanti, MN",
     "country": "United States",
     "cc": "US",
-    "sponsor": "T-Mobile Fiber | Intrepid",
-    "id": "61280",
-    "host": "speedtest.minneapolis.intrepidfiber.com:8080",
-    "d": 461.5955970289501,
-    "latency": 28.034
+    "sponsor": "Martek Communications",
+    "id": "65445",
+    "host": "ookla.martekcomm.com:8080",
+    "d": 520.3959191382621,
+    "latency": 29.049
   },
-  "timestamp": "2026-12-09T06:33:22.853832Z",
-  "bytes_sent": 29745152,
-  "bytes_received": 128585340,
-  "share": "http://www.speedtest.net/result/20004397258.png",
+  "timestamp": "2026-12-09T06:38:22.747768Z",
+  "bytes_sent": 30875648,
+  "bytes_received": 118686214,
+  "share": "http://www.speedtest.net/result/20004411179.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-09T06:33:45Z",
+  "recorded_at": "2026-12-09T06:39:15Z",
   "host": "r510"
 }
