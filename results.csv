@@ -1170,3 +1170,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-09T03:23:23.391376Z,r510,61.058,56.647,21.209,10171,"Tallahassee, FL",CenturyLink,"Tallahassee, FL, US",,http://www.speedtest.net/result/20003974242.png
 2026-12-09T03:28:22.880924Z,r510,61.03,99.048,19.924,10171,"Tallahassee, FL",CenturyLink,"Tallahassee, FL, US",,http://www.speedtest.net/result/20003984440.png
 2026-12-09T03:33:23.119942Z,r510,59.317,102.143,18.821,10171,"Tallahassee, FL",CenturyLink,"Tallahassee, FL, US",,http://www.speedtest.net/result/20003995167.png
+2026-12-09T03:38:22.780066Z,r510,27.234,84.245,23.701,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20004005432.png
