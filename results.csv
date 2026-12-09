@@ -1279,3 +1279,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-09T12:32:08.147977Z,r510,59.031,85.891,23.192,17170,"Tampa, FL",Spectrum,"Tampa, FL, US",,http://www.speedtest.net/result/20005472813.png
 2026-12-09T12:37:07.666939Z,r510,53.077,64.440,23.943,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/20005490522.png
 2026-12-09T12:42:08.267198Z,r510,49.676,38.995,23.880,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/20005508758.png
+2026-12-09T12:47:07.434382Z,r510,47.043,46.888,22.429,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/20005527114.png
