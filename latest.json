@@ -1,24 +1,24 @@
 {
-  "download": 60627893.32496186,
-  "upload": 21468616.003512632,
-  "ping": 56.037,
+  "download": 69700697.16909216,
+  "upload": 21880571.240032434,
+  "ping": 95.366,
   "server": {
-    "url": "http://sp1.shtc.net:8080/speedtest/upload.php",
-    "lat": "34.6502",
-    "lon": "-80.3890",
-    "name": "Jefferson, SC",
+    "url": "http://ookla3.comporium.net:8080/speedtest/upload.php",
+    "lat": "33.9243",
+    "lon": "-81.3937",
+    "name": "Gilbert, SC",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Sandhill Telephone Cooperative",
-    "id": "24421",
-    "host": "sp1.shtc.net:8080",
-    "d": 1546.4837444168845,
-    "latency": 56.037
+    "sponsor": "Comporium",
+    "id": "62761",
+    "host": "ookla3.comporium.net:8080",
+    "d": 1516.7089046087967,
+    "latency": 95.366
   },
-  "timestamp": "2026-12-09T15:42:08.140240Z",
-  "bytes_sent": 26877952,
-  "bytes_received": 76173182,
-  "share": "http://www.speedtest.net/result/20006239885.png",
+  "timestamp": "2026-12-09T15:47:07.706273Z",
+  "bytes_sent": 27525120,
+  "bytes_received": 87955327,
+  "share": "http://www.speedtest.net/result/20006260309.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-09T15:42:31Z",
+  "recorded_at": "2026-12-09T15:47:30Z",
   "host": "r510"
 }
