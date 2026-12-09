@@ -1136,3 +1136,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-09T00:33:22.221707Z,r510,45.488,83.259,20.153,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20003628293.png
 2026-12-09T00:38:22.249353Z,r510,73.331,92.766,26.264,10171,"Tallahassee, FL",CenturyLink,"Tallahassee, FL, US",,http://www.speedtest.net/result/20003637986.png
 2026-12-09T00:43:21.656210Z,r510,59.132,99.872,20.391,10171,"Tallahassee, FL",CenturyLink,"Tallahassee, FL, US",,http://www.speedtest.net/result/20003648214.png
+2026-12-09T00:48:21.983646Z,r510,59.521,89.117,19.247,10171,"Tallahassee, FL",CenturyLink,"Tallahassee, FL, US",,http://www.speedtest.net/result/20003657938.png
