@@ -1,24 +1,24 @@
 {
-  "download": 49998781.39319287,
-  "upload": 24089319.593818527,
-  "ping": 48.118,
+  "download": 97940044.35741049,
+  "upload": 22471286.038582165,
+  "ping": 98.326,
   "server": {
-    "url": "http://speedtest01-cty-gfld-ma-prod.gcet.net:8080/speedtest/upload.php",
-    "lat": "42.5879",
-    "lon": "-72.5994",
-    "name": "Greenfield, MA",
+    "url": "http://ookla3.comporium.net:8080/speedtest/upload.php",
+    "lat": "33.9243",
+    "lon": "-81.3937",
+    "name": "Gilbert, SC",
     "country": "United States",
     "cc": "US",
-    "sponsor": "GCET",
-    "id": "34463",
-    "host": "speedtest01-cty-gfld-ma-prod.gcet.net:8080",
-    "d": 1932.5228270201198,
-    "latency": 48.118
+    "sponsor": "Comporium",
+    "id": "62761",
+    "host": "ookla3.comporium.net:8080",
+    "d": 1516.7089046087967,
+    "latency": 98.326
   },
-  "timestamp": "2026-12-09T15:32:07.718895Z",
-  "bytes_sent": 30294016,
-  "bytes_received": 62726096,
-  "share": "http://www.speedtest.net/result/20006198796.png",
+  "timestamp": "2026-12-09T15:37:08.028632Z",
+  "bytes_sent": 28459008,
+  "bytes_received": 123388544,
+  "share": "http://www.speedtest.net/result/20006219021.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-09T15:32:30Z",
+  "recorded_at": "2026-12-09T15:37:31Z",
   "host": "r510"
 }

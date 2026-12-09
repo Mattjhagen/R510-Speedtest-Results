@@ -1313,3 +1313,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-09T15:22:08.447175Z,r510,47.65,41.706,23.764,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/20006158192.png
 2026-12-09T15:27:07.761361Z,r510,49.325,63.394,23.337,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/20006178477.png
 2026-12-09T15:32:07.718895Z,r510,48.118,49.999,24.089,34463,"Greenfield, MA",GCET,"Greenfield, MA, US",,http://www.speedtest.net/result/20006198796.png
+2026-12-09T15:37:08.028632Z,r510,98.326,97.940,22.471,62761,"Gilbert, SC",Comporium,"Gilbert, SC, US",,http://www.speedtest.net/result/20006219021.png
