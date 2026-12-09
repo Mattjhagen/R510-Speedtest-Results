@@ -1,24 +1,24 @@
 {
-  "download": 107174378.380327,
-  "upload": 23887220.991682287,
-  "ping": 30.886,
+  "download": 100215866.33000852,
+  "upload": 23193204.094015207,
+  "ping": 32.967,
   "server": {
-    "url": "http://falcon.its.utoronto.ca:8080/speedtest/upload.php",
+    "url": "http://sttorontowireless.rogers.com:8080/speedtest/upload.php",
     "lat": "43.6481",
     "lon": "-79.4042",
     "name": "Toronto, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "University of Toronto",
-    "id": "22138",
-    "host": "falcon.its.utoronto.ca:8080",
+    "sponsor": "Rogers Wireless",
+    "id": "46759",
+    "host": "sttorontowireless.rogers.com:8080",
     "d": 1382.0142405219935,
-    "latency": 30.886
+    "latency": 32.967
   },
-  "timestamp": "2026-12-09T23:07:11.538947Z",
-  "bytes_sent": 30007296,
-  "bytes_received": 134210054,
-  "share": "http://www.speedtest.net/result/20007716607.png",
+  "timestamp": "2026-12-09T23:12:11.201813Z",
+  "bytes_sent": 29663232,
+  "bytes_received": 125586596,
+  "share": "http://www.speedtest.net/result/20007727625.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-09T23:07:33Z",
+  "recorded_at": "2026-12-09T23:12:33Z",
   "host": "r510"
 }
