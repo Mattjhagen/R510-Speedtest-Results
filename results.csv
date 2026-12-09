@@ -1319,3 +1319,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-09T15:52:08.277268Z,r510,96.3,94.099,20.315,62761,"Gilbert, SC",Comporium,"Gilbert, SC, US",,http://www.speedtest.net/result/20006280267.png
 2026-12-09T15:57:07.709599Z,r510,104.927,93.748,24.283,62761,"Gilbert, SC",Comporium,"Gilbert, SC, US",,http://www.speedtest.net/result/20006300605.png
 2026-12-09T16:02:08.403585Z,r510,97.253,88.263,20.698,62761,"Gilbert, SC",Comporium,"Gilbert, SC, US",,http://www.speedtest.net/result/20006321668.png
+2026-12-09T16:07:07.790235Z,r510,96.221,71.089,22.973,62761,"Gilbert, SC",Comporium,"Gilbert, SC, US",,http://www.speedtest.net/result/20006341815.png
