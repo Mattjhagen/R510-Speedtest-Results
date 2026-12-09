@@ -1,24 +1,24 @@
 {
-  "download": 85891032.07629855,
-  "upload": 23192419.392195098,
-  "ping": 59.031,
+  "download": 64439720.35313441,
+  "upload": 23943058.91293888,
+  "ping": 53.077,
   "server": {
-    "url": "http://tampfl-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
-    "lat": "27.9506",
-    "lon": "-82.4572",
-    "name": "Tampa, FL",
+    "url": "http://speedtest01-cty-gfld-ma-prod.gcet.net:8080/speedtest/upload.php",
+    "lat": "42.5879",
+    "lon": "-72.5994",
+    "name": "Greenfield, MA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Spectrum",
-    "id": "17170",
-    "host": "tampfl-speedtest-ookla-01.st.charter.com:8080",
-    "d": 1921.8587517690257,
-    "latency": 59.031
+    "sponsor": "GCET",
+    "id": "34463",
+    "host": "speedtest01-cty-gfld-ma-prod.gcet.net:8080",
+    "d": 1932.5228270201198,
+    "latency": 53.077
   },
-  "timestamp": "2026-12-09T12:32:08.147977Z",
-  "bytes_sent": 29204480,
-  "bytes_received": 107636964,
-  "share": "http://www.speedtest.net/result/20005472813.png",
+  "timestamp": "2026-12-09T12:37:07.666939Z",
+  "bytes_sent": 30236672,
+  "bytes_received": 81106896,
+  "share": "http://www.speedtest.net/result/20005490522.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-09T12:32:31Z",
+  "recorded_at": "2026-12-09T12:37:30Z",
   "host": "r510"
 }
