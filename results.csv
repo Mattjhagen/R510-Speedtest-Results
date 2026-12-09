@@ -1212,3 +1212,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-09T06:53:23.501912Z,r510,29.903,104.478,23.974,65445,"Isanti, MN",Martek Communications,"Isanti, MN, US",,http://www.speedtest.net/result/20004448742.png
 2026-12-09T06:58:24.267467Z,r510,30.093,100.293,23.646,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20004461565.png
 2026-12-09T07:03:24.201837Z,r510,30.387,102.636,23.627,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20004475003.png
+2026-12-09T07:08:24.409050Z,r510,29.941,91.117,23.554,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20004487952.png
