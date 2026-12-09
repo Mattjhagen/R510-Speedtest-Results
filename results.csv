@@ -1346,3 +1346,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-09T18:07:08.579950Z,r510,96.479,99.951,23.562,62761,"Gilbert, SC",Comporium,"Gilbert, SC, US",,http://www.speedtest.net/result/20006805883.png
 2026-12-09T18:12:09.159819Z,r510,96.371,77.476,21.074,62761,"Gilbert, SC",Comporium,"Gilbert, SC, US",,http://www.speedtest.net/result/20006824148.png
 2026-12-09T18:17:08.611514Z,r510,58.12,74.387,23.322,24421,"Jefferson, SC",Sandhill Telephone Cooperative,"Jefferson, SC, US",,http://www.speedtest.net/result/20006842457.png
+2026-12-09T18:22:09.342531Z,r510,97.516,95.117,20.018,62761,"Gilbert, SC",Comporium,"Gilbert, SC, US",,http://www.speedtest.net/result/20006860710.png
