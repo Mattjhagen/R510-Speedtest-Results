@@ -1190,3 +1190,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-09T05:03:22.947845Z,r510,27.746,96.468,22.763,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20004185617.png
 2026-12-09T05:08:22.894740Z,r510,30.208,110.041,23.408,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20004196830.png
 2026-12-09T05:13:22.913308Z,r510,30.807,107.928,22.012,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20004208686.png
+2026-12-09T05:18:23.096869Z,r510,29.328,102.456,23.727,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20004219885.png
