@@ -1351,3 +1351,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-09T18:32:08.682605Z,r510,58.175,63.233,23.172,24421,"Jefferson, SC",Sandhill Telephone Cooperative,"Jefferson, SC, US",,http://www.speedtest.net/result/20006896503.png
 2026-12-09T18:37:08.768165Z,r510,33.226,102.502,21.315,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20006914144.png
 2026-12-09T18:42:08.978786Z,r510,32.971,106.745,23.808,22138,"Toronto, ON",University of Toronto,"Toronto, ON, CA",,http://www.speedtest.net/result/20006931827.png
+2026-12-09T18:47:08.858094Z,r510,32.359,105.107,22.643,22138,"Toronto, ON",University of Toronto,"Toronto, ON, CA",,http://www.speedtest.net/result/20006949321.png
