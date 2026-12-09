@@ -1403,3 +1403,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-09T23:02:10.732914Z,r510,33.435,100.707,23.680,22138,"Toronto, ON",University of Toronto,"Toronto, ON, CA",,http://www.speedtest.net/result/20007705797.png
 2026-12-09T23:07:11.538947Z,r510,30.886,107.174,23.887,22138,"Toronto, ON",University of Toronto,"Toronto, ON, CA",,http://www.speedtest.net/result/20007716607.png
 2026-12-09T23:12:11.201813Z,r510,32.967,100.216,23.193,46759,"Toronto, ON",Rogers Wireless,"Toronto, ON, CA",,http://www.speedtest.net/result/20007727625.png
+2026-12-09T23:17:11.081874Z,r510,31.77,104.518,23.642,22138,"Toronto, ON",University of Toronto,"Toronto, ON, CA",,http://www.speedtest.net/result/20007738141.png
