@@ -1164,3 +1164,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-09T02:53:22.749928Z,r510,60.874,68.776,19.845,10171,"Tallahassee, FL",CenturyLink,"Tallahassee, FL, US",,http://www.speedtest.net/result/20003911167.png
 2026-12-09T02:58:22.958932Z,r510,60.442,83.131,19.730,10171,"Tallahassee, FL",CenturyLink,"Tallahassee, FL, US",,http://www.speedtest.net/result/20003921374.png
 2026-12-09T03:03:23.374059Z,r510,60.234,82.862,17.705,10171,"Tallahassee, FL",CenturyLink,"Tallahassee, FL, US",,http://www.speedtest.net/result/20003932182.png
+2026-12-09T03:08:23.372050Z,r510,59.46,102.314,21.302,10171,"Tallahassee, FL",CenturyLink,"Tallahassee, FL, US",,http://www.speedtest.net/result/20003942458.png
