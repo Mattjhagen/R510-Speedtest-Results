@@ -1,24 +1,24 @@
 {
-  "download": 110970412.89459026,
-  "upload": 22369833.308703784,
-  "ping": 23.417,
+  "download": 70431289.66882695,
+  "upload": 13893945.42560541,
+  "ping": 46.713,
   "server": {
-    "url": "http://chicago.il.speedtest.frontier.com:8080/speedtest/upload.php",
-    "lat": "41.8369",
-    "lon": "-87.6847",
-    "name": "Chicago, IL",
+    "url": "http://ephrata02.speedtest.windstream.net:8080/speedtest/upload.php",
+    "lat": "40.1798",
+    "lon": "-76.1788",
+    "name": "Ephrata, PA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Frontier",
-    "id": "14228",
-    "host": "chicago.il.speedtest.frontier.com:8080",
-    "d": 691.601103150883,
-    "latency": 23.417
+    "sponsor": "Uniti",
+    "id": "27554",
+    "host": "ephrata02.speedtest.windstream.net:8080",
+    "d": 1667.8425843849086,
+    "latency": 46.713
   },
-  "timestamp": "2026-12-10T15:32:13.774058Z",
-  "bytes_sent": 28155904,
-  "bytes_received": 139776282,
-  "share": "http://www.speedtest.net/result/20010413296.png",
+  "timestamp": "2026-12-10T15:37:14.378124Z",
+  "bytes_sent": 19021824,
+  "bytes_received": 88230982,
+  "share": "http://www.speedtest.net/result/20010432937.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-10T15:32:35Z",
+  "recorded_at": "2026-12-10T15:37:38Z",
   "host": "r510"
 }
