@@ -1635,3 +1635,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-10T18:22:13.642742Z,r510,44.488,82.844,17.685,27554,"Ephrata, PA",Uniti,"Ephrata, PA, US",,http://www.speedtest.net/result/20011055204.png
 2026-12-10T18:27:13.720649Z,r510,44.215,87.123,13.754,27554,"Ephrata, PA",Uniti,"Ephrata, PA, US",,http://www.speedtest.net/result/20011072129.png
 2026-12-10T18:32:14.430067Z,r510,46.132,101.048,16.472,27554,"Ephrata, PA",Uniti,"Ephrata, PA, US",,http://www.speedtest.net/result/20011089197.png
+2026-12-10T20:22:13.926855Z,r510,46.459,86.584,10.631,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20011445034.png
