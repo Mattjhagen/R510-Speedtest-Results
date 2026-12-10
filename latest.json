@@ -1,24 +1,24 @@
 {
-  "download": 47432236.85880202,
-  "upload": 18488727.07821215,
-  "ping": 62.778,
+  "download": 104045227.05642511,
+  "upload": 23984209.007932633,
+  "ping": 33.301,
   "server": {
-    "url": "http://miami.fl.speedtest.frontier.com:8080/speedtest/upload.php",
-    "lat": "25.7878",
-    "lon": "-80.2242",
-    "name": "Miami, FL",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "Frontier",
-    "id": "14237",
-    "host": "miami.fl.speedtest.frontier.com:8080",
-    "d": 2246.7351862895885,
-    "latency": 62.778
+    "url": "http://sttoronto.rogers.com:8080/speedtest/upload.php",
+    "lat": "43.6481",
+    "lon": "-79.4042",
+    "name": "Toronto, ON",
+    "country": "Canada",
+    "cc": "CA",
+    "sponsor": "Rogers",
+    "id": "46143",
+    "host": "sttoronto.rogers.com:8080",
+    "d": 1382.0142405219935,
+    "latency": 33.301
   },
-  "timestamp": "2026-12-10T03:32:11.416503Z",
-  "bytes_sent": 25690112,
-  "bytes_received": 59364916,
-  "share": "http://www.speedtest.net/result/20008247848.png",
+  "timestamp": "2026-12-10T03:37:11.334567Z",
+  "bytes_sent": 30212096,
+  "bytes_received": 130209168,
+  "share": "http://www.speedtest.net/result/20008257882.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-10T03:32:35Z",
+  "recorded_at": "2026-12-10T03:37:34Z",
   "host": "r510"
 }
