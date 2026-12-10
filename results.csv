@@ -1431,3 +1431,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-10T01:22:11.259539Z,r510,58.867,87.315,16.186,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20007985720.png
 2026-12-10T01:27:11.420708Z,r510,221.11,61.713,16.690,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20007996147.png
 2026-12-10T01:32:10.709746Z,r510,99.899,60.911,17.193,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20008006439.png
+2026-12-10T01:37:11.037207Z,r510,73.298,38.432,20.284,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20008016463.png
