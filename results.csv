@@ -1672,3 +1672,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-10T23:12:13.951927Z,r510,44.305,100.795,10.984,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20011869506.png
 2026-12-10T23:17:14.137584Z,r510,43.795,99.584,14.602,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20011879790.png
 2026-12-10T23:22:14.358762Z,r510,44.631,76.385,13.865,14757,"Pineville, NC",Pineville Fiber,"Pineville, NC, US",,http://www.speedtest.net/result/20011888626.png
+2026-12-10T23:27:14.110047Z,r510,43.79,67.077,13.039,14757,"Pineville, NC",Pineville Fiber,"Pineville, NC, US",,http://www.speedtest.net/result/20011898384.png
