@@ -1581,3 +1581,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-10T13:52:14.195458Z,r510,21.205,108.399,24.077,14228,"Chicago, IL",Frontier,"Chicago, IL, US",,http://www.speedtest.net/result/20010000595.png
 2026-12-10T13:57:13.990942Z,r510,35.139,99.963,25.062,14228,"Chicago, IL",Frontier,"Chicago, IL, US",,http://www.speedtest.net/result/20010022067.png
 2026-12-10T14:02:14.527697Z,r510,51.952,79.305,8.336,65064,"Ontario, CA",OntarioNet,"Ontario, CA, US",,http://www.speedtest.net/result/20010046097.png
+2026-12-10T14:07:14.030945Z,r510,23.54,84.300,22.099,14228,"Chicago, IL",Frontier,"Chicago, IL, US",,http://www.speedtest.net/result/20010065081.png

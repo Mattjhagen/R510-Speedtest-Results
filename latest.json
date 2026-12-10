@@ -1,24 +1,24 @@
 {
-  "download": 79304736.0528676,
-  "upload": 8336244.577262329,
-  "ping": 51.952,
+  "download": 84299819.86843157,
+  "upload": 22098935.898925286,
+  "ping": 23.54,
   "server": {
-    "url": "http://speedtest.ontarionet.net:8080/speedtest/upload.php",
-    "lat": "34.0633",
-    "lon": "-117.6509",
-    "name": "Ontario, CA",
+    "url": "http://chicago.il.speedtest.frontier.com:8080/speedtest/upload.php",
+    "lat": "41.8369",
+    "lon": "-87.6847",
+    "name": "Chicago, IL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "OntarioNet",
-    "id": "65064",
-    "host": "speedtest.ontarionet.net:8080",
-    "d": 2062.599471705383,
-    "latency": 51.952
+    "sponsor": "Frontier",
+    "id": "14228",
+    "host": "chicago.il.speedtest.frontier.com:8080",
+    "d": 691.601103150883,
+    "latency": 23.54
   },
-  "timestamp": "2026-12-10T14:02:14.527697Z",
-  "bytes_sent": 18718720,
-  "bytes_received": 99351716,
-  "share": "http://www.speedtest.net/result/20010046097.png",
+  "timestamp": "2026-12-10T14:07:14.030945Z",
+  "bytes_sent": 28753920,
+  "bytes_received": 105823396,
+  "share": "http://www.speedtest.net/result/20010065081.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-10T14:03:07Z",
+  "recorded_at": "2026-12-10T14:07:36Z",
   "host": "r510"
 }
