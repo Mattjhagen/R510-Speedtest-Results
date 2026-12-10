@@ -1421,3 +1421,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-10T00:32:11.227610Z,r510,31.761,104.687,23.439,22138,"Toronto, ON",University of Toronto,"Toronto, ON, CA",,http://www.speedtest.net/result/20007884503.png
 2026-12-10T00:37:11.097963Z,r510,72.989,86.465,24.122,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20007894031.png
 2026-12-10T00:42:11.117868Z,r510,62.277,54.538,14.073,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20007904160.png
+2026-12-10T00:47:10.787938Z,r510,59.478,38.114,12.750,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20007914149.png
