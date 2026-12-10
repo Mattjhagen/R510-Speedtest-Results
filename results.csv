@@ -1513,3 +1513,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-10T08:12:11.788417Z,r510,31.466,98.505,23.114,77249,"Ottawa, ON",TechMinds.ca Internet,"Ottawa, ON, CA",,http://www.speedtest.net/result/20008891334.png
 2026-12-10T08:17:11.974602Z,r510,33.956,101.141,23.828,77249,"Ottawa, ON",TechMinds.ca Internet,"Ottawa, ON, CA",,http://www.speedtest.net/result/20008904967.png
 2026-12-10T08:22:12.020331Z,r510,34.815,104.783,23.368,77249,"Ottawa, ON",TechMinds.ca Internet,"Ottawa, ON, CA",,http://www.speedtest.net/result/20008918052.png
+2026-12-10T08:27:12.255715Z,r510,34.018,97.055,24.057,77249,"Ottawa, ON",TechMinds.ca Internet,"Ottawa, ON, CA",,http://www.speedtest.net/result/20008931347.png
