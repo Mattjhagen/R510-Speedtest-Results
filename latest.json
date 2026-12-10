@@ -1,24 +1,24 @@
 {
-  "download": 105380800.44910434,
-  "upload": 23779435.46125813,
-  "ping": 32.475,
+  "download": 106824670.40609413,
+  "upload": 23816770.747016467,
+  "ping": 31.826,
   "server": {
-    "url": "http://stetobicoke.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.6205",
-    "lon": "-79.5132",
-    "name": "Etobicoke, ON",
+    "url": "http://sttoronto.rogers.com:8080/speedtest/upload.php",
+    "lat": "43.6481",
+    "lon": "-79.4042",
+    "name": "Toronto, ON",
     "country": "Canada",
     "cc": "CA",
     "sponsor": "Rogers",
-    "id": "46144",
-    "host": "stetobicoke.rogers.com:8080",
-    "d": 1372.9907193437773,
-    "latency": 32.475
+    "id": "46143",
+    "host": "sttoronto.rogers.com:8080",
+    "d": 1382.0142405219935,
+    "latency": 31.826
   },
-  "timestamp": "2026-12-10T04:22:11.094085Z",
-  "bytes_sent": 29810688,
-  "bytes_received": 131973402,
-  "share": "http://www.speedtest.net/result/20008349816.png",
+  "timestamp": "2026-12-10T04:27:10.979376Z",
+  "bytes_sent": 29917184,
+  "bytes_received": 133913094,
+  "share": "http://www.speedtest.net/result/20008360336.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-10T04:22:33Z",
+  "recorded_at": "2026-12-10T04:27:33Z",
   "host": "r510"
 }
