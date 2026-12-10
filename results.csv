@@ -1601,3 +1601,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-10T15:32:13.774058Z,r510,23.417,110.970,22.370,14228,"Chicago, IL",Frontier,"Chicago, IL, US",,http://www.speedtest.net/result/20010413296.png
 2026-12-10T15:37:14.378124Z,r510,46.713,70.431,13.894,27554,"Ephrata, PA",Uniti,"Ephrata, PA, US",,http://www.speedtest.net/result/20010432937.png
 2026-12-10T15:42:13.653348Z,r510,43.967,94.295,15.720,27554,"Ephrata, PA",Uniti,"Ephrata, PA, US",,http://www.speedtest.net/result/20010452453.png
+2026-12-10T15:47:13.806895Z,r510,43.911,96.313,13.512,27554,"Ephrata, PA",Uniti,"Ephrata, PA, US",,http://www.speedtest.net/result/20010472282.png
