@@ -1528,3 +1528,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-10T09:27:12.509316Z,r510,31.567,101.960,24.496,77249,"Ottawa, ON",TechMinds.ca Internet,"Ottawa, ON, CA",,http://www.speedtest.net/result/20009101167.png
 2026-12-10T09:32:11.668888Z,r510,34.124,88.817,23.792,77249,"Ottawa, ON",TechMinds.ca Internet,"Ottawa, ON, CA",,http://www.speedtest.net/result/20009115953.png
 2026-12-10T09:37:11.896537Z,r510,43.762,92.213,23.612,27554,"Ephrata, PA",Uniti,"Ephrata, PA, US",,http://www.speedtest.net/result/20009130569.png
+2026-12-10T09:42:12.532124Z,r510,45.558,93.746,23.028,27554,"Ephrata, PA",Uniti,"Ephrata, PA, US",,http://www.speedtest.net/result/20009145821.png
