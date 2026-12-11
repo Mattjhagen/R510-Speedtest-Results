@@ -1,7 +1,7 @@
 {
-  "download": 79151968.57620242,
-  "upload": 6691376.619659184,
-  "ping": 60.264,
+  "download": 72270232.8205904,
+  "upload": 7206562.468221957,
+  "ping": 60.449,
   "server": {
     "url": "http://ftmyfl-speedtest.i3broadband.com:8080/speedtest/upload.php",
     "lat": "26.6317",
@@ -13,12 +13,12 @@
     "id": "75849",
     "host": "ftmyfl-speedtest.i3broadband.com:8080",
     "d": 2075.6435951950616,
-    "latency": 60.264
+    "latency": 60.449
   },
-  "timestamp": "2026-12-11T03:47:14.869471Z",
-  "bytes_sent": 9101312,
-  "bytes_received": 100718462,
-  "share": "http://www.speedtest.net/result/20012396986.png",
+  "timestamp": "2026-12-11T03:52:15.415937Z",
+  "bytes_sent": 9420800,
+  "bytes_received": 90956788,
+  "share": "http://www.speedtest.net/result/20012406824.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-11T03:48:08Z",
+  "recorded_at": "2026-12-11T03:53:09Z",
   "host": "r510"
 }
