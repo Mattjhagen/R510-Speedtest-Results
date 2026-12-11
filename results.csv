@@ -1850,3 +1850,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-11T14:17:15.774373Z,r510,46.261,91.192,22.648,27554,"Ephrata, PA",Uniti,"Ephrata, PA, US",,http://www.speedtest.net/result/20014146358.png
 2026-12-11T14:22:16.481490Z,r510,24.5,112.052,23.823,71947,"Chicago, IL",EZEE Fiber,"Chicago, IL, US",,http://www.speedtest.net/result/20014166600.png
 2026-12-11T14:27:15.588493Z,r510,23.584,95.031,22.815,71947,"Chicago, IL",EZEE Fiber,"Chicago, IL, US",,http://www.speedtest.net/result/20014186746.png
+2026-12-11T14:32:16.276716Z,r510,23.914,92.314,23.490,71947,"Chicago, IL",EZEE Fiber,"Chicago, IL, US",,http://www.speedtest.net/result/20014206922.png
