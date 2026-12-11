@@ -1957,3 +1957,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-11T23:12:20.464943Z,r510,50.765,100.886,22.044,70742,"Live Oak, FL",Uniti,"Live Oak, FL, US",,http://www.speedtest.net/result/20015907932.png
 2026-12-11T23:17:20.158813Z,r510,51.867,88.158,21.349,70742,"Live Oak, FL",Uniti,"Live Oak, FL, US",,http://www.speedtest.net/result/20015917518.png
 2026-12-11T23:22:20.465093Z,r510,84.213,90.174,12.872,38627,Caracas,Fibex Telecom,"Caracas, VE",,http://www.speedtest.net/result/20015926904.png
+2026-12-11T23:27:19.738236Z,r510,83.35,85.312,10.882,38627,Caracas,Fibex Telecom,"Caracas, VE",,http://www.speedtest.net/result/20015936127.png
