@@ -1772,3 +1772,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-11T07:37:15.798372Z,r510,39.97,62.938,12.875,48043,"Atlanta, GA",Melbicom,"Atlanta, GA, US",,http://www.speedtest.net/result/20012889747.png
 2026-12-11T07:42:16.278165Z,r510,38.554,108.739,13.659,48043,"Atlanta, GA",Melbicom,"Atlanta, GA, US",,http://www.speedtest.net/result/20012902442.png
 2026-12-11T07:47:15.626635Z,r510,40.351,95.529,12.369,48043,"Atlanta, GA",Melbicom,"Atlanta, GA, US",,http://www.speedtest.net/result/20012914656.png
+2026-12-11T07:52:16.356299Z,r510,91.158,64.669,10.485,8829,"Anniston, AL",Sparklight,"Anniston, AL, US",,http://www.speedtest.net/result/20012926950.png
