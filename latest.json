@@ -1,7 +1,7 @@
 {
-  "download": 86774133.15328081,
-  "upload": 23436943.46391931,
-  "ping": 23.72,
+  "download": 102293119.72805306,
+  "upload": 12563254.0444724,
+  "ping": 23.622,
   "server": {
     "url": "http://ord-cos1-ookla-1.99.network:8080/speedtest/upload.php",
     "lat": "41.8832",
@@ -13,12 +13,12 @@
     "id": "41671",
     "host": "ord-cos1-ookla-1.99.network:8080",
     "d": 696.1868736711656,
-    "latency": 23.72
+    "latency": 23.622
   },
-  "timestamp": "2026-12-11T17:07:17.711602Z",
-  "bytes_sent": 3375104,
-  "bytes_received": 134913660,
-  "share": "http://www.speedtest.net/result/20014816619.png",
+  "timestamp": "2026-12-11T17:12:17.720671Z",
+  "bytes_sent": 3407872,
+  "bytes_received": 128734608,
+  "share": "http://www.speedtest.net/result/20014835899.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-11T17:07:33Z",
+  "recorded_at": "2026-12-11T17:12:31Z",
   "host": "r510"
 }
