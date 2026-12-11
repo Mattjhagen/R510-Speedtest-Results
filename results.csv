@@ -1717,3 +1717,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-11T03:02:20.223706Z,r510,102.25,24.453,5.968,75849,"Fort Myers, FL",I3 Broadband,"Fort Myers, FL, US",,http://www.speedtest.net/result/20012309433.png
 2026-12-11T03:07:15.391235Z,r510,58.318,80.902,7.062,75849,"Fort Myers, FL",I3 Broadband,"Fort Myers, FL, US",,http://www.speedtest.net/result/20012318708.png
 2026-12-11T03:12:14.839661Z,r510,68.199,59.856,7.426,75849,"Fort Myers, FL",I3 Broadband,"Fort Myers, FL, US",,http://www.speedtest.net/result/20012328986.png
+2026-12-11T03:17:15.396797Z,r510,65.571,82.020,7.768,75849,"Fort Myers, FL",I3 Broadband,"Fort Myers, FL, US",,http://www.speedtest.net/result/20012338761.png
