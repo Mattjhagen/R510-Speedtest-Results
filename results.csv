@@ -1696,3 +1696,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-11T01:17:14.347858Z,r510,45.491,101.476,14.345,14757,"Pineville, NC",Pineville Fiber,"Pineville, NC, US",,http://www.speedtest.net/result/20012106869.png
 2026-12-11T01:22:13.651979Z,r510,43.724,88.015,11.802,14757,"Pineville, NC",Pineville Fiber,"Pineville, NC, US",,http://www.speedtest.net/result/20012116061.png
 2026-12-11T01:27:14.335848Z,r510,44.371,89.365,14.885,14757,"Pineville, NC",Pineville Fiber,"Pineville, NC, US",,http://www.speedtest.net/result/20012124987.png
+2026-12-11T01:32:14.450111Z,r510,45.463,77.958,17.452,14757,"Pineville, NC",Pineville Fiber,"Pineville, NC, US",,http://www.speedtest.net/result/20012134466.png
