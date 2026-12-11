@@ -1,24 +1,24 @@
 {
-  "download": 51163611.13226127,
-  "upload": 9193147.001042172,
-  "ping": 97.56,
+  "download": 98518525.42375849,
+  "upload": 12552823.359881248,
+  "ping": 40.862,
   "server": {
-    "url": "http://anniston1.cabospeed.com:8080/speedtest/upload.php",
-    "lat": "33.6623",
-    "lon": "-85.8301",
-    "name": "Anniston, AL",
+    "url": "http://speedtest-atl.melbicom.net:8080/speedtest/upload.php",
+    "lat": "33.7483",
+    "lon": "-84.3911",
+    "name": "Atlanta, GA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Sparklight",
-    "id": "8829",
-    "host": "anniston1.cabospeed.com:8080",
-    "d": 1227.323898008973,
-    "latency": 97.56
+    "sponsor": "Melbicom",
+    "id": "48043",
+    "host": "speedtest-atl.melbicom.net:8080",
+    "d": 1315.6586760637645,
+    "latency": 40.862
   },
-  "timestamp": "2026-12-11T07:02:16.060387Z",
-  "bytes_sent": 11608064,
-  "bytes_received": 64067714,
-  "share": "http://www.speedtest.net/result/20012806243.png",
+  "timestamp": "2026-12-11T07:07:16.348195Z",
+  "bytes_sent": 16809984,
+  "bytes_received": 123251876,
+  "share": "http://www.speedtest.net/result/20012817966.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-11T07:02:38Z",
+  "recorded_at": "2026-12-11T07:07:39Z",
   "host": "r510"
 }
