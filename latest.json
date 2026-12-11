@@ -1,24 +1,24 @@
 {
-  "download": 95214528.92230283,
-  "upload": 14048598.383075057,
-  "ping": 38.971,
+  "download": 93038579.4464099,
+  "upload": 9332345.10843939,
+  "ping": 70.925,
   "server": {
-    "url": "http://speedtest-atl.melbicom.net:8080/speedtest/upload.php",
-    "lat": "33.7483",
-    "lon": "-84.3911",
-    "name": "Atlanta, GA",
+    "url": "http://fort-myers.speedtest.centurylink.net:8080/speedtest/upload.php",
+    "lat": "26.6317",
+    "lon": "-81.8572",
+    "name": "Fort Myers, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Melbicom",
-    "id": "48043",
-    "host": "speedtest-atl.melbicom.net:8080",
-    "d": 1315.6586760637645,
-    "latency": 38.971
+    "sponsor": "CenturyLink",
+    "id": "10148",
+    "host": "fort-myers.speedtest.centurylink.net:8080",
+    "d": 2075.6435951950616,
+    "latency": 70.925
   },
-  "timestamp": "2026-12-11T08:17:16.151524Z",
-  "bytes_sent": 17784832,
-  "bytes_received": 119142682,
-  "share": "http://www.speedtest.net/result/20012989686.png",
+  "timestamp": "2026-12-11T08:22:15.689972Z",
+  "bytes_sent": 15433728,
+  "bytes_received": 118588938,
+  "share": "http://www.speedtest.net/result/20013002156.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-11T08:17:39Z",
+  "recorded_at": "2026-12-11T08:22:42Z",
   "host": "r510"
 }
