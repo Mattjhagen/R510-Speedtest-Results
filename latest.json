@@ -1,24 +1,24 @@
 {
-  "download": 88157951.85669464,
-  "upload": 21348502.907547634,
-  "ping": 51.867,
+  "download": 90174025.95950353,
+  "upload": 12872187.179224262,
+  "ping": 84.213,
   "server": {
-    "url": "http://liveoak02.speedtest.windstream.net:8080/speedtest/upload.php",
-    "lat": "30.2949",
-    "lon": "-82.9840",
-    "name": "Live Oak, FL",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "Uniti",
-    "id": "70742",
-    "host": "liveoak02.speedtest.windstream.net:8080",
-    "d": 1685.2745579250752,
-    "latency": 51.867
+    "url": "http://speedtest-caracas.fibextelecom.net:8080/speedtest/upload.php",
+    "lat": "10.5000",
+    "lon": "-66.8992",
+    "name": "Caracas",
+    "country": "Venezuela",
+    "cc": "VE",
+    "sponsor": "Fibex Telecom",
+    "id": "38627",
+    "host": "speedtest-caracas.fibextelecom.net:8080",
+    "d": 4444.445887250123,
+    "latency": 84.213
   },
-  "timestamp": "2026-12-11T23:17:20.158813Z",
-  "bytes_sent": 28229632,
-  "bytes_received": 110797082,
-  "share": "http://www.speedtest.net/result/20015917518.png",
+  "timestamp": "2026-12-11T23:22:20.465093Z",
+  "bytes_sent": 17645568,
+  "bytes_received": 113046638,
+  "share": "http://www.speedtest.net/result/20015926904.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-11T23:17:44Z",
+  "recorded_at": "2026-12-11T23:22:46Z",
   "host": "r510"
 }
