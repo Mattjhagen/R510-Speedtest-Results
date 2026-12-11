@@ -1920,3 +1920,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-11T20:07:24.546415Z,r510,63.98,10.732,14.453,53404,"Indianapolis, IN",Brightspeed,"Indianapolis, IN, US",,http://www.speedtest.net/result/20015436446.png
 2026-12-11T20:12:18.964083Z,r510,35.032,93.596,23.247,53404,"Indianapolis, IN",Brightspeed,"Indianapolis, IN, US",,http://www.speedtest.net/result/20015452033.png
 2026-12-11T20:17:18.577071Z,r510,57.933,86.335,23.111,53404,"Indianapolis, IN",Brightspeed,"Indianapolis, IN, US",,http://www.speedtest.net/result/20015467701.png
+2026-12-11T20:22:19.332021Z,r510,50.774,61.476,19.432,70742,"Live Oak, FL",Uniti,"Live Oak, FL, US",,http://www.speedtest.net/result/20015483050.png
