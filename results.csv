@@ -1779,3 +1779,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-11T08:12:16.093015Z,r510,39.8,107.602,12.367,48043,"Atlanta, GA",Melbicom,"Atlanta, GA, US",,http://www.speedtest.net/result/20012977019.png
 2026-12-11T08:17:16.151524Z,r510,38.971,95.215,14.049,48043,"Atlanta, GA",Melbicom,"Atlanta, GA, US",,http://www.speedtest.net/result/20012989686.png
 2026-12-11T08:22:15.689972Z,r510,70.925,93.039,9.332,10148,"Fort Myers, FL",CenturyLink,"Fort Myers, FL, US",,http://www.speedtest.net/result/20013002156.png
+2026-12-11T08:27:15.681929Z,r510,64.145,79.208,11.037,10148,"Fort Myers, FL",CenturyLink,"Fort Myers, FL, US",,http://www.speedtest.net/result/20013014597.png
