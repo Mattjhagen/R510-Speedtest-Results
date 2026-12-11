@@ -1707,3 +1707,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-11T02:12:14.596151Z,r510,43.864,94.041,13.102,14757,"Pineville, NC",Pineville Fiber,"Pineville, NC, US",,http://www.speedtest.net/result/20012210610.png
 2026-12-11T02:17:14.744756Z,r510,44.006,56.403,15.160,14757,"Pineville, NC",Pineville Fiber,"Pineville, NC, US",,http://www.speedtest.net/result/20012220382.png
 2026-12-11T02:22:14.799234Z,r510,65.866,88.415,8.871,75849,"Fort Myers, FL",I3 Broadband,"Fort Myers, FL, US",,http://www.speedtest.net/result/20012230830.png
+2026-12-11T02:27:14.751171Z,r510,68.72,64.868,7.151,75849,"Fort Myers, FL",I3 Broadband,"Fort Myers, FL, US",,http://www.speedtest.net/result/20012240482.png
