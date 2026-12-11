@@ -1823,3 +1823,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-11T11:52:15.902150Z,r510,46.575,82.851,23.790,27554,"Ephrata, PA",Uniti,"Ephrata, PA, US",,http://www.speedtest.net/result/20013611516.png
 2026-12-11T11:57:16.116480Z,r510,46.902,97.604,23.727,27554,"Ephrata, PA",Uniti,"Ephrata, PA, US",,http://www.speedtest.net/result/20013627531.png
 2026-12-11T12:02:16.515334Z,r510,47.496,22.513,22.921,27554,"Ephrata, PA",Uniti,"Ephrata, PA, US",,http://www.speedtest.net/result/20013644427.png
+2026-12-11T12:07:15.781654Z,r510,47.01,87.471,22.648,27554,"Ephrata, PA",Uniti,"Ephrata, PA, US",,http://www.speedtest.net/result/20013660870.png
