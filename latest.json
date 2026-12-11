@@ -1,7 +1,7 @@
 {
-  "download": 97077073.89833464,
-  "upload": 10877515.671596358,
-  "ping": 66.484,
+  "download": 82394010.93129225,
+  "upload": 8496779.862922877,
+  "ping": 66.012,
   "server": {
     "url": "http://fort-myers.speedtest.centurylink.net:8080/speedtest/upload.php",
     "lat": "26.6317",
@@ -13,12 +13,12 @@
     "id": "10148",
     "host": "fort-myers.speedtest.centurylink.net:8080",
     "d": 2075.6435951950616,
-    "latency": 66.484
+    "latency": 66.012
   },
-  "timestamp": "2026-12-11T10:42:15.950320Z",
+  "timestamp": "2026-12-11T10:47:15.655921Z",
   "bytes_sent": 13713408,
-  "bytes_received": 121597328,
-  "share": "http://www.speedtest.net/result/20013395605.png",
+  "bytes_received": 105082574,
+  "share": "http://www.speedtest.net/result/20013410728.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-11T10:42:38Z",
+  "recorded_at": "2026-12-11T10:47:41Z",
   "host": "r510"
 }
