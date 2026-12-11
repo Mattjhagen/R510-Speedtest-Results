@@ -1888,3 +1888,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-11T17:27:17.991902Z,r510,36.207,31.562,22.625,53404,"Indianapolis, IN",Brightspeed,"Indianapolis, IN, US",,http://www.speedtest.net/result/20014892876.png
 2026-12-11T17:32:18.220149Z,r510,35.663,46.546,22.774,53404,"Indianapolis, IN",Brightspeed,"Indianapolis, IN, US",,http://www.speedtest.net/result/20014911094.png
 2026-12-11T17:37:17.921220Z,r510,39.33,27.730,23.284,53404,"Indianapolis, IN",Brightspeed,"Indianapolis, IN, US",,http://www.speedtest.net/result/20014929103.png
+2026-12-11T17:42:18.006348Z,r510,35.75,91.893,23.781,53404,"Indianapolis, IN",Brightspeed,"Indianapolis, IN, US",,http://www.speedtest.net/result/20014947431.png
