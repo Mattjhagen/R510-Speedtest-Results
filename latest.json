@@ -1,7 +1,7 @@
 {
-  "download": 111227321.90525022,
-  "upload": 22066843.469989765,
-  "ping": 29.077,
+  "download": 111805300.42550857,
+  "upload": 23258314.040801194,
+  "ping": 25.427,
   "server": {
     "url": "http://chicago02.speedtest.windstream.net:8080/speedtest/upload.php",
     "lat": "41.8369",
@@ -12,17 +12,17 @@
     "sponsor": "Uniti",
     "id": "17384",
     "host": "chicago02.speedtest.windstream.net:8080",
-    "d": 977.1181353014729,
-    "latency": 29.077
+    "d": 691.601103150883,
+    "latency": 25.427
   },
-  "timestamp": "2026-12-12T03:07:22.140211Z",
-  "bytes_sent": 28205056,
-  "bytes_received": 139261328,
-  "share": "http://www.speedtest.net/result/20016320665.png",
+  "timestamp": "2026-12-12T03:12:21.818786Z",
+  "bytes_sent": 29130752,
+  "bytes_received": 139947408,
+  "share": "http://www.speedtest.net/result/20016330019.png",
   "client": {
-    "lat": "37.751",
-    "lon": "-97.822",
-    "isp": "AT&T Wireless",
+    "lat": "41.2442",
+    "lon": "-95.9599",
+    "isp": "Cox Communications",
     "isprating": "3.7",
     "rating": "0",
     "ispdlavg": "0",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-12T03:07:44Z",
+  "recorded_at": "2026-12-12T03:12:43Z",
   "host": "r510"
 }
