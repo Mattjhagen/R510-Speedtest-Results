@@ -1,24 +1,24 @@
 {
-  "download": 91317327.97063068,
-  "upload": 21345015.277358256,
-  "ping": 48.174,
+  "download": 83824632.57892044,
+  "upload": 21603142.686983433,
+  "ping": 44.152,
   "server": {
-    "url": "http://stkanata.rogers.com:8080/speedtest/upload.php",
-    "lat": "45.3088",
-    "lon": "-75.8987",
-    "name": "Kanata, ON",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "Rogers",
-    "id": "47539",
-    "host": "stkanata.rogers.com:8080",
-    "d": 1680.8076657089505,
-    "latency": 48.174
+    "url": "http://ewr.speedtest.contabo.net:8080/speedtest/upload.php",
+    "lat": "40.8356",
+    "lon": "-74.0857",
+    "name": "Carlstadt, NJ",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "Contabo",
+    "id": "73509",
+    "host": "ewr.speedtest.contabo.net:8080",
+    "d": 1830.2803795402463,
+    "latency": 44.152
   },
-  "timestamp": "2026-12-12T17:15:35.804371Z",
-  "bytes_sent": 26927104,
-  "bytes_received": 114401562,
-  "share": "http://www.speedtest.net/result/20018540617.png",
+  "timestamp": "2026-12-12T17:20:36.170140Z",
+  "bytes_sent": 27279360,
+  "bytes_received": 104945616,
+  "share": "http://www.speedtest.net/result/20018557120.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-12T17:15:58Z",
+  "recorded_at": "2026-12-12T17:21:05Z",
   "host": "r510"
 }
