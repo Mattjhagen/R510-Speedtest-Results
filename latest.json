@@ -1,24 +1,24 @@
 {
-  "download": 24843549.895028893,
-  "upload": 1594274.556763299,
-  "ping": null,
+  "download": 4481841.00359707,
+  "upload": 5422100.383436719,
+  "ping": 189.845,
   "server": {
-    "url": "http://stkanata.rogers.com:8080/speedtest/upload.php",
-    "lat": "45.3088",
-    "lon": "-75.8987",
-    "name": "Kanata, ON",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "Rogers",
-    "id": "47539",
-    "host": "stkanata.rogers.com:8080",
-    "d": 1680.8076657089505,
-    "latency": null
+    "url": "http://speedtest.vt.mycci.net:8080/speedtest/upload.php",
+    "lat": "44.4667",
+    "lon": "-73.1500",
+    "name": "South Burlington, VT",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "Fidium",
+    "id": "69057",
+    "host": "speedtest.vt.mycci.net:8080",
+    "d": 1887.0525230460942,
+    "latency": 189.845
   },
-  "timestamp": "2026-12-12T16:50:36.352584Z",
-  "bytes_sent": 3973120,
-  "bytes_received": 31139312,
-  "share": "http://www.speedtest.net/result/20018457511.png",
+  "timestamp": "2026-12-12T16:55:36.253989Z",
+  "bytes_sent": 8577024,
+  "bytes_received": 10216392,
+  "share": "http://www.speedtest.net/result/20018474293.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-12T16:51:14Z",
+  "recorded_at": "2026-12-12T16:56:16Z",
   "host": "r510"
 }
