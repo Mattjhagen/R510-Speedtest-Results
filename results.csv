@@ -2107,3 +2107,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-12T11:42:23.927780Z,r510,59.671,90.973,17.988,17170,"Tampa, FL",Spectrum,"Tampa, FL, US",,http://www.speedtest.net/result/20017442095.png
 2026-12-12T11:47:23.697662Z,r510,57.515,101.496,20.501,17170,"Tampa, FL",Spectrum,"Tampa, FL, US",,http://www.speedtest.net/result/20017455773.png
 2026-12-12T11:52:23.738075Z,r510,57.412,106.380,18.130,17170,"Tampa, FL",Spectrum,"Tampa, FL, US",,http://www.speedtest.net/result/20017469730.png
+2026-12-12T11:57:24.317821Z,r510,58.597,53.266,18.972,17170,"Tampa, FL",Spectrum,"Tampa, FL, US",,http://www.speedtest.net/result/20017483777.png
