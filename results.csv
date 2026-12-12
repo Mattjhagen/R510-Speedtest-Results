@@ -2161,3 +2161,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-12T16:20:36.072114Z,r510,48.594,27.005,16.874,47539,"Kanata, ON",Rogers,"Kanata, ON, CA",,http://www.speedtest.net/result/20018355777.png
 2026-12-12T16:25:35.806080Z,r510,84.501,5.963,3.074,47343,"Cornwall, ON",Rogers Wireless,"Cornwall, ON, CA",,http://www.speedtest.net/result/20018373630.png
 2026-12-12T16:30:35.959657Z,r510,53.323,9.117,14.055,47343,"Cornwall, ON",Rogers Wireless,"Cornwall, ON, CA",,http://www.speedtest.net/result/20018389978.png
+2026-12-12T16:35:36.402706Z,r510,52.308,10.790,15.532,47343,"Cornwall, ON",Rogers Wireless,"Cornwall, ON, CA",,http://www.speedtest.net/result/20018407784.png
