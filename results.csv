@@ -2064,3 +2064,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-12T08:07:24.228608Z,r510,39.663,67.467,20.187,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20016906932.png
 2026-12-12T08:12:24.273051Z,r510,40.939,67.366,20.958,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20016918691.png
 2026-12-12T08:17:23.749526Z,r510,40.998,58.653,21.820,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20016929555.png
+2026-12-12T08:22:24.265942Z,r510,34.157,104.240,22.096,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20016939368.png
