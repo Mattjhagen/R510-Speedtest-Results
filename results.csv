@@ -2030,3 +2030,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-12T05:17:24.395821Z,r510,22.954,48.641,22.252,17384,"Chicago, IL",Uniti,"Chicago, IL, US",,http://www.speedtest.net/result/20016559525.png
 2026-12-12T05:22:24.249953Z,r510,41.631,48.254,19.176,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20016569757.png
 2026-12-12T05:27:24.039220Z,r510,42.556,63.797,21.175,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20016579250.png
+2026-12-12T05:32:23.711938Z,r510,45.271,58.333,19.957,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20016588581.png
