@@ -2208,3 +2208,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-12T20:15:36.879306Z,r510,47.909,80.550,11.758,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20019074941.png
 2026-12-12T20:20:37.433239Z,r510,38.787,75.910,18.994,64881,"New York, NY",EdgeUno,"New York, NY, US",,http://www.speedtest.net/result/20019087538.png
 2026-12-12T20:25:37.511472Z,r510,38.584,90.842,19.696,64881,"New York, NY",EdgeUno,"New York, NY, US",,http://www.speedtest.net/result/20019100082.png
+2026-12-12T20:30:37.426922Z,r510,38.491,101.021,23.095,64881,"New York, NY",EdgeUno,"New York, NY, US",,http://www.speedtest.net/result/20019112757.png
