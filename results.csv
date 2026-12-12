@@ -1975,3 +1975,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-12T00:42:21.410417Z,r510,97.702,75.795,5.865,38627,Caracas,Fibex Telecom,"Caracas, VE",,http://www.speedtest.net/result/20016069996.png
 2026-12-12T00:47:21.522972Z,r510,112.602,68.736,7.138,56103,Caracas,Fresh Techs,"Caracas, VE",,http://www.speedtest.net/result/20016078326.png
 2026-12-12T00:52:22.112339Z,r510,127.511,28.305,11.960,56103,Caracas,Fresh Techs,"Caracas, VE",,http://www.speedtest.net/result/20016086569.png
+2026-12-12T00:57:22.032122Z,r510,92.294,51.019,6.627,56103,Caracas,Fresh Techs,"Caracas, VE",,http://www.speedtest.net/result/20016094947.png
