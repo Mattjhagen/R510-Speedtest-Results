@@ -1,7 +1,7 @@
 {
-  "download": 88923878.59958872,
-  "upload": 20976666.486991532,
-  "ping": 50.933,
+  "download": 57850034.85484078,
+  "upload": 19106440.267787892,
+  "ping": 51.994,
   "server": {
     "url": "http://stcornwallwireless.rogers.com:8080/speedtest/upload.php",
     "lat": "45.0213",
@@ -13,12 +13,12 @@
     "id": "47343",
     "host": "stcornwallwireless.rogers.com:8080",
     "d": 1767.5660968205561,
-    "latency": 50.933
+    "latency": 51.994
   },
-  "timestamp": "2026-12-12T17:00:35.793169Z",
-  "bytes_sent": 26517504,
-  "bytes_received": 111368062,
-  "share": "http://www.speedtest.net/result/20018490095.png",
+  "timestamp": "2026-12-12T17:05:35.930807Z",
+  "bytes_sent": 23994368,
+  "bytes_received": 72486135,
+  "share": "http://www.speedtest.net/result/20018506907.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-12T17:00:58Z",
+  "recorded_at": "2026-12-12T17:05:59Z",
   "host": "r510"
 }
