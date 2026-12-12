@@ -1,24 +1,24 @@
 {
-  "download": 104239974.25948572,
-  "upload": 22096295.996995084,
-  "ping": 34.157,
+  "download": 89238548.85267553,
+  "upload": 20429054.148266055,
+  "ping": 32.98,
   "server": {
-    "url": "http://speedtest.tor.fdcservers.net:8080/speedtest/upload.php",
-    "lat": "43.6481",
-    "lon": "-79.4042",
-    "name": "Toronto, ON",
+    "url": "http://strichmondhill.rogers.com:8080/speedtest/upload.php",
+    "lat": "43.8828",
+    "lon": "-79.4403",
+    "name": "Richmond Hill, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "fdcservers.net",
-    "id": "9911",
-    "host": "speedtest.tor.fdcservers.net:8080",
-    "d": 1382.0142405219935,
-    "latency": 34.157
+    "sponsor": "Rogers",
+    "id": "46145",
+    "host": "strichmondhill.rogers.com:8080",
+    "d": 1381.8566837715787,
+    "latency": 32.98
   },
-  "timestamp": "2026-12-12T08:22:24.265942Z",
-  "bytes_sent": 28229632,
-  "bytes_received": 131312134,
-  "share": "http://www.speedtest.net/result/20016939368.png",
+  "timestamp": "2026-12-12T08:27:23.750756Z",
+  "bytes_sent": 26558464,
+  "bytes_received": 111731876,
+  "share": "http://www.speedtest.net/result/20016951551.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-12T08:22:47Z",
+  "recorded_at": "2026-12-12T08:28:16Z",
   "host": "r510"
 }
