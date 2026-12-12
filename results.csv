@@ -2080,3 +2080,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-12T09:27:23.872927Z,r510,34.575,107.737,15.508,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20017091395.png
 2026-12-12T09:32:23.558564Z,r510,33.904,99.391,20.534,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20017102240.png
 2026-12-12T09:37:23.599232Z,r510,34.405,108.531,18.542,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20017116524.png
+2026-12-12T09:42:24.138845Z,r510,33.664,74.054,16.521,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20017129112.png
