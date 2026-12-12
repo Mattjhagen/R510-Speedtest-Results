@@ -2135,3 +2135,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-12T14:05:33.618630Z,r510,57.569,100.070,19.296,17170,"Tampa, FL",Spectrum,"Tampa, FL, US",,http://www.speedtest.net/result/20017888338.png
 2026-12-12T14:10:34.150704Z,r510,58.781,92.688,19.299,17170,"Tampa, FL",Spectrum,"Tampa, FL, US",,http://www.speedtest.net/result/20017905114.png
 2026-12-12T14:15:33.816502Z,r510,58.303,97.992,17.925,17170,"Tampa, FL",Spectrum,"Tampa, FL, US",,http://www.speedtest.net/result/20017922756.png
+2026-12-12T14:20:34.239170Z,r510,51.327,84.706,19.252,47343,"Cornwall, ON",Rogers Wireless,"Cornwall, ON, CA",,http://www.speedtest.net/result/20017939612.png
