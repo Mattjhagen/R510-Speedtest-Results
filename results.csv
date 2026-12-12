@@ -2066,3 +2066,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-12T08:17:23.749526Z,r510,40.998,58.653,21.820,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20016929555.png
 2026-12-12T08:22:24.265942Z,r510,34.157,104.240,22.096,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20016939368.png
 2026-12-12T08:27:23.750756Z,r510,32.98,89.239,20.429,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20016951551.png
+2026-12-12T08:32:23.622239Z,r510,32.924,106.634,21.939,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20016962627.png
