@@ -2068,3 +2068,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-12T08:27:23.750756Z,r510,32.98,89.239,20.429,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20016951551.png
 2026-12-12T08:32:23.622239Z,r510,32.924,106.634,21.939,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20016962627.png
 2026-12-12T08:37:23.793488Z,r510,32.89,102.450,21.707,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20016975648.png
+2026-12-12T08:42:23.810912Z,r510,33.023,94.727,22.556,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20016985739.png
