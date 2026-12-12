@@ -2073,3 +2073,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-12T08:52:23.568534Z,r510,34.372,105.790,20.518,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20017010349.png
 2026-12-12T08:57:24.411198Z,r510,33.62,94.822,20.211,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20017020510.png
 2026-12-12T09:02:24.085054Z,r510,34.152,102.814,22.283,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20017032226.png
+2026-12-12T09:07:23.930305Z,r510,32.676,105.545,21.776,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20017045130.png
