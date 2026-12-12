@@ -1,24 +1,24 @@
 {
-  "download": 2174612.3687341283,
-  "upload": 3240841.074700963,
-  "ping": 144.658,
+  "download": 89237629.2792015,
+  "upload": 15809676.805316806,
+  "ping": 53.387,
   "server": {
-    "url": "http://stcornwallwireless.rogers.com:8080/speedtest/upload.php",
-    "lat": "45.0213",
-    "lon": "-74.7303",
-    "name": "Cornwall, ON",
+    "url": "http://stkanata.rogers.com:8080/speedtest/upload.php",
+    "lat": "45.3088",
+    "lon": "-75.8987",
+    "name": "Kanata, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "Rogers Wireless",
-    "id": "47343",
-    "host": "stcornwallwireless.rogers.com:8080",
-    "d": 1767.5660968205561,
-    "latency": 144.658
+    "sponsor": "Rogers",
+    "id": "47539",
+    "host": "stkanata.rogers.com:8080",
+    "d": 1680.8076657089505,
+    "latency": 53.387
   },
-  "timestamp": "2026-12-12T15:10:36.043026Z",
-  "bytes_sent": 4538368,
-  "bytes_received": 3542664,
-  "share": "http://www.speedtest.net/result/20018112614.png",
+  "timestamp": "2026-12-12T15:15:35.668909Z",
+  "bytes_sent": 20422656,
+  "bytes_received": 112561316,
+  "share": "http://www.speedtest.net/result/20018130177.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-12T15:11:03Z",
+  "recorded_at": "2026-12-12T15:15:58Z",
   "host": "r510"
 }
