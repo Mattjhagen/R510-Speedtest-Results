@@ -2100,3 +2100,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-12T11:07:23.768638Z,r510,33.791,88.907,19.305,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20017347635.png
 2026-12-12T11:12:24.359759Z,r510,33.878,102.523,20.090,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20017359752.png
 2026-12-12T11:17:24.260527Z,r510,34.211,104.863,22.493,46145,"Richmond Hill, ON",Rogers,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20017373056.png
+2026-12-12T11:22:24.098240Z,r510,62.067,91.567,19.733,17170,"Tampa, FL",Spectrum,"Tampa, FL, US",,http://www.speedtest.net/result/20017386430.png
