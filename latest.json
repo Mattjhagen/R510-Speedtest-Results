@@ -1,24 +1,24 @@
 {
-  "download": 51680064.97711024,
-  "upload": 5718221.745304519,
-  "ping": 101.039,
+  "download": 107766383.33431615,
+  "upload": 22780598.10569348,
+  "ping": 25.79,
   "server": {
-    "url": "http://speedtest2.freshtechs.com.ve:8080/speedtest/upload.php",
-    "lat": "10.5000",
-    "lon": "-66.8992",
-    "name": "Caracas",
-    "country": "Venezuela",
-    "cc": "VE",
-    "sponsor": "Fresh Techs",
-    "id": "56103",
-    "host": "speedtest2.freshtechs.com.ve:8080",
-    "d": 4444.445887250123,
-    "latency": 101.039
+    "url": "http://chicago02.speedtest.windstream.net:8080/speedtest/upload.php",
+    "lat": "41.8369",
+    "lon": "-87.6847",
+    "name": "Chicago, IL",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "Uniti",
+    "id": "17384",
+    "host": "chicago02.speedtest.windstream.net:8080",
+    "d": 691.601103150883,
+    "latency": 25.79
   },
-  "timestamp": "2026-12-12T02:17:22.473885Z",
-  "bytes_sent": 7798784,
-  "bytes_received": 68915976,
-  "share": "http://www.speedtest.net/result/20016232236.png",
+  "timestamp": "2026-12-12T02:22:22.160743Z",
+  "bytes_sent": 29032448,
+  "bytes_received": 135059974,
+  "share": "http://www.speedtest.net/result/20016240515.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-12T02:17:53Z",
+  "recorded_at": "2026-12-12T02:22:44Z",
   "host": "r510"
 }

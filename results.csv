@@ -1992,3 +1992,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-12T02:07:21.984154Z,r510,85.363,87.198,16.668,38627,Caracas,Fibex Telecom,"Caracas, VE",,http://www.speedtest.net/result/20016214353.png
 2026-12-12T02:12:22.064626Z,r510,91.734,57.346,7.950,56103,Caracas,Fresh Techs,"Caracas, VE",,http://www.speedtest.net/result/20016223458.png
 2026-12-12T02:17:22.473885Z,r510,101.039,51.680,5.718,56103,Caracas,Fresh Techs,"Caracas, VE",,http://www.speedtest.net/result/20016232236.png
+2026-12-12T02:22:22.160743Z,r510,25.79,107.766,22.781,17384,"Chicago, IL",Uniti,"Chicago, IL, US",,http://www.speedtest.net/result/20016240515.png
