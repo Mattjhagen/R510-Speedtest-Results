@@ -1,7 +1,7 @@
 {
-  "download": 79615789.24972436,
-  "upload": 4033741.219794658,
-  "ping": 98.095,
+  "download": 84901416.56730114,
+  "upload": 2662599.8373937476,
+  "ping": 107.192,
   "server": {
     "url": "http://speedtest-caracas.fibextelecom.net:8080/speedtest/upload.php",
     "lat": "10.5000",
@@ -13,12 +13,12 @@
     "id": "38627",
     "host": "speedtest-caracas.fibextelecom.net:8080",
     "d": 4444.445887250123,
-    "latency": 98.095
+    "latency": 107.192
   },
-  "timestamp": "2026-12-12T01:07:21.865590Z",
-  "bytes_sent": 7593984,
-  "bytes_received": 100669722,
-  "share": "http://www.speedtest.net/result/20016112253.png",
+  "timestamp": "2026-12-12T01:12:22.022127Z",
+  "bytes_sent": 5365760,
+  "bytes_received": 109790608,
+  "share": "http://www.speedtest.net/result/20016121171.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-12T01:07:51Z",
+  "recorded_at": "2026-12-12T01:12:53Z",
   "host": "r510"
 }
