@@ -2211,3 +2211,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-12T20:30:37.426922Z,r510,38.491,101.021,23.095,64881,"New York, NY",EdgeUno,"New York, NY, US",,http://www.speedtest.net/result/20019112757.png
 2026-12-12T20:35:36.756835Z,r510,39.342,97.499,21.944,64881,"New York, NY",EdgeUno,"New York, NY, US",,http://www.speedtest.net/result/20019125234.png
 2026-12-12T20:40:36.762687Z,r510,38.738,97.935,19.579,64881,"New York, NY",EdgeUno,"New York, NY, US",,http://www.speedtest.net/result/20019137775.png
+2026-12-12T20:45:37.023243Z,r510,38.627,95.133,19.662,64881,"New York, NY",EdgeUno,"New York, NY, US",,http://www.speedtest.net/result/20019150930.png
