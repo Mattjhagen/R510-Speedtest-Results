@@ -1,24 +1,24 @@
 {
-  "download": 69348306.97946805,
-  "upload": 13573301.398850981,
-  "ping": 94.54,
+  "download": 90839136.5847738,
+  "upload": 24445369.34848154,
+  "ping": 61.84,
   "server": {
-    "url": "http://speedtest.caciquetelecom.com:8080/speedtest/upload.php",
-    "lat": "10.2186",
-    "lon": "-67.3265",
-    "name": "La Victoria",
-    "country": "Venezuela",
-    "cc": "VE",
-    "sponsor": "CACIQUE TELECOM, C.A.",
-    "id": "72631",
-    "host": "speedtest.caciquetelecom.com:8080",
-    "d": 4443.871561007908,
-    "latency": 94.54
+    "url": "http://stkanata.rogers.com:8080/speedtest/upload.php",
+    "lat": "45.3088",
+    "lon": "-75.8987",
+    "name": "Kanata, ON",
+    "country": "Canada",
+    "cc": "CA",
+    "sponsor": "Rogers",
+    "id": "47539",
+    "host": "stkanata.rogers.com:8080",
+    "d": 1680.8076657089505,
+    "latency": 61.84
   },
-  "timestamp": "2026-12-13T14:15:44.614218Z",
-  "bytes_sent": 17301504,
-  "bytes_received": 91864547,
-  "share": "http://www.speedtest.net/result/20021275650.png",
+  "timestamp": "2026-12-13T14:20:45.423598Z",
+  "bytes_sent": 30851072,
+  "bytes_received": 113964196,
+  "share": "http://www.speedtest.net/result/20021290705.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-13T14:16:09Z",
+  "recorded_at": "2026-12-13T14:21:08Z",
   "host": "r510"
 }
