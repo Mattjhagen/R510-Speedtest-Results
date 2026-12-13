@@ -2315,3 +2315,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-13T05:10:40.794142Z,r510,38.672,82.580,23.724,13010,"Franklin, KY",Franklin Electric Plant Board,"Franklin, KY, US",,http://www.speedtest.net/result/20020028802.png
 2026-12-13T05:15:40.836638Z,r510,36.905,84.611,23.621,13010,"Franklin, KY",Franklin Electric Plant Board,"Franklin, KY, US",,http://www.speedtest.net/result/20020037640.png
 2026-12-13T05:20:40.614136Z,r510,97.506,99.250,23.337,62760,"Brevard, NC",Comporium,"Brevard, NC, US",,http://www.speedtest.net/result/20020046119.png
+2026-12-13T05:25:41.540743Z,r510,97.13,92.634,21.245,62760,"Brevard, NC",Comporium,"Brevard, NC, US",,http://www.speedtest.net/result/20020054649.png
