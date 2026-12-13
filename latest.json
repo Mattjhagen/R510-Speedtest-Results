@@ -1,7 +1,7 @@
 {
-  "download": 91843629.33362651,
-  "upload": 20539216.20944576,
-  "ping": 32.578,
+  "download": 107297933.8160033,
+  "upload": 20190867.569811493,
+  "ping": 31.635,
   "server": {
     "url": "http://stetobicoke.rogers.com:8080/speedtest/upload.php",
     "lat": "43.6205",
@@ -12,17 +12,17 @@
     "sponsor": "Rogers",
     "id": "46144",
     "host": "stetobicoke.rogers.com:8080",
-    "d": 1370.4892304718605,
-    "latency": 32.578
+    "d": 1372.9907193437773,
+    "latency": 31.635
   },
-  "timestamp": "2026-12-13T22:50:46.533969Z",
-  "bytes_sent": 25829376,
-  "bytes_received": 115187088,
-  "share": "http://www.speedtest.net/result/20022640506.png",
+  "timestamp": "2026-12-13T22:55:47.311461Z",
+  "bytes_sent": 26779648,
+  "bytes_received": 134328602,
+  "share": "http://www.speedtest.net/result/20022648641.png",
   "client": {
-    "lat": "41.2612",
-    "lon": "-95.9354",
-    "isp": "AT&T Wireless",
+    "lat": "41.2442",
+    "lon": "-95.9599",
+    "isp": "Cox Communications",
     "isprating": "3.7",
     "rating": "0",
     "ispdlavg": "0",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-13T22:51:08Z",
+  "recorded_at": "2026-12-13T22:56:10Z",
   "host": "r510"
 }
