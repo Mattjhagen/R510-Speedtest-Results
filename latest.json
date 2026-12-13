@@ -1,24 +1,24 @@
 {
-  "download": 84611432.94398913,
-  "upload": 23621110.624965254,
-  "ping": 36.905,
+  "download": 99249726.11248124,
+  "upload": 23336843.448586214,
+  "ping": 97.506,
   "server": {
-    "url": "http://speedtest.franklinepb.net:8080/speedtest/upload.php",
-    "lat": "36.7223",
-    "lon": "-86.5772",
-    "name": "Franklin, KY",
+    "url": "http://ookla2.comporium.net:8080/speedtest/upload.php",
+    "lat": "35.2334",
+    "lon": "-82.7343",
+    "name": "Brevard, NC",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Franklin Electric Plant Board",
-    "id": "13010",
-    "host": "speedtest.franklinepb.net:8080",
-    "d": 953.382420753401,
-    "latency": 36.905
+    "sponsor": "Comporium",
+    "id": "62760",
+    "host": "ookla2.comporium.net:8080",
+    "d": 1332.3467973625536,
+    "latency": 97.506
   },
-  "timestamp": "2026-12-13T05:15:40.836638Z",
-  "bytes_sent": 29933568,
-  "bytes_received": 106175888,
-  "share": "http://www.speedtest.net/result/20020037640.png",
+  "timestamp": "2026-12-13T05:20:40.614136Z",
+  "bytes_sent": 29409280,
+  "bytes_received": 125132298,
+  "share": "http://www.speedtest.net/result/20020046119.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-13T05:16:33Z",
+  "recorded_at": "2026-12-13T05:21:33Z",
   "host": "r510"
 }
