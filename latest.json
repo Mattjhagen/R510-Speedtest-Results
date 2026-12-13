@@ -1,24 +1,24 @@
 {
-  "download": 71938377.75083694,
-  "upload": 22829048.456436142,
-  "ping": 50.397,
+  "download": 87506779.00465794,
+  "upload": 23858297.613714587,
+  "ping": 52.786,
   "server": {
-    "url": "http://stottawawireless.rogers.com:8080/speedtest/upload.php",
-    "lat": "45.4167",
-    "lon": "-75.7000",
-    "name": "Ottawa, ON",
+    "url": "http://stkanata.rogers.com:8080/speedtest/upload.php",
+    "lat": "45.3088",
+    "lon": "-75.8987",
+    "name": "Kanata, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "Rogers Wireless",
-    "id": "46422",
-    "host": "stottawawireless.rogers.com:8080",
-    "d": 1697.9455782887123,
-    "latency": 50.397
+    "sponsor": "Rogers",
+    "id": "47539",
+    "host": "stkanata.rogers.com:8080",
+    "d": 1680.8076657089505,
+    "latency": 52.786
   },
-  "timestamp": "2026-12-13T15:20:45.961788Z",
-  "bytes_sent": 29736960,
-  "bytes_received": 90153736,
-  "share": "http://www.speedtest.net/result/20021475003.png",
+  "timestamp": "2026-12-13T15:25:46.487586Z",
+  "bytes_sent": 30679040,
+  "bytes_received": 109601956,
+  "share": "http://www.speedtest.net/result/20021490615.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-13T15:21:09Z",
+  "recorded_at": "2026-12-13T15:26:09Z",
   "host": "r510"
 }
