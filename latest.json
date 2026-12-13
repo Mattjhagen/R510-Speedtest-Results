@@ -1,24 +1,24 @@
 {
-  "download": 77659640.48056841,
-  "upload": 20039948.630550776,
-  "ping": 97.027,
+  "download": 88091896.33691639,
+  "upload": 22658091.58120978,
+  "ping": 34.528,
   "server": {
-    "url": "http://ookla2.comporium.net:8080/speedtest/upload.php",
-    "lat": "35.2334",
-    "lon": "-82.7343",
-    "name": "Brevard, NC",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "Comporium",
-    "id": "62760",
-    "host": "ookla2.comporium.net:8080",
-    "d": 1332.3467973625536,
-    "latency": 97.027
+    "url": "http://speedtest.tor.fdcservers.net:8080/speedtest/upload.php",
+    "lat": "43.6481",
+    "lon": "-79.4042",
+    "name": "Toronto, ON",
+    "country": "Canada",
+    "cc": "CA",
+    "sponsor": "fdcservers.net",
+    "id": "9911",
+    "host": "speedtest.tor.fdcservers.net:8080",
+    "d": 1382.0142405219935,
+    "latency": 34.528
   },
-  "timestamp": "2026-12-13T08:15:42.780734Z",
-  "bytes_sent": 25452544,
-  "bytes_received": 97871248,
-  "share": "http://www.speedtest.net/result/20020368508.png",
+  "timestamp": "2026-12-13T08:20:43.226736Z",
+  "bytes_sent": 28409856,
+  "bytes_received": 110202080,
+  "share": "http://www.speedtest.net/result/20020377810.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-13T08:16:35Z",
+  "recorded_at": "2026-12-13T08:21:05Z",
   "host": "r510"
 }
