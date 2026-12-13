@@ -1,24 +1,24 @@
 {
-  "download": 114313105.13336498,
-  "upload": 23243952.42117274,
-  "ping": 29.789,
+  "download": 92936561.26855996,
+  "upload": 23863739.661453914,
+  "ping": 35.71,
   "server": {
-    "url": "http://chicago1.cabospeed.com:8080/speedtest/upload.php",
-    "lat": "41.8369",
-    "lon": "-87.6847",
-    "name": "Chicago, IL",
+    "url": "http://speedtest.franklinepb.net:8080/speedtest/upload.php",
+    "lat": "36.7223",
+    "lon": "-86.5772",
+    "name": "Franklin, KY",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Sparklight",
-    "id": "8705",
-    "host": "chicago1.cabospeed.com:8080",
-    "d": 691.601103150883,
-    "latency": 29.789
+    "sponsor": "Franklin Electric Plant Board",
+    "id": "13010",
+    "host": "speedtest.franklinepb.net:8080",
+    "d": 953.382420753401,
+    "latency": 35.71
   },
-  "timestamp": "2026-12-13T02:15:38.116817Z",
-  "bytes_sent": 29949952,
-  "bytes_received": 143096996,
-  "share": "http://www.speedtest.net/result/20019745953.png",
+  "timestamp": "2026-12-13T02:20:37.855262Z",
+  "bytes_sent": 30023680,
+  "bytes_received": 116370596,
+  "share": "http://www.speedtest.net/result/20019754350.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-13T02:16:00Z",
+  "recorded_at": "2026-12-13T02:21:30Z",
   "host": "r510"
 }
