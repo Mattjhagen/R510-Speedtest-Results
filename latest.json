@@ -1,24 +1,24 @@
 {
-  "download": 101881639.95961225,
-  "upload": 23349616.02606467,
-  "ping": 32.406,
+  "download": 76089286.98959343,
+  "upload": 11150823.110995216,
+  "ping": 95.158,
   "server": {
-    "url": "http://sttorontowireless.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.6481",
-    "lon": "-79.4042",
-    "name": "Toronto, ON",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "Rogers Wireless",
-    "id": "46759",
-    "host": "sttorontowireless.rogers.com:8080",
-    "d": 1382.0142405219935,
-    "latency": 32.406
+    "url": "http://speedtest.caciquetelecom.com:8080/speedtest/upload.php",
+    "lat": "10.2186",
+    "lon": "-67.3265",
+    "name": "La Victoria",
+    "country": "Venezuela",
+    "cc": "VE",
+    "sponsor": "CACIQUE TELECOM, C.A.",
+    "id": "72631",
+    "host": "speedtest.caciquetelecom.com:8080",
+    "d": 4443.871561007908,
+    "latency": 95.158
   },
-  "timestamp": "2026-12-13T11:15:45.033593Z",
-  "bytes_sent": 29286400,
-  "bytes_received": 127894928,
-  "share": "http://www.speedtest.net/result/20020774432.png",
+  "timestamp": "2026-12-13T11:20:44.794081Z",
+  "bytes_sent": 14548992,
+  "bytes_received": 98329588,
+  "share": "http://www.speedtest.net/result/20020787063.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-13T11:16:07Z",
+  "recorded_at": "2026-12-13T11:21:10Z",
   "host": "r510"
 }
