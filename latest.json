@@ -1,7 +1,7 @@
 {
-  "download": 84429601.08622259,
-  "upload": 5087646.309828816,
-  "ping": 54.918,
+  "download": 58822001.38608354,
+  "upload": 2975091.45393457,
+  "ping": 49.61,
   "server": {
     "url": "http://ewr.speedtest.contabo.net:8080/speedtest/upload.php",
     "lat": "40.8356",
@@ -12,17 +12,17 @@
     "sponsor": "Contabo",
     "id": "73509",
     "host": "ewr.speedtest.contabo.net:8080",
-    "d": 1830.2803795402463,
-    "latency": 54.918
+    "d": 1138.3857139758352,
+    "latency": 49.61
   },
-  "timestamp": "2026-12-13T19:35:45.909965Z",
-  "bytes_sent": 7987200,
-  "bytes_received": 105626376,
-  "share": "http://www.speedtest.net/result/20022210449.png",
+  "timestamp": "2026-12-13T19:40:50.963462Z",
+  "bytes_sent": 4104192,
+  "bytes_received": 73623916,
+  "share": "http://www.speedtest.net/result/20022223564.png",
   "client": {
-    "lat": "41.2442",
-    "lon": "-95.9599",
-    "isp": "Cox Communications",
+    "lat": "41.7742",
+    "lon": "-87.6711",
+    "isp": "Verizon Wireless",
     "isprating": "3.7",
     "rating": "0",
     "ispdlavg": "0",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-13T19:36:10Z",
+  "recorded_at": "2026-12-13T19:41:15Z",
   "host": "r510"
 }
