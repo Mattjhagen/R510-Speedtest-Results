@@ -2255,3 +2255,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-13T00:10:37.947380Z,r510,36.213,106.589,13.229,8705,"Chicago, IL",Sparklight,"Chicago, IL, US",,http://www.speedtest.net/result/20019554978.png
 2026-12-13T00:15:37.623879Z,r510,38.775,100.219,15.205,8705,"Chicago, IL",Sparklight,"Chicago, IL, US",,http://www.speedtest.net/result/20019563276.png
 2026-12-13T00:20:37.865574Z,r510,26.807,113.042,13.804,8705,"Chicago, IL",Sparklight,"Chicago, IL, US",,http://www.speedtest.net/result/20019570930.png
+2026-12-13T00:25:38.357573Z,r510,23.533,112.426,23.323,8705,"Chicago, IL",Sparklight,"Chicago, IL, US",,http://www.speedtest.net/result/20019578518.png
