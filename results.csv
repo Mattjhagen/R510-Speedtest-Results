@@ -2369,3 +2369,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-13T09:40:43.868106Z,r510,32.084,105.380,22.316,46759,"Toronto, ON",Rogers Wireless,"Toronto, ON, CA",,http://www.speedtest.net/result/20020547682.png
 2026-12-13T09:45:43.537559Z,r510,33.325,106.435,23.284,46759,"Toronto, ON",Rogers Wireless,"Toronto, ON, CA",,http://www.speedtest.net/result/20020559421.png
 2026-12-13T09:50:44.458342Z,r510,32.055,105.917,22.284,46759,"Toronto, ON",Rogers Wireless,"Toronto, ON, CA",,http://www.speedtest.net/result/20020570720.png
+2026-12-13T09:55:43.744830Z,r510,33.589,108.920,21.194,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20020581934.png
