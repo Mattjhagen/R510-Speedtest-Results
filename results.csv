@@ -2423,3 +2423,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-13T14:15:44.614218Z,r510,94.54,69.348,13.573,72631,La Victoria,"CACIQUE TELECOM, C.A.","La Victoria, VE",,http://www.speedtest.net/result/20021275650.png
 2026-12-13T14:20:45.423598Z,r510,61.84,90.839,24.445,47539,"Kanata, ON",Rogers,"Kanata, ON, CA",,http://www.speedtest.net/result/20021290705.png
 2026-12-13T14:25:45.105435Z,r510,49.269,93.690,24.047,47539,"Kanata, ON",Rogers,"Kanata, ON, CA",,http://www.speedtest.net/result/20021305852.png
+2026-12-13T14:30:45.385483Z,r510,51.743,79.169,23.897,46422,"Ottawa, ON",Rogers Wireless,"Ottawa, ON, CA",,http://www.speedtest.net/result/20021321359.png
