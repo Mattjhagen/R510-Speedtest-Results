@@ -2389,3 +2389,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-13T11:20:44.794081Z,r510,95.158,76.089,11.151,72631,La Victoria,"CACIQUE TELECOM, C.A.","La Victoria, VE",,http://www.speedtest.net/result/20020787063.png
 2026-12-13T11:25:44.633231Z,r510,92.564,23.326,10.080,73046,La Guaira,Interflash Teleco C.A.,"La Guaira, VE",,http://www.speedtest.net/result/20020799644.png
 2026-12-13T11:30:45.126381Z,r510,95.915,88.504,13.824,72631,La Victoria,"CACIQUE TELECOM, C.A.","La Victoria, VE",,http://www.speedtest.net/result/20020812517.png
+2026-12-13T11:35:45.314810Z,r510,103.091,70.054,11.025,72631,La Victoria,"CACIQUE TELECOM, C.A.","La Victoria, VE",,http://www.speedtest.net/result/20020825014.png
