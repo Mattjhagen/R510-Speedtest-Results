@@ -2438,3 +2438,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-13T15:30:45.941319Z,r510,50.374,90.544,23.409,47539,"Kanata, ON",Rogers,"Kanata, ON, CA",,http://www.speedtest.net/result/20021506214.png
 2026-12-13T15:35:46.494035Z,r510,55.731,79.961,24.839,46422,"Ottawa, ON",Rogers Wireless,"Ottawa, ON, CA",,http://www.speedtest.net/result/20021521793.png
 2026-12-13T15:40:46.258633Z,r510,47.687,93.592,23.535,47539,"Kanata, ON",Rogers,"Kanata, ON, CA",,http://www.speedtest.net/result/20021537253.png
+2026-12-13T15:45:46.455380Z,r510,48.49,82.511,24.164,47539,"Kanata, ON",Rogers,"Kanata, ON, CA",,http://www.speedtest.net/result/20021553454.png
