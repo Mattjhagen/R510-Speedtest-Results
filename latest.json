@@ -1,24 +1,24 @@
 {
-  "download": 88091896.33691639,
-  "upload": 22658091.58120978,
-  "ping": 34.528,
+  "download": 50569884.90305121,
+  "upload": 22071616.108878627,
+  "ping": 32.014,
   "server": {
-    "url": "http://speedtest.tor.fdcservers.net:8080/speedtest/upload.php",
+    "url": "http://sttorontowireless.rogers.com:8080/speedtest/upload.php",
     "lat": "43.6481",
     "lon": "-79.4042",
     "name": "Toronto, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "fdcservers.net",
-    "id": "9911",
-    "host": "speedtest.tor.fdcservers.net:8080",
+    "sponsor": "Rogers Wireless",
+    "id": "46759",
+    "host": "sttorontowireless.rogers.com:8080",
     "d": 1382.0142405219935,
-    "latency": 34.528
+    "latency": 32.014
   },
-  "timestamp": "2026-12-13T08:20:43.226736Z",
-  "bytes_sent": 28409856,
-  "bytes_received": 110202080,
-  "share": "http://www.speedtest.net/result/20020377810.png",
+  "timestamp": "2026-12-13T08:25:43.106920Z",
+  "bytes_sent": 27738112,
+  "bytes_received": 64003636,
+  "share": "http://www.speedtest.net/result/20020387940.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-13T08:21:05Z",
+  "recorded_at": "2026-12-13T08:26:05Z",
   "host": "r510"
 }
