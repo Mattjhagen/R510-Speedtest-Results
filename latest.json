@@ -1,7 +1,7 @@
 {
-  "download": 81627264.93908828,
-  "upload": 22600799.321987808,
-  "ping": 97.491,
+  "download": 53132576.495312326,
+  "upload": 21832456.942371234,
+  "ping": 98.702,
   "server": {
     "url": "http://ookla2.comporium.net:8080/speedtest/upload.php",
     "lat": "35.2334",
@@ -13,12 +13,12 @@
     "id": "62760",
     "host": "ookla2.comporium.net:8080",
     "d": 1332.3467973625536,
-    "latency": 97.491
+    "latency": 98.702
   },
-  "timestamp": "2026-12-13T05:40:41.128028Z",
-  "bytes_sent": 28434432,
-  "bytes_received": 106096922,
-  "share": "http://www.speedtest.net/result/20020079784.png",
+  "timestamp": "2026-12-13T05:45:40.624435Z",
+  "bytes_sent": 27385856,
+  "bytes_received": 66655396,
+  "share": "http://www.speedtest.net/result/20020088667.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-13T05:41:34Z",
+  "recorded_at": "2026-12-13T05:46:33Z",
   "host": "r510"
 }
