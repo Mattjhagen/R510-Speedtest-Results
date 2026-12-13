@@ -2279,3 +2279,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-13T02:10:38.261903Z,r510,30.702,87.781,17.057,8705,"Chicago, IL",Sparklight,"Chicago, IL, US",,http://www.speedtest.net/result/20019737593.png
 2026-12-13T02:15:38.116817Z,r510,29.789,114.313,23.244,8705,"Chicago, IL",Sparklight,"Chicago, IL, US",,http://www.speedtest.net/result/20019745953.png
 2026-12-13T02:20:37.855262Z,r510,35.71,92.937,23.864,13010,"Franklin, KY",Franklin Electric Plant Board,"Franklin, KY, US",,http://www.speedtest.net/result/20019754350.png
+2026-12-13T02:25:37.864691Z,r510,45.074,88.487,20.895,13010,"Franklin, KY",Franklin Electric Plant Board,"Franklin, KY, US",,http://www.speedtest.net/result/20019761848.png
