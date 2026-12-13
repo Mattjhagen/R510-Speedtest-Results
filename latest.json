@@ -1,7 +1,7 @@
 {
-  "download": 103531787.41227844,
-  "upload": 14415277.669660714,
-  "ping": 38.202,
+  "download": 111081864.39855787,
+  "upload": 23183127.360368352,
+  "ping": 23.199,
   "server": {
     "url": "http://chicago1.cabospeed.com:8080/speedtest/upload.php",
     "lat": "41.8369",
@@ -13,12 +13,12 @@
     "id": "8705",
     "host": "chicago1.cabospeed.com:8080",
     "d": 691.601103150883,
-    "latency": 38.202
+    "latency": 23.199
   },
-  "timestamp": "2026-12-13T01:15:38.149830Z",
-  "bytes_sent": 18112512,
-  "bytes_received": 129533328,
-  "share": "http://www.speedtest.net/result/20019654357.png",
+  "timestamp": "2026-12-13T01:20:37.566249Z",
+  "bytes_sent": 29794304,
+  "bytes_received": 138951174,
+  "share": "http://www.speedtest.net/result/20019661720.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-13T01:16:00Z",
+  "recorded_at": "2026-12-13T01:20:59Z",
   "host": "r510"
 }
