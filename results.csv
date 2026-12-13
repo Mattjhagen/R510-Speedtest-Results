@@ -2327,3 +2327,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-13T06:10:41.062378Z,r510,116.869,89.628,19.710,62760,"Brevard, NC",Comporium,"Brevard, NC, US",,http://www.speedtest.net/result/20020130799.png
 2026-12-13T06:15:41.402352Z,r510,101.136,92.783,24.452,62760,"Brevard, NC",Comporium,"Brevard, NC, US",,http://www.speedtest.net/result/20020140000.png
 2026-12-13T06:20:40.804223Z,r510,97.804,70.151,3.491,62760,"Brevard, NC",Comporium,"Brevard, NC, US",,http://www.speedtest.net/result/20020148446.png
+2026-12-13T06:25:41.514401Z,r510,97.82,65.851,21.311,62760,"Brevard, NC",Comporium,"Brevard, NC, US",,http://www.speedtest.net/result/20020157062.png
