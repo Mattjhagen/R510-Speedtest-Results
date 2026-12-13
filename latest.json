@@ -1,7 +1,7 @@
 {
-  "download": 97158093.01719399,
-  "upload": 22778878.47339203,
-  "ping": 51.97,
+  "download": 86089434.61974263,
+  "upload": 23496809.150374822,
+  "ping": 51.357,
   "server": {
     "url": "http://stottawawireless.rogers.com:8080/speedtest/upload.php",
     "lat": "45.4167",
@@ -13,12 +13,12 @@
     "id": "46422",
     "host": "stottawawireless.rogers.com:8080",
     "d": 1697.9455782887123,
-    "latency": 51.97
+    "latency": 51.357
   },
-  "timestamp": "2026-12-13T16:00:46.372233Z",
-  "bytes_sent": 29384704,
-  "bytes_received": 121818276,
-  "share": "http://www.speedtest.net/result/20021599164.png",
+  "timestamp": "2026-12-13T16:05:45.776296Z",
+  "bytes_sent": 29474816,
+  "bytes_received": 107922596,
+  "share": "http://www.speedtest.net/result/20021614467.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-13T16:01:09Z",
+  "recorded_at": "2026-12-13T16:06:08Z",
   "host": "r510"
 }
