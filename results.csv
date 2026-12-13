@@ -2493,3 +2493,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-13T20:15:46.335824Z,r510,49.958,73.054,5.758,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20022314232.png
 2026-12-13T20:20:46.433194Z,r510,34.318,101.920,20.615,46144,"Etobicoke, ON",Rogers,"Etobicoke, ON, CA",,http://www.speedtest.net/result/20022327143.png
 2026-12-13T20:25:45.627059Z,r510,32.904,106.275,18.596,46144,"Etobicoke, ON",Rogers,"Etobicoke, ON, CA",,http://www.speedtest.net/result/20022339301.png
+2026-12-13T20:30:46.505277Z,r510,32.659,106.615,19.604,46144,"Etobicoke, ON",Rogers,"Etobicoke, ON, CA",,http://www.speedtest.net/result/20022351959.png
