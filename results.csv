@@ -2387,3 +2387,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-13T11:10:45.068197Z,r510,32.963,88.495,22.774,46759,"Toronto, ON",Rogers Wireless,"Toronto, ON, CA",,http://www.speedtest.net/result/20020761223.png
 2026-12-13T11:15:45.033593Z,r510,32.406,101.882,23.350,46759,"Toronto, ON",Rogers Wireless,"Toronto, ON, CA",,http://www.speedtest.net/result/20020774432.png
 2026-12-13T11:20:44.794081Z,r510,95.158,76.089,11.151,72631,La Victoria,"CACIQUE TELECOM, C.A.","La Victoria, VE",,http://www.speedtest.net/result/20020787063.png
+2026-12-13T11:25:44.633231Z,r510,92.564,23.326,10.080,73046,La Guaira,Interflash Teleco C.A.,"La Guaira, VE",,http://www.speedtest.net/result/20020799644.png
