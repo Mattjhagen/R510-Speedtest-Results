@@ -2285,3 +2285,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-13T02:40:38.753936Z,r510,35.685,86.800,23.156,13010,"Franklin, KY",Franklin Electric Plant Board,"Franklin, KY, US",,http://www.speedtest.net/result/20019784976.png
 2026-12-13T02:45:38.654763Z,r510,35.302,84.307,23.553,13010,"Franklin, KY",Franklin Electric Plant Board,"Franklin, KY, US",,http://www.speedtest.net/result/20019793288.png
 2026-12-13T02:50:38.544947Z,r510,35.357,87.193,22.658,13010,"Franklin, KY",Franklin Electric Plant Board,"Franklin, KY, US",,http://www.speedtest.net/result/20019801210.png
+2026-12-13T02:55:39.345785Z,r510,37.106,98.204,0.528,13010,"Franklin, KY",Franklin Electric Plant Board,"Franklin, KY, US",,http://www.speedtest.net/result/20019809344.png
