@@ -2499,3 +2499,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-13T20:45:45.590370Z,r510,32.177,106.057,16.974,46144,"Etobicoke, ON",Rogers,"Etobicoke, ON, CA",,http://www.speedtest.net/result/20022388669.png
 2026-12-13T20:50:46.285197Z,r510,32.002,106.174,18.979,46144,"Etobicoke, ON",Rogers,"Etobicoke, ON, CA",,http://www.speedtest.net/result/20022400436.png
 2026-12-13T20:55:46.129727Z,r510,31.907,106.991,17.363,46144,"Etobicoke, ON",Rogers,"Etobicoke, ON, CA",,http://www.speedtest.net/result/20022412113.png
+2026-12-13T21:00:46.256560Z,r510,32.174,95.838,17.635,46144,"Etobicoke, ON",Rogers,"Etobicoke, ON, CA",,http://www.speedtest.net/result/20022423724.png
