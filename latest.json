@@ -1,7 +1,7 @@
 {
-  "download": 105254370.25037332,
-  "upload": 22879878.147170424,
-  "ping": 33.784,
+  "download": 100823703.26528648,
+  "upload": 21639416.976208847,
+  "ping": 31.955,
   "server": {
     "url": "http://stetobicoke.rogers.com:8080/speedtest/upload.php",
     "lat": "43.6205",
@@ -13,12 +13,12 @@
     "id": "46144",
     "host": "stetobicoke.rogers.com:8080",
     "d": 1372.9907193437773,
-    "latency": 33.784
+    "latency": 31.955
   },
-  "timestamp": "2026-12-13T21:40:45.563750Z",
-  "bytes_sent": 28868608,
-  "bytes_received": 131980688,
-  "share": "http://www.speedtest.net/result/20022509853.png",
+  "timestamp": "2026-12-13T21:45:46.263972Z",
+  "bytes_sent": 27836416,
+  "bytes_received": 126315508,
+  "share": "http://www.speedtest.net/result/20022520800.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-13T21:41:07Z",
+  "recorded_at": "2026-12-13T21:46:08Z",
   "host": "r510"
 }
