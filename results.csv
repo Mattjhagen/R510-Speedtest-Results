@@ -2458,3 +2458,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-13T17:10:46.134000Z,r510,51.284,83.321,23.828,46422,"Ottawa, ON",Rogers Wireless,"Ottawa, ON, CA",,http://www.speedtest.net/result/20021810229.png
 2026-12-13T17:15:46.366230Z,r510,49.55,88.273,22.864,47539,"Kanata, ON",Rogers,"Kanata, ON, CA",,http://www.speedtest.net/result/20021825552.png
 2026-12-13T17:20:45.674931Z,r510,51.719,79.007,3.302,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20021840119.png
+2026-12-13T17:25:46.248384Z,r510,50.562,89.299,6.984,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20021854349.png
