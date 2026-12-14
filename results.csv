@@ -2763,3 +2763,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-14T23:25:51.081036Z,r510,77.62,46.976,8.958,72300,Caracas,Simplefibra,"Caracas, VE",,http://www.speedtest.net/result/20027306214.png
 2026-12-14T23:30:51.497863Z,r510,78.812,38.327,18.391,72300,Caracas,Simplefibra,"Caracas, VE",,http://www.speedtest.net/result/20027315907.png
 2026-12-14T23:35:51.374951Z,r510,77.157,70.939,22.978,72300,Caracas,Simplefibra,"Caracas, VE",,http://www.speedtest.net/result/20027325773.png
+2026-12-14T23:40:51.376458Z,r510,78.12,53.525,0.414,72300,Caracas,Simplefibra,"Caracas, VE",,http://www.speedtest.net/result/20027335363.png
