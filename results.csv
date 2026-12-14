@@ -2708,3 +2708,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-14T18:50:50.185085Z,r510,29.645,98.319,22.763,63372,"Columbus, OH",Spectrum,"Columbus, OH, US",,http://www.speedtest.net/result/20026547557.png
 2026-12-14T18:55:54.836214Z,r510,52.444,79.839,52.044,75233,"Miami, FL",Airtek Internet,"Miami, FL, US",,http://www.speedtest.net/result/20026564211.png
 2026-12-14T19:00:49.578331Z,r510,51.623,94.152,48.269,75233,"Miami, FL",Airtek Internet,"Miami, FL, US",,http://www.speedtest.net/result/20026581101.png
+2026-12-14T19:05:49.783479Z,r510,51.061,74.911,56.421,75233,"Miami, FL",Airtek Internet,"Miami, FL, US",,http://www.speedtest.net/result/20026597784.png
