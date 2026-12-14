@@ -2673,3 +2673,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-14T15:55:52.409762Z,r510,48.99,77.327,24.609,55537,"Edison, NJ",NovoServe LLC,"Edison, NJ, US",,http://www.speedtest.net/result/20025904618.png
 2026-12-14T16:00:49.722896Z,r510,38.475,85.160,23.421,55537,"Edison, NJ",NovoServe LLC,"Edison, NJ, US",,http://www.speedtest.net/result/20025924232.png
 2026-12-14T16:05:50.135206Z,r510,30.94,110.007,23.159,63372,"Columbus, OH",Spectrum,"Columbus, OH, US",,http://www.speedtest.net/result/20025944026.png
+2026-12-14T16:10:50.493270Z,r510,31.68,96.967,23.276,63372,"Columbus, OH",Spectrum,"Columbus, OH, US",,http://www.speedtest.net/result/20025963502.png
