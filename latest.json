@@ -1,24 +1,24 @@
 {
-  "download": 59984249.111850955,
-  "upload": 19573022.146750093,
-  "ping": 32.41,
+  "download": 98924810.51746066,
+  "upload": 19282778.23125625,
+  "ping": 1848.382,
   "server": {
-    "url": "http://stvaughan.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.8563",
-    "lon": "-79.5085",
-    "name": "Vaughan, ON",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "Rogers",
-    "id": "46764",
-    "host": "stvaughan.rogers.com:8080",
-    "d": 1376.0903828996657,
-    "latency": 32.41
+    "url": "http://speedtest.iad.fdcservers.net:8080/speedtest/upload.php",
+    "lat": "39.0438",
+    "lon": "-77.4874",
+    "name": "Ashburn, VA",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "fdcservers.net",
+    "id": "6030",
+    "host": "speedtest.iad.fdcservers.net:8080",
+    "d": 1586.0100810102185,
+    "latency": 1848.382
   },
-  "timestamp": "2026-12-14T05:15:47.068672Z",
-  "bytes_sent": 25182208,
-  "bytes_received": 75175476,
-  "share": "http://www.speedtest.net/result/20023593874.png",
+  "timestamp": "2026-12-14T05:20:47.474607Z",
+  "bytes_sent": 24297472,
+  "bytes_received": 123727248,
+  "share": "http://www.speedtest.net/result/20023628620.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-14T05:16:09Z",
+  "recorded_at": "2026-12-14T05:21:11Z",
   "host": "r510"
 }
