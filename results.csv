@@ -2599,3 +2599,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-14T08:05:48.105999Z,r510,44.879,94.750,20.005,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/20024307177.png
 2026-12-14T08:10:47.968490Z,r510,46.401,90.779,16.637,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/20024320852.png
 2026-12-14T08:15:48.311172Z,r510,48.486,85.414,16.037,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/20024335219.png
+2026-12-14T09:25:48.144033Z,r510,47.085,12.069,3.488,77125,"Ashburn, VA",Guwin Universal Services LLC,"Ashburn, VA, US",,http://www.speedtest.net/result/20024529970.png

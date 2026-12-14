@@ -1,24 +1,24 @@
 {
-  "download": 85414065.62961861,
-  "upload": 16037111.874617064,
-  "ping": 48.486,
+  "download": 12068776.494224932,
+  "upload": 3487607.995033631,
+  "ping": 47.085,
   "server": {
-    "url": "http://speedtest.iad.fdcservers.net:8080/speedtest/upload.php",
-    "lat": "39.0438",
-    "lon": "-77.4874",
+    "url": "http://iad-rtr1.guwin.us:8080/speedtest/upload.php",
+    "lat": "39.0516",
+    "lon": "-77.4832",
     "name": "Ashburn, VA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "fdcservers.net",
-    "id": "6030",
-    "host": "speedtest.iad.fdcservers.net:8080",
-    "d": 1586.0100810102185,
-    "latency": 48.486
+    "sponsor": "Guwin Universal Services LLC",
+    "id": "77125",
+    "host": "iad-rtr1.guwin.us:8080",
+    "d": 1586.1399766794157,
+    "latency": 47.085
   },
-  "timestamp": "2026-12-14T08:15:48.311172Z",
-  "bytes_sent": 20209664,
-  "bytes_received": 108440800,
-  "share": "http://www.speedtest.net/result/20024335219.png",
+  "timestamp": "2026-12-14T09:25:48.144033Z",
+  "bytes_sent": 4481024,
+  "bytes_received": 18384149,
+  "share": "http://www.speedtest.net/result/20024529970.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-14T08:16:11Z",
+  "recorded_at": "2026-12-14T09:26:26Z",
   "host": "r510"
 }
