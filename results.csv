@@ -2529,3 +2529,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-13T23:15:46.699927Z,r510,43.301,69.318,18.297,46144,"Etobicoke, ON",Rogers,"Etobicoke, ON, CA",,http://www.speedtest.net/result/20022681905.png
 2026-12-14T02:20:46.878678Z,r510,31.872,100.742,20.031,46764,"Vaughan, ON",Rogers,"Vaughan, ON, CA",,http://www.speedtest.net/result/20022986618.png
 2026-12-14T02:25:47.153976Z,r510,31.647,104.955,18.337,46764,"Vaughan, ON",Rogers,"Vaughan, ON, CA",,http://www.speedtest.net/result/20022995832.png
+2026-12-14T02:30:47.378691Z,r510,31.97,93.917,21.528,46764,"Vaughan, ON",Rogers,"Vaughan, ON, CA",,http://www.speedtest.net/result/20023005204.png
