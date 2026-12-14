@@ -2564,3 +2564,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-14T05:10:47.282101Z,r510,32.141,97.359,22.812,46764,"Vaughan, ON",Rogers,"Vaughan, ON, CA",,http://www.speedtest.net/result/20023558977.png
 2026-12-14T05:15:47.068672Z,r510,32.41,59.984,19.573,46764,"Vaughan, ON",Rogers,"Vaughan, ON, CA",,http://www.speedtest.net/result/20023593874.png
 2026-12-14T05:20:47.474607Z,r510,1848.382,98.925,19.283,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/20023628620.png
+2026-12-14T05:25:47.085754Z,r510,43.659,88.410,20.649,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/20023663259.png
