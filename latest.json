@@ -1,7 +1,7 @@
 {
-  "download": 59726072.292434424,
-  "upload": 21415040.302652933,
-  "ping": 49.982,
+  "download": 48529295.57499275,
+  "upload": 5551578.728168336,
+  "ping": 51.623,
   "server": {
     "url": "http://ooklaspdtstsvr.zitel.com:8080/speedtest/upload.php",
     "lat": "37.1813",
@@ -13,12 +13,12 @@
     "id": "76866",
     "host": "ooklaspdtstsvr.zitel.com:8080",
     "d": 1476.0204824773098,
-    "latency": 49.982
+    "latency": 51.623
   },
-  "timestamp": "2026-12-14T10:15:48.368429Z",
-  "bytes_sent": 27942912,
-  "bytes_received": 74801516,
-  "share": "http://www.speedtest.net/result/20024679573.png",
+  "timestamp": "2026-12-14T10:20:48.220128Z",
+  "bytes_sent": 13451264,
+  "bytes_received": 60895596,
+  "share": "http://www.speedtest.net/result/20024694792.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-14T10:16:11Z",
+  "recorded_at": "2026-12-14T10:21:20Z",
   "host": "r510"
 }
