@@ -1,24 +1,24 @@
 {
-  "download": 95051304.73898746,
-  "upload": 23357056.404113155,
-  "ping": 37.584,
+  "download": 78544940.69102533,
+  "upload": 11577912.895231936,
+  "ping": 40.727,
   "server": {
-    "url": "http://speedtest.surfshark.com:8080/speedtest/upload.php",
-    "lat": "40.7128",
-    "lon": "-74.0060",
-    "name": "New York, NY",
+    "url": "http://speedtest.us.novoserve.com:8080/speedtest/upload.php",
+    "lat": "40.5187",
+    "lon": "-74.4121",
+    "name": "Edison, NJ",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Surfshark Ltd",
-    "id": "36817",
-    "host": "speedtest.surfshark.com:8080",
-    "d": 1839.012047505879,
-    "latency": 37.584
+    "sponsor": "NovoServe LLC",
+    "id": "55537",
+    "host": "speedtest.us.novoserve.com:8080",
+    "d": 1808.6910815042193,
+    "latency": 40.727
   },
-  "timestamp": "2026-12-14T13:05:49.140254Z",
-  "bytes_sent": 29335552,
-  "bytes_received": 119191422,
-  "share": "http://www.speedtest.net/result/20025236624.png",
+  "timestamp": "2026-12-14T13:10:49.297054Z",
+  "bytes_sent": 17432576,
+  "bytes_received": 98355976,
+  "share": "http://www.speedtest.net/result/20025255111.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-14T13:06:11Z",
+  "recorded_at": "2026-12-14T13:11:14Z",
   "host": "r510"
 }
