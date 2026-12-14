@@ -2639,3 +2639,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-14T13:05:49.140254Z,r510,37.584,95.051,23.357,36817,"New York, NY",Surfshark Ltd,"New York, NY, US",,http://www.speedtest.net/result/20025236624.png
 2026-12-14T13:10:49.297054Z,r510,40.727,78.545,11.578,55537,"Edison, NJ",NovoServe LLC,"Edison, NJ, US",,http://www.speedtest.net/result/20025255111.png
 2026-12-14T13:15:49.145006Z,r510,38.522,53.735,22.993,55537,"Edison, NJ",NovoServe LLC,"Edison, NJ, US",,http://www.speedtest.net/result/20025274176.png
+2026-12-14T13:20:49.290232Z,r510,38.73,88.031,23.235,55537,"Edison, NJ",NovoServe LLC,"Edison, NJ, US",,http://www.speedtest.net/result/20025292605.png
