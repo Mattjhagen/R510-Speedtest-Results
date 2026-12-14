@@ -2590,3 +2590,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-14T07:20:48.322652Z,r510,45.142,87.665,16.989,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/20024185797.png
 2026-12-14T07:25:48.214125Z,r510,45.508,89.349,18.311,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/20024199157.png
 2026-12-14T07:30:48.350175Z,r510,43.556,59.938,18.128,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/20024212307.png
+2026-12-14T07:35:48.078353Z,r510,45.856,101.021,16.528,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/20024225241.png
