@@ -2618,3 +2618,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-14T11:20:47.863069Z,r510,50.479,75.132,21.554,76866,"Moneta, VA",ZiTEL,"Moneta, VA, US",,http://www.speedtest.net/result/20024879068.png
 2026-12-14T11:25:48.223215Z,r510,49.548,67.947,23.560,76866,"Moneta, VA",ZiTEL,"Moneta, VA, US",,http://www.speedtest.net/result/20024894605.png
 2026-12-14T11:30:48.517155Z,r510,50.517,75.903,22.831,76866,"Moneta, VA",ZiTEL,"Moneta, VA, US",,http://www.speedtest.net/result/20024910235.png
+2026-12-14T11:35:48.877913Z,r510,50.636,64.525,23.387,76866,"Moneta, VA",ZiTEL,"Moneta, VA, US",,http://www.speedtest.net/result/20024925818.png
