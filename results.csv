@@ -2744,3 +2744,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-14T21:50:49.852250Z,r510,50.577,77.739,56.229,75233,"Miami, FL",Airtek Internet,"Miami, FL, US",,http://www.speedtest.net/result/20027095487.png
 2026-12-14T21:55:50.132053Z,r510,82.503,80.209,18.148,52933,La Guaira,Fibex Telecom,"La Guaira, VE",,http://www.speedtest.net/result/20027109450.png
 2026-12-14T22:00:50.200225Z,r510,78.446,41.011,3.748,72300,Caracas,Simplefibra,"Caracas, VE",,http://www.speedtest.net/result/20027120608.png
+2026-12-14T22:05:49.924240Z,r510,92.051,17.917,18.253,72300,Caracas,Simplefibra,"Caracas, VE",,http://www.speedtest.net/result/20027132805.png
