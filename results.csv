@@ -2539,3 +2539,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-14T03:05:47.254494Z,r510,32.682,106.154,20.507,46764,"Vaughan, ON",Rogers,"Vaughan, ON, CA",,http://www.speedtest.net/result/20023071572.png
 2026-12-14T03:10:47.112215Z,r510,33.187,95.942,20.906,46764,"Vaughan, ON",Rogers,"Vaughan, ON, CA",,http://www.speedtest.net/result/20023081203.png
 2026-12-14T03:15:47.138796Z,r510,32.186,105.826,21.348,46764,"Vaughan, ON",Rogers,"Vaughan, ON, CA",,http://www.speedtest.net/result/20023091339.png
+2026-12-14T03:20:46.768768Z,r510,31.278,103.591,20.172,46764,"Vaughan, ON",Rogers,"Vaughan, ON, CA",,http://www.speedtest.net/result/20023100821.png
