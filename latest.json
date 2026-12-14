@@ -1,7 +1,7 @@
 {
-  "download": 110543508.48442501,
-  "upload": 23720180.45453569,
-  "ping": 30.917,
+  "download": 110935176.1174795,
+  "upload": 24105449.671508845,
+  "ping": 29.079,
   "server": {
     "url": "http://clboh-speedtest-ookla-04.st.charter.com:8080/speedtest/upload.php",
     "lat": "39.9611",
@@ -13,12 +13,12 @@
     "id": "63372",
     "host": "clboh-speedtest-ookla-04.st.charter.com:8080",
     "d": 1102.4236670408018,
-    "latency": 30.917
+    "latency": 29.079
   },
-  "timestamp": "2026-12-14T16:45:49.910220Z",
-  "bytes_sent": 29753344,
-  "bytes_received": 138623494,
-  "share": "http://www.speedtest.net/result/20026097955.png",
+  "timestamp": "2026-12-14T16:50:50.009473Z",
+  "bytes_sent": 30318592,
+  "bytes_received": 139561242,
+  "share": "http://www.speedtest.net/result/20026116706.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-14T16:46:12Z",
+  "recorded_at": "2026-12-14T16:51:12Z",
   "host": "r510"
 }
