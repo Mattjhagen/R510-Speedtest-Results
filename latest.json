@@ -1,7 +1,7 @@
 {
-  "download": 53896058.064735055,
-  "upload": 1944545.812542094,
-  "ping": 78.476,
+  "download": 48980061.98791283,
+  "upload": 22156346.83486197,
+  "ping": 78.413,
   "server": {
     "url": "http://speedtest.simplefibra.info:8080/speedtest/upload.php",
     "lat": "10.5000",
@@ -13,12 +13,12 @@
     "id": "72300",
     "host": "speedtest.simplefibra.info:8080",
     "d": 4444.445887250123,
-    "latency": 78.476
+    "latency": 78.413
   },
-  "timestamp": "2026-12-14T22:50:51.107448Z",
-  "bytes_sent": 2449408,
-  "bytes_received": 67532341,
-  "share": "http://www.speedtest.net/result/20027234097.png",
+  "timestamp": "2026-12-14T22:55:50.911873Z",
+  "bytes_sent": 27779072,
+  "bytes_received": 61526875,
+  "share": "http://www.speedtest.net/result/20027244318.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-14T22:51:15Z",
+  "recorded_at": "2026-12-14T22:56:15Z",
   "host": "r510"
 }
