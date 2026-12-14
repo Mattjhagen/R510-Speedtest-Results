@@ -2675,3 +2675,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-14T16:05:50.135206Z,r510,30.94,110.007,23.159,63372,"Columbus, OH",Spectrum,"Columbus, OH, US",,http://www.speedtest.net/result/20025944026.png
 2026-12-14T16:10:50.493270Z,r510,31.68,96.967,23.276,63372,"Columbus, OH",Spectrum,"Columbus, OH, US",,http://www.speedtest.net/result/20025963502.png
 2026-12-14T16:15:49.690973Z,r510,28.924,109.133,23.737,63372,"Columbus, OH",Spectrum,"Columbus, OH, US",,http://www.speedtest.net/result/20025983465.png
+2026-12-14T16:20:50.017009Z,r510,28.643,102.063,23.196,63372,"Columbus, OH",Spectrum,"Columbus, OH, US",,http://www.speedtest.net/result/20026002604.png
