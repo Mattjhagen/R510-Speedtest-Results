@@ -1,7 +1,7 @@
 {
-  "download": 72152228.28818113,
-  "upload": 18607548.23821436,
-  "ping": 50.792,
+  "download": 95571937.74817,
+  "upload": 50945807.82426147,
+  "ping": 50.594,
   "server": {
     "url": "http://speed1.airtek.com.ve:8080/speedtest/upload.php",
     "lat": "25.7878",
@@ -13,12 +13,12 @@
     "id": "75233",
     "host": "speed1.airtek.com.ve:8080",
     "d": 2246.7351862895885,
-    "latency": 50.792
+    "latency": 50.594
   },
-  "timestamp": "2026-12-14T20:15:50.001204Z",
-  "bytes_sent": 11452416,
-  "bytes_received": 90406288,
-  "share": "http://www.speedtest.net/result/20026825885.png",
+  "timestamp": "2026-12-14T20:20:50.330324Z",
+  "bytes_sent": 11132928,
+  "bytes_received": 120890768,
+  "share": "http://www.speedtest.net/result/20026841112.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-14T20:16:07Z",
+  "recorded_at": "2026-12-14T20:21:05Z",
   "host": "r510"
 }
