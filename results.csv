@@ -2655,3 +2655,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-14T14:25:49.948275Z,r510,39.883,93.859,23.807,55537,"Edison, NJ",NovoServe LLC,"Edison, NJ, US",,http://www.speedtest.net/result/20025547316.png
 2026-12-14T14:30:50.144144Z,r510,43.332,50.100,24.913,55537,"Edison, NJ",NovoServe LLC,"Edison, NJ, US",,http://www.speedtest.net/result/20025567186.png
 2026-12-14T14:35:50.270725Z,r510,38.184,57.298,23.124,55537,"Edison, NJ",NovoServe LLC,"Edison, NJ, US",,http://www.speedtest.net/result/20025587081.png
+2026-12-14T14:40:49.678779Z,r510,40.883,72.710,23.884,55537,"Edison, NJ",NovoServe LLC,"Edison, NJ, US",,http://www.speedtest.net/result/20025606923.png
