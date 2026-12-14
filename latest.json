@@ -1,7 +1,7 @@
 {
-  "download": 102404247.54432046,
-  "upload": 21336753.597628083,
-  "ping": 34.206,
+  "download": 108039520.13662602,
+  "upload": 21547901.45418155,
+  "ping": 32.226,
   "server": {
     "url": "http://stvaughan.rogers.com:8080/speedtest/upload.php",
     "lat": "43.8563",
@@ -13,12 +13,12 @@
     "id": "46764",
     "host": "stvaughan.rogers.com:8080",
     "d": 1376.0903828996657,
-    "latency": 34.206
+    "latency": 32.226
   },
-  "timestamp": "2026-12-14T03:25:46.682335Z",
-  "bytes_sent": 26902528,
-  "bytes_received": 128297242,
-  "share": "http://www.speedtest.net/result/20023110199.png",
+  "timestamp": "2026-12-14T03:30:47.530094Z",
+  "bytes_sent": 27238400,
+  "bytes_received": 135397894,
+  "share": "http://www.speedtest.net/result/20023119990.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-14T03:26:09Z",
+  "recorded_at": "2026-12-14T03:31:09Z",
   "host": "r510"
 }
