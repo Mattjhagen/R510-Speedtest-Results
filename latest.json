@@ -1,24 +1,24 @@
 {
-  "download": 29681609.164676633,
-  "upload": 11158147.709802445,
-  "ping": 165.36,
+  "download": 18081514.65763456,
+  "upload": 9065078.41470528,
+  "ping": 154.974,
   "server": {
-    "url": "http://speed1.velloznet.com.br:8080/speedtest/upload.php",
-    "lat": "-22.7308",
-    "lon": "-45.1247",
-    "name": "Lorena",
+    "url": "http://testevelocidade.l2kinternet.com.br:8080/speedtest/upload.php",
+    "lat": "-23.2237",
+    "lon": "-45.9009",
+    "name": "S\u00e3o Jos\u00e9 dos Campos",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "Velloznet",
-    "id": "8412",
-    "host": "speed1.velloznet.com.br:8080",
-    "d": 8833.468065787298,
-    "latency": 165.36
+    "sponsor": "L2K INTERNET",
+    "id": "59714",
+    "host": "testevelocidade.l2kinternet.com.br:8080",
+    "d": 8830.86716718357,
+    "latency": 154.974
   },
-  "timestamp": "2026-12-15T21:34:17.690480Z",
-  "bytes_sent": 14417920,
-  "bytes_received": 37545649,
-  "share": "http://www.speedtest.net/result/20031148533.png",
+  "timestamp": "2026-12-15T21:39:16.008653Z",
+  "bytes_sent": 13271040,
+  "bytes_received": 22896388,
+  "share": "http://www.speedtest.net/result/20031161583.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-15T21:34:44Z",
+  "recorded_at": "2026-12-15T21:39:55Z",
   "host": "r510"
 }
