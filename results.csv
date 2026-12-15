@@ -2921,3 +2921,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-15T12:40:53.364756Z,r510,152.448,53.749,12.662,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/20029235537.png
 2026-12-15T12:45:52.565387Z,r510,154.963,28.227,12.038,56712,São José dos Campos,NipBr Telecom,"São José dos Campos, BR",,http://www.speedtest.net/result/20029253590.png
 2026-12-15T12:50:53.157471Z,r510,158.364,33.734,13.954,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/20029271156.png
+2026-12-15T12:55:53.393451Z,r510,58.43,94.962,19.468,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20029288753.png
