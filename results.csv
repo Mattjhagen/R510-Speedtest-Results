@@ -2840,3 +2840,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-15T05:50:52.224899Z,r510,50.086,74.525,11.118,17396,"Kanata, ON",Bell Canada,"Kanata, ON, CA",,http://www.speedtest.net/result/20028082188.png
 2026-12-15T05:55:51.779996Z,r510,50.324,76.058,16.648,17396,"Kanata, ON",Bell Canada,"Kanata, ON, CA",,http://www.speedtest.net/result/20028092674.png
 2026-12-15T06:00:52.355775Z,r510,49.368,76.091,17.786,17396,"Kanata, ON",Bell Canada,"Kanata, ON, CA",,http://www.speedtest.net/result/20028103585.png
+2026-12-15T06:05:51.990827Z,r510,49.743,75.021,18.361,17396,"Kanata, ON",Bell Canada,"Kanata, ON, CA",,http://www.speedtest.net/result/20028114846.png
