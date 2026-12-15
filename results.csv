@@ -2778,3 +2778,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-15T00:40:51.178281Z,r510,78.526,44.890,21.782,72300,Caracas,Simplefibra,"Caracas, VE",,http://www.speedtest.net/result/20027453248.png
 2026-12-15T00:45:51.412406Z,r510,77.444,50.924,19.885,72300,Caracas,Simplefibra,"Caracas, VE",,http://www.speedtest.net/result/20027463703.png
 2026-12-15T00:50:51.449718Z,r510,77.613,39.033,3.740,72300,Caracas,Simplefibra,"Caracas, VE",,http://www.speedtest.net/result/20027473045.png
+2026-12-15T00:55:51.427836Z,r510,68.217,101.383,28.734,56485,"Secaucus, NJ",Frontier,"Secaucus, NJ, US",,http://www.speedtest.net/result/20027482538.png
