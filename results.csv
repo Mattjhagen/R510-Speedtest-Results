@@ -2990,3 +2990,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-15T18:25:55.099378Z,r510,41.298,87.932,23.586,17387,"Atlanta, GA",Uniti,"Atlanta, GA, US",,http://www.speedtest.net/result/20030553282.png
 2026-12-15T18:30:55.334439Z,r510,48.461,80.402,24.456,17387,"Atlanta, GA",Uniti,"Atlanta, GA, US",,http://www.speedtest.net/result/20030570465.png
 2026-12-15T18:35:54.673141Z,r510,41.372,100.564,23.886,17387,"Atlanta, GA",Uniti,"Atlanta, GA, US",,http://www.speedtest.net/result/20030587724.png
+2026-12-15T18:40:55.026829Z,r510,48.662,99.287,24.648,17387,"Atlanta, GA",Uniti,"Atlanta, GA, US",,http://www.speedtest.net/result/20030605108.png
