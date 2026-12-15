@@ -2919,3 +2919,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-15T12:30:53.174709Z,r510,155.771,54.443,10.434,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/20029201857.png
 2026-12-15T12:35:53.093007Z,r510,154.919,26.371,9.370,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/20029218421.png
 2026-12-15T12:40:53.364756Z,r510,152.448,53.749,12.662,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/20029235537.png
+2026-12-15T12:45:52.565387Z,r510,154.963,28.227,12.038,56712,São José dos Campos,NipBr Telecom,"São José dos Campos, BR",,http://www.speedtest.net/result/20029253590.png
