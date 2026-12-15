@@ -1,24 +1,24 @@
 {
-  "download": 101288171.68603075,
-  "upload": 23775938.011187796,
-  "ping": 32.002,
+  "download": 55487827.38434027,
+  "upload": 11918432.76002046,
+  "ping": 181.488,
   "server": {
-    "url": "http://speedtest-01.omnitel.biz:8080/speedtest/upload.php",
-    "lat": "43.1427",
-    "lon": "-93.0044",
-    "name": "Nora Springs, IA",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "OmniTel Communications",
-    "id": "63850",
-    "host": "speedtest-01.omnitel.biz:8080",
-    "d": 322.21554952393177,
-    "latency": 32.002
+    "url": "http://teste.facilitude.net.br:8080/speedtest/upload.php",
+    "lat": "-23.1864",
+    "lon": "-45.8786",
+    "name": "S\u00e3o Jos\u00e9 dos Campos",
+    "country": "Brazil",
+    "cc": "BR",
+    "sponsor": "Facilitude",
+    "id": "43275",
+    "host": "teste.facilitude.net.br:8080",
+    "d": 8828.84491913433,
+    "latency": 181.488
   },
-  "timestamp": "2026-12-15T09:50:52.989642Z",
-  "bytes_sent": 29786112,
-  "bytes_received": 127004048,
-  "share": "http://www.speedtest.net/result/20028703347.png",
+  "timestamp": "2026-12-15T09:55:52.566698Z",
+  "bytes_sent": 15056896,
+  "bytes_received": 70469996,
+  "share": "http://www.speedtest.net/result/20028718069.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-15T09:51:15Z",
+  "recorded_at": "2026-12-15T09:56:20Z",
   "host": "r510"
 }
