@@ -2958,3 +2958,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-15T15:45:53.510740Z,r510,60.119,46.449,20.330,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20029949999.png
 2026-12-15T15:50:53.815973Z,r510,61.372,94.321,20.927,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20029969468.png
 2026-12-15T15:55:53.664286Z,r510,42.511,98.687,23.786,17387,"Atlanta, GA",Uniti,"Atlanta, GA, US",,http://www.speedtest.net/result/20029990772.png
+2026-12-15T16:00:54.136254Z,r510,41.721,97.182,23.222,17387,"Atlanta, GA",Uniti,"Atlanta, GA, US",,http://www.speedtest.net/result/20030010123.png
