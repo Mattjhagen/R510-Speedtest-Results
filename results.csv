@@ -2850,3 +2850,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-15T06:40:52.142074Z,r510,49.218,72.772,18.443,17396,"Kanata, ON",Bell Canada,"Kanata, ON, CA",,http://www.speedtest.net/result/20028196161.png
 2026-12-15T06:45:51.547966Z,r510,49.981,75.980,15.950,17396,"Kanata, ON",Bell Canada,"Kanata, ON, CA",,http://www.speedtest.net/result/20028208782.png
 2026-12-15T06:50:52.418759Z,r510,49.014,74.902,18.455,17396,"Kanata, ON",Bell Canada,"Kanata, ON, CA",,http://www.speedtest.net/result/20028220641.png
+2026-12-15T06:55:52.014914Z,r510,33.232,100.365,23.224,63850,"Nora Springs, IA",OmniTel Communications,"Nora Springs, IA, US",,http://www.speedtest.net/result/20028233002.png
