@@ -2899,3 +2899,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-15T10:50:53.273431Z,r510,163.391,15.972,10.947,34975,Sapucaí-Mirim,MiTelecom,"Sapucaí-Mirim, BR",,http://www.speedtest.net/result/20028881976.png
 2026-12-15T10:55:53.169757Z,r510,153.342,26.164,14.015,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/20028897142.png
 2026-12-15T11:00:53.190474Z,r510,188.23,34.988,12.204,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/20028912392.png
+2026-12-15T11:05:53.154097Z,r510,158.891,48.099,8.408,56712,São José dos Campos,NipBr Telecom,"São José dos Campos, BR",,http://www.speedtest.net/result/20028927544.png
