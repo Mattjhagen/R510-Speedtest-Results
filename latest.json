@@ -1,24 +1,24 @@
 {
-  "download": 23329939.614245933,
-  "upload": 5275394.198359872,
-  "ping": 170.953,
+  "download": 17803761.19788282,
+  "upload": 9572545.19132667,
+  "ping": 163.111,
   "server": {
-    "url": "http://speedtest.provale.com.br:8080/speedtest/upload.php",
-    "lat": "-22.8037",
-    "lon": "-45.1859",
-    "name": "Guaratinguet\u00e1",
+    "url": "http://speed1.velloznet.com.br:8080/speedtest/upload.php",
+    "lat": "-22.7308",
+    "lon": "-45.1247",
+    "name": "Lorena",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "Provale Telecom",
-    "id": "20459",
-    "host": "speedtest.provale.com.br:8080",
-    "d": 8836.277333455126,
-    "latency": 170.953
+    "sponsor": "Velloznet",
+    "id": "8412",
+    "host": "speed1.velloznet.com.br:8080",
+    "d": 8833.468065787298,
+    "latency": 163.111
   },
-  "timestamp": "2026-12-15T21:44:16.015931Z",
-  "bytes_sent": 8339456,
-  "bytes_received": 29347312,
-  "share": "http://www.speedtest.net/result/20031174895.png",
+  "timestamp": "2026-12-15T21:49:15.787749Z",
+  "bytes_sent": 12156928,
+  "bytes_received": 22386689,
+  "share": "http://www.speedtest.net/result/20031187079.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-15T21:44:56Z",
+  "recorded_at": "2026-12-15T21:49:53Z",
   "host": "r510"
 }
