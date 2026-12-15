@@ -1,24 +1,24 @@
 {
-  "download": 105218941.40274256,
-  "upload": 34460315.19475448,
-  "ping": null,
+  "download": 108082483.96933448,
+  "upload": 23075689.264184173,
+  "ping": 34.027,
   "server": {
-    "url": "http://speed.hcmed.org:8080/speedtest/upload.php",
-    "lat": "44.9133",
-    "lon": "-93.5031",
-    "name": "Minneapolis, MN",
+    "url": "http://speedtest-01.omnitel.biz:8080/speedtest/upload.php",
+    "lat": "43.1427",
+    "lon": "-93.0044",
+    "name": "Nora Springs, IA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Hennepin Healthcare",
-    "id": "27499",
-    "host": "speed.hcmed.org:8080",
-    "d": 454.10915414996595,
-    "latency": null
+    "sponsor": "OmniTel Communications",
+    "id": "63850",
+    "host": "speedtest-01.omnitel.biz:8080",
+    "d": 322.21554952393177,
+    "latency": 34.027
   },
-  "timestamp": "2026-12-15T07:15:52.898622Z",
-  "bytes_sent": 4145152,
-  "bytes_received": 132052368,
-  "share": "http://www.speedtest.net/result/20028283667.png",
+  "timestamp": "2026-12-15T07:20:53.423149Z",
+  "bytes_sent": 29024256,
+  "bytes_received": 135611556,
+  "share": "http://www.speedtest.net/result/20028295217.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-15T07:16:35Z",
+  "recorded_at": "2026-12-15T07:21:15Z",
   "host": "r510"
 }
