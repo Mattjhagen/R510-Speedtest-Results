@@ -2819,3 +2819,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-15T04:05:50.754872Z,r510,50.033,75.148,16.397,17396,"Kanata, ON",Bell Canada,"Kanata, ON, CA",,http://www.speedtest.net/result/20027860993.png
 2026-12-15T04:10:50.614642Z,r510,51.334,64.651,16.966,17396,"Kanata, ON",Bell Canada,"Kanata, ON, CA",,http://www.speedtest.net/result/20027871069.png
 2026-12-15T04:15:51.322883Z,r510,49.709,72.385,16.784,17396,"Kanata, ON",Bell Canada,"Kanata, ON, CA",,http://www.speedtest.net/result/20027881829.png
+2026-12-15T04:20:51.060438Z,r510,52.565,75.414,17.024,17396,"Kanata, ON",Bell Canada,"Kanata, ON, CA",,http://www.speedtest.net/result/20027892112.png

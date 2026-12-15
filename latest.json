@@ -1,7 +1,7 @@
 {
-  "download": 72384543.1156238,
-  "upload": 16784152.52642117,
-  "ping": 49.709,
+  "download": 75414350.10913153,
+  "upload": 17023829.191490095,
+  "ping": 52.565,
   "server": {
     "url": "http://wirelinespeedtestkanata.srvr.bell.ca:8080/speedtest/upload.php",
     "lat": "45.4167",
@@ -13,12 +13,12 @@
     "id": "17396",
     "host": "wirelinespeedtestkanata.srvr.bell.ca:8080",
     "d": 1697.9455782887123,
-    "latency": 49.709
+    "latency": 52.565
   },
-  "timestamp": "2026-12-15T04:15:51.322883Z",
-  "bytes_sent": 3334144,
-  "bytes_received": 90832036,
-  "share": "http://www.speedtest.net/result/20027881829.png",
+  "timestamp": "2026-12-15T04:20:51.060438Z",
+  "bytes_sent": 3358720,
+  "bytes_received": 94784676,
+  "share": "http://www.speedtest.net/result/20027892112.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-15T04:16:05Z",
+  "recorded_at": "2026-12-15T04:21:05Z",
   "host": "r510"
 }
