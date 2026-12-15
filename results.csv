@@ -2923,3 +2923,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-15T12:50:53.157471Z,r510,158.364,33.734,13.954,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/20029271156.png
 2026-12-15T12:55:53.393451Z,r510,58.43,94.962,19.468,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20029288753.png
 2026-12-15T13:00:53.378756Z,r510,118.976,77.711,19.071,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20029307106.png
+2026-12-15T13:05:53.289367Z,r510,101.467,70.755,17.153,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20029325538.png
