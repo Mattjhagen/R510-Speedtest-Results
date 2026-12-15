@@ -1,7 +1,7 @@
 {
-  "download": 96759911.94915478,
-  "upload": 22077441.41337751,
-  "ping": 73.411,
+  "download": 78172303.75276208,
+  "upload": 27290748.34944731,
+  "ping": 58.455,
   "server": {
     "url": "http://secaucus.nj.speedtest.frontier.com:8080/speedtest/upload.php",
     "lat": "40.7895",
@@ -13,12 +13,12 @@
     "id": "56485",
     "host": "secaucus.nj.speedtest.frontier.com:8080",
     "d": 1833.4859958490117,
-    "latency": 73.411
+    "latency": 58.455
   },
-  "timestamp": "2026-12-15T02:05:51.136694Z",
-  "bytes_sent": 31326208,
-  "bytes_received": 122009882,
-  "share": "http://www.speedtest.net/result/20027619142.png",
+  "timestamp": "2026-12-15T02:10:51.099849Z",
+  "bytes_sent": 34340864,
+  "bytes_received": 100219162,
+  "share": "http://www.speedtest.net/result/20027629217.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-15T02:06:15Z",
+  "recorded_at": "2026-12-15T02:11:14Z",
   "host": "r510"
 }
