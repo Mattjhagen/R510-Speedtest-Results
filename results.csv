@@ -2983,3 +2983,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-15T17:50:55.391990Z,r510,42.247,97.410,23.737,17387,"Atlanta, GA",Uniti,"Atlanta, GA, US",,http://www.speedtest.net/result/20030427173.png
 2026-12-15T17:55:54.720453Z,r510,41.413,101.240,22.325,17387,"Atlanta, GA",Uniti,"Atlanta, GA, US",,http://www.speedtest.net/result/20030445206.png
 2026-12-15T18:00:55.041831Z,r510,40.971,90.932,24.013,17387,"Atlanta, GA",Uniti,"Atlanta, GA, US",,http://www.speedtest.net/result/20030463554.png
+2026-12-15T18:05:55.136110Z,r510,59.342,86.834,21.165,2401,"Sugar Hill, GA",Spectrum,"Sugar Hill, GA, US",,http://www.speedtest.net/result/20030481878.png

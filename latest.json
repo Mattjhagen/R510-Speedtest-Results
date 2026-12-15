@@ -1,24 +1,24 @@
 {
-  "download": 90931634.135975,
-  "upload": 24013320.396453734,
-  "ping": 40.971,
+  "download": 86834134.6743301,
+  "upload": 21164784.24113757,
+  "ping": 59.342,
   "server": {
-    "url": "http://atlanta02.speedtest.windstream.net:8080/speedtest/upload.php",
-    "lat": "33.7483",
-    "lon": "-84.3911",
-    "name": "Atlanta, GA",
+    "url": "http://sghlga-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
+    "lat": "34.0099",
+    "lon": "-84.1580",
+    "name": "Sugar Hill, GA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Uniti",
-    "id": "17387",
-    "host": "atlanta02.speedtest.windstream.net:8080",
-    "d": 1315.6586760637645,
-    "latency": 40.971
+    "sponsor": "Spectrum",
+    "id": "2401",
+    "host": "sghlga-speedtest-ookla-01.st.charter.com:8080",
+    "d": 1312.2180813112632,
+    "latency": 59.342
   },
-  "timestamp": "2026-12-15T18:00:55.041831Z",
-  "bytes_sent": 30228480,
-  "bytes_received": 113850968,
-  "share": "http://www.speedtest.net/result/20030463554.png",
+  "timestamp": "2026-12-15T18:05:55.136110Z",
+  "bytes_sent": 27033600,
+  "bytes_received": 108612420,
+  "share": "http://www.speedtest.net/result/20030481878.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-15T18:01:47Z",
+  "recorded_at": "2026-12-15T18:06:48Z",
   "host": "r510"
 }
