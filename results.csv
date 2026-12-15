@@ -2855,3 +2855,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-15T07:10:53.307442Z,r510,,104.848,30.310,27499,"Minneapolis, MN",Hennepin Healthcare,"Minneapolis, MN, US",,http://www.speedtest.net/result/20028271347.png
 2026-12-15T07:15:52.898622Z,r510,,105.219,34.460,27499,"Minneapolis, MN",Hennepin Healthcare,"Minneapolis, MN, US",,http://www.speedtest.net/result/20028283667.png
 2026-12-15T07:20:53.423149Z,r510,34.027,108.082,23.076,63850,"Nora Springs, IA",OmniTel Communications,"Nora Springs, IA, US",,http://www.speedtest.net/result/20028295217.png
+2026-12-15T07:25:53.365603Z,r510,32.15,112.888,23.403,63850,"Nora Springs, IA",OmniTel Communications,"Nora Springs, IA, US",,http://www.speedtest.net/result/20028307793.png
