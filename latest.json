@@ -1,6 +1,6 @@
 {
-  "download": 106408475.39344688,
-  "upload": 29979746.91762805,
+  "download": 104848132.73174182,
+  "upload": 30310069.696041554,
   "ping": null,
   "server": {
     "url": "http://speed.hcmed.org:8080/speedtest/upload.php",
@@ -15,10 +15,10 @@
     "d": 454.10915414996595,
     "latency": null
   },
-  "timestamp": "2026-12-15T07:05:52.586814Z",
-  "bytes_sent": 4022272,
-  "bytes_received": 133540122,
-  "share": "http://www.speedtest.net/result/20028259405.png",
+  "timestamp": "2026-12-15T07:10:53.307442Z",
+  "bytes_sent": 4071424,
+  "bytes_received": 131516934,
+  "share": "http://www.speedtest.net/result/20028271347.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-15T07:07:05Z",
+  "recorded_at": "2026-12-15T07:11:55Z",
   "host": "r510"
 }
