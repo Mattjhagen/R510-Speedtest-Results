@@ -2802,3 +2802,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-15T02:40:51.449704Z,r510,74.383,86.855,28.357,56485,"Secaucus, NJ",Frontier,"Secaucus, NJ, US",,http://www.speedtest.net/result/20027689227.png
 2026-12-15T02:45:50.633443Z,r510,58.69,101.393,24.857,56485,"Secaucus, NJ",Frontier,"Secaucus, NJ, US",,http://www.speedtest.net/result/20027699670.png
 2026-12-15T02:50:50.957427Z,r510,62.562,102.066,26.346,56485,"Secaucus, NJ",Frontier,"Secaucus, NJ, US",,http://www.speedtest.net/result/20027709570.png
+2026-12-15T02:55:51.268620Z,r510,45.792,99.310,24.894,56485,"Secaucus, NJ",Frontier,"Secaucus, NJ, US",,http://www.speedtest.net/result/20027719287.png
