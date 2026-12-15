@@ -1,24 +1,24 @@
 {
-  "download": 38886394.57042581,
-  "upload": 10656368.296631148,
-  "ping": 156.392,
+  "download": 22918365.339148898,
+  "upload": 14057113.592549307,
+  "ping": 183.466,
   "server": {
-    "url": "http://ooklaserver.nipbr.com.br:8080/speedtest/upload.php",
+    "url": "http://teste.facilitude.net.br:8080/speedtest/upload.php",
     "lat": "-23.1864",
     "lon": "-45.8786",
     "name": "S\u00e3o Jos\u00e9 dos Campos",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "NipBr Telecom",
-    "id": "56712",
-    "host": "ooklaserver.nipbr.com.br:8080",
+    "sponsor": "Facilitude",
+    "id": "43275",
+    "host": "teste.facilitude.net.br:8080",
     "d": 8828.84491913433,
-    "latency": 156.392
+    "latency": 183.466
   },
-  "timestamp": "2026-12-15T10:35:52.682364Z",
-  "bytes_sent": 13508608,
-  "bytes_received": 50239935,
-  "share": "http://www.speedtest.net/result/20028837077.png",
+  "timestamp": "2026-12-15T10:40:52.535796Z",
+  "bytes_sent": 18874368,
+  "bytes_received": 28791314,
+  "share": "http://www.speedtest.net/result/20028851769.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-15T10:36:19Z",
+  "recorded_at": "2026-12-15T10:41:19Z",
   "host": "r510"
 }
