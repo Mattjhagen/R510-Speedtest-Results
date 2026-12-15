@@ -2816,3 +2816,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-15T03:50:50.636777Z,r510,56.475,107.184,26.794,56485,"Secaucus, NJ",Frontier,"Secaucus, NJ, US",,http://www.speedtest.net/result/20027831017.png
 2026-12-15T03:55:50.833483Z,r510,49.691,93.834,17.251,17396,"Kanata, ON",Bell Canada,"Kanata, ON, CA",,http://www.speedtest.net/result/20027840737.png
 2026-12-15T04:00:50.808011Z,r510,50.526,94.507,17.221,17396,"Kanata, ON",Bell Canada,"Kanata, ON, CA",,http://www.speedtest.net/result/20027851078.png
+2026-12-15T04:05:50.754872Z,r510,50.033,75.148,16.397,17396,"Kanata, ON",Bell Canada,"Kanata, ON, CA",,http://www.speedtest.net/result/20027860993.png
