@@ -3111,3 +3111,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-16T06:24:18.042327Z,r510,34.826,102.825,24.519,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20032245343.png
 2026-12-16T06:29:18.033267Z,r510,33.747,101.185,24.596,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20032256839.png
 2026-12-16T06:34:18.445891Z,r510,39.219,102.539,26.776,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20032268415.png
+2026-12-16T06:39:18.041612Z,r510,33.7,77.628,23.234,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20032280190.png
