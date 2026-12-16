@@ -1,7 +1,7 @@
 {
-  "download": 50285058.509798855,
-  "upload": 2403607.551992364,
-  "ping": 55.391,
+  "download": 42855213.15340889,
+  "upload": 2575139.7216117815,
+  "ping": 67.128,
   "server": {
     "url": "http://speedtest.fit.edu:8080/speedtest/upload.php",
     "lat": "28.0836",
@@ -13,12 +13,12 @@
     "id": "44471",
     "host": "speedtest.fit.edu:8080",
     "d": 2021.8438671561019,
-    "latency": 55.391
+    "latency": 67.128
   },
-  "timestamp": "2026-12-16T01:59:17.297505Z",
-  "bytes_sent": 3538944,
-  "bytes_received": 63199596,
-  "share": "http://www.speedtest.net/result/20031700969.png",
+  "timestamp": "2026-12-16T02:04:17.281469Z",
+  "bytes_sent": 3899392,
+  "bytes_received": 57298896,
+  "share": "http://www.speedtest.net/result/20031711263.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-16T01:59:42Z",
+  "recorded_at": "2026-12-16T02:04:44Z",
   "host": "r510"
 }
