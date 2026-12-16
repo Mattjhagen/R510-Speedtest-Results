@@ -3150,3 +3150,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-16T09:39:19.272408Z,r510,32.082,102.183,23.149,77238,"Kingston, ON",TechMinds.ca Internet,"Kingston, ON, CA",,http://www.speedtest.net/result/20032757398.png
 2026-12-16T09:44:19.470826Z,r510,31.183,105.406,23.096,77249,"Ottawa, ON",TechMinds.ca Internet,"Ottawa, ON, CA",,http://www.speedtest.net/result/20032772280.png
 2026-12-16T09:49:19.015106Z,r510,30.635,101.603,23.991,77238,"Kingston, ON",TechMinds.ca Internet,"Kingston, ON, CA",,http://www.speedtest.net/result/20032786666.png
+2026-12-16T09:54:19.302516Z,r510,34.828,108.341,23.360,14576,"Clear Lake, SD",Interstate Telecommunications Coop. Inc.,"Clear Lake, SD, US",,http://www.speedtest.net/result/20032801126.png
