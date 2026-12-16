@@ -3139,3 +3139,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-16T08:44:17.949764Z,r510,31.775,99.437,23.605,77249,"Ottawa, ON",TechMinds.ca Internet,"Ottawa, ON, CA",,http://www.speedtest.net/result/20032602441.png
 2026-12-16T08:49:18.337348Z,r510,35.397,105.900,24.034,77238,"Kingston, ON",TechMinds.ca Internet,"Kingston, ON, CA",,http://www.speedtest.net/result/20032616100.png
 2026-12-16T08:54:18.522527Z,r510,32.934,108.542,24.367,77249,"Ottawa, ON",TechMinds.ca Internet,"Ottawa, ON, CA",,http://www.speedtest.net/result/20032629975.png
+2026-12-16T08:59:18.641391Z,r510,31.666,103.637,23.780,77238,"Kingston, ON",TechMinds.ca Internet,"Kingston, ON, CA",,http://www.speedtest.net/result/20032644141.png
