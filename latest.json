@@ -1,24 +1,24 @@
 {
-  "download": 62277364.83262891,
-  "upload": 24181028.93964347,
-  "ping": null,
+  "download": 90261348.84939358,
+  "upload": 24299846.321572915,
+  "ping": 34.25,
   "server": {
-    "url": "http://speedtest1.acentek.net:8080/speedtest/upload.php",
-    "lat": "43.7633",
-    "lon": "-91.5685",
-    "name": "Houston, MN",
+    "url": "http://speedtest.itctel.com:8080/speedtest/upload.php",
+    "lat": "44.7535",
+    "lon": "-96.6799",
+    "name": "Clear Lake, SD",
     "country": "United States",
     "cc": "US",
-    "sponsor": "AcenTek",
-    "id": "12427",
-    "host": "speedtest1.acentek.net:8080",
-    "d": 456.0197518638703,
-    "latency": null
+    "sponsor": "Interstate Telecommunications Coop. Inc.",
+    "id": "14576",
+    "host": "speedtest.itctel.com:8080",
+    "d": 394.5800685162875,
+    "latency": 34.25
   },
-  "timestamp": "2026-12-16T12:04:19.977002Z",
-  "bytes_sent": 30687232,
-  "bytes_received": 78079635,
-  "share": "http://www.speedtest.net/result/20033195142.png",
+  "timestamp": "2026-12-16T12:09:19.988737Z",
+  "bytes_sent": 30556160,
+  "bytes_received": 112966880,
+  "share": "http://www.speedtest.net/result/20033211690.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-16T12:04:42Z",
+  "recorded_at": "2026-12-16T12:09:42Z",
   "host": "r510"
 }
