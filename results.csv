@@ -3184,3 +3184,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-16T12:29:20.318264Z,r510,,70.991,23.939,12427,"Houston, MN",AcenTek,"Houston, MN, US",,http://www.speedtest.net/result/20033278011.png
 2026-12-16T12:34:19.604953Z,r510,,76.117,24.670,12427,"Houston, MN",AcenTek,"Houston, MN, US",,http://www.speedtest.net/result/20033294504.png
 2026-12-16T12:39:19.874671Z,r510,,94.601,23.852,12427,"Houston, MN",AcenTek,"Houston, MN, US",,http://www.speedtest.net/result/20033311600.png
+2026-12-16T12:44:20.333080Z,r510,36.889,102.853,23.491,14576,"Clear Lake, SD",Interstate Telecommunications Coop. Inc.,"Clear Lake, SD, US",,http://www.speedtest.net/result/20033329356.png
