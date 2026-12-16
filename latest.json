@@ -1,7 +1,7 @@
 {
-  "download": 109786237.67777438,
-  "upload": 12722170.446961617,
-  "ping": 21.044,
+  "download": 106025447.37924464,
+  "upload": 23395805.229518298,
+  "ping": 21.056,
   "server": {
     "url": "http://st1.tzulo.com:8080/speedtest/upload.php",
     "lat": "41.8369",
@@ -13,12 +13,12 @@
     "id": "5919",
     "host": "st1.tzulo.com:8080",
     "d": 691.601103150883,
-    "latency": 21.044
+    "latency": 21.056
   },
-  "timestamp": "2026-12-16T17:14:21.241327Z",
-  "bytes_sent": 25690112,
-  "bytes_received": 137311990,
-  "share": "http://www.speedtest.net/result/20034376336.png",
+  "timestamp": "2026-12-16T17:19:20.982921Z",
+  "bytes_sent": 29384704,
+  "bytes_received": 132927892,
+  "share": "http://www.speedtest.net/result/20034394124.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-16T17:15:19Z",
+  "recorded_at": "2026-12-16T17:20:12Z",
   "host": "r510"
 }
