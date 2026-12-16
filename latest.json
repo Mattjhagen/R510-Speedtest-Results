@@ -1,24 +1,24 @@
 {
-  "download": 105587653.86963727,
-  "upload": 23787265.7952377,
-  "ping": 31.148,
+  "download": 99044058.10899197,
+  "upload": 23550998.61856132,
+  "ping": 33.144,
   "server": {
-    "url": "http://st10.speedtest.techminds.ca:8080/speedtest/upload.php",
-    "lat": "44.2300",
-    "lon": "-76.5000",
-    "name": "Kingston, ON",
+    "url": "http://st21.speedtest.techminds.ca:8080/speedtest/upload.php",
+    "lat": "45.4167",
+    "lon": "-75.7000",
+    "name": "Ottawa, ON",
     "country": "Canada",
     "cc": "CA",
     "sponsor": "TechMinds.ca Internet",
-    "id": "77238",
-    "host": "st10.speedtest.techminds.ca:8080",
-    "d": 1619.5058004356456,
-    "latency": 31.148
+    "id": "77249",
+    "host": "st21.speedtest.techminds.ca:8080",
+    "d": 1697.9455782887123,
+    "latency": 33.144
   },
-  "timestamp": "2026-12-16T07:24:17.940532Z",
-  "bytes_sent": 29843456,
-  "bytes_received": 132144528,
-  "share": "http://www.speedtest.net/result/20032391111.png",
+  "timestamp": "2026-12-16T07:29:18.126672Z",
+  "bytes_sent": 29605888,
+  "bytes_received": 124177808,
+  "share": "http://www.speedtest.net/result/20032403830.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-16T07:24:40Z",
+  "recorded_at": "2026-12-16T07:29:40Z",
   "host": "r510"
 }
