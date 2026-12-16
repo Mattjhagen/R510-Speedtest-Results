@@ -3316,3 +3316,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-16T23:29:21.823926Z,r510,32.458,105.749,23.405,47345,"Georgetown, ON",Rogers Wireless,"Georgetown, ON, CA",,http://www.speedtest.net/result/20035445806.png
 2026-12-16T23:34:21.995191Z,r510,32.012,103.854,23.123,47345,"Georgetown, ON",Rogers Wireless,"Georgetown, ON, CA",,http://www.speedtest.net/result/20035455544.png
 2026-12-16T23:39:21.896091Z,r510,33.54,104.757,23.141,47540,"Milton, ON",Rogers,"Milton, ON, CA",,http://www.speedtest.net/result/20035464841.png
+2026-12-16T23:44:21.850169Z,r510,31.392,103.147,23.804,47540,"Milton, ON",Rogers,"Milton, ON, CA",,http://www.speedtest.net/result/20035474916.png
