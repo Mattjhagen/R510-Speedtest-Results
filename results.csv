@@ -3292,3 +3292,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-16T21:29:22.003446Z,r510,80.21,92.849,17.794,38627,Caracas,Fibex Telecom,"Caracas, VE",,http://www.speedtest.net/result/20035182066.png
 2026-12-16T21:34:22.209447Z,r510,79.946,43.174,18.703,38627,Caracas,Fibex Telecom,"Caracas, VE",,http://www.speedtest.net/result/20035194485.png
 2026-12-16T21:39:22.217583Z,r510,87.226,94.226,18.690,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20035206499.png
+2026-12-16T21:44:22.369856Z,r510,79.992,83.934,17.722,38627,Caracas,Fibex Telecom,"Caracas, VE",,http://www.speedtest.net/result/20035219219.png
