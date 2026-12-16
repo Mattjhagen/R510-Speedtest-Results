@@ -1,24 +1,24 @@
 {
-  "download": 105520241.52242851,
-  "upload": 23854073.84630818,
-  "ping": 23.08,
+  "download": 4043364.7004452683,
+  "upload": 2219403.950604141,
+  "ping": 79.923,
   "server": {
-    "url": "http://speedtest-chicago.ripplefiber.com:8080/speedtest/upload.php",
-    "lat": "41.8369",
-    "lon": "-87.6847",
-    "name": "Chicago, IL",
+    "url": "http://speedtest.fit.edu:8080/speedtest/upload.php",
+    "lat": "28.0836",
+    "lon": "-80.6081",
+    "name": "Melbourne, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "RippleFiber",
-    "id": "72799",
-    "host": "speedtest-chicago.ripplefiber.com:8080",
-    "d": 691.601103150883,
-    "latency": 23.08
+    "sponsor": "Florida Institute of Technology",
+    "id": "44471",
+    "host": "speedtest.fit.edu:8080",
+    "d": 2021.8438671561019,
+    "latency": 79.923
   },
-  "timestamp": "2026-12-16T00:49:17.257885Z",
-  "bytes_sent": 3473408,
-  "bytes_received": 132311322,
-  "share": "http://www.speedtest.net/result/20031563361.png",
+  "timestamp": "2026-12-16T00:54:17.132991Z",
+  "bytes_sent": 3317760,
+  "bytes_received": 8195328,
+  "share": "http://www.speedtest.net/result/20031573598.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-16T00:49:30Z",
+  "recorded_at": "2026-12-16T00:54:55Z",
   "host": "r510"
 }
