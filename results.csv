@@ -3114,3 +3114,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-16T06:39:18.041612Z,r510,33.7,77.628,23.234,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20032280190.png
 2026-12-16T06:44:17.670243Z,r510,33.751,107.103,18.908,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20032295020.png
 2026-12-16T06:49:18.119538Z,r510,36.374,86.135,24.632,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20032304630.png
+2026-12-16T06:54:17.879206Z,r510,32.517,97.623,23.241,77238,"Kingston, ON",TechMinds.ca Internet,"Kingston, ON, CA",,http://www.speedtest.net/result/20032316534.png
