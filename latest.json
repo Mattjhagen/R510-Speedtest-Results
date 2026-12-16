@@ -1,7 +1,7 @@
 {
-  "download": 106558455.31496738,
-  "upload": 24083202.536285598,
-  "ping": 32.163,
+  "download": 107233680.74440607,
+  "upload": 23707443.575403266,
+  "ping": 31.233,
   "server": {
     "url": "http://stgeorgetownwireless.rogers.com:8080/speedtest/upload.php",
     "lat": "43.6502",
@@ -13,12 +13,12 @@
     "id": "47345",
     "host": "stgeorgetownwireless.rogers.com:8080",
     "d": 1342.0556458194842,
-    "latency": 32.163
+    "latency": 31.233
   },
-  "timestamp": "2026-12-16T21:59:22.467774Z",
-  "bytes_sent": 30236672,
-  "bytes_received": 133551740,
-  "share": "http://www.speedtest.net/result/20035254248.png",
+  "timestamp": "2026-12-16T22:04:22.356810Z",
+  "bytes_sent": 29745152,
+  "bytes_received": 134277402,
+  "share": "http://www.speedtest.net/result/20035266083.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-16T21:59:44Z",
+  "recorded_at": "2026-12-16T22:04:44Z",
   "host": "r510"
 }
