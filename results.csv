@@ -3250,3 +3250,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-16T17:59:21.827209Z,r510,25.6,100.450,23.793,5919,"Chicago, IL","Tzulo, Inc","Chicago, IL, US",,http://www.speedtest.net/result/20034536207.png
 2026-12-16T18:04:22.367377Z,r510,26.389,109.584,23.116,5919,"Chicago, IL","Tzulo, Inc","Chicago, IL, US",,http://www.speedtest.net/result/20034554045.png
 2026-12-16T18:09:21.972736Z,r510,20.443,109.211,23.949,5919,"Chicago, IL","Tzulo, Inc","Chicago, IL, US",,http://www.speedtest.net/result/20034571301.png
+2026-12-16T18:14:22.593067Z,r510,21.034,82.629,24.068,5919,"Chicago, IL","Tzulo, Inc","Chicago, IL, US",,http://www.speedtest.net/result/20034589281.png
