@@ -1,24 +1,24 @@
 {
-  "download": 77915202.18777266,
-  "upload": 2474788.6763225324,
-  "ping": 62.476,
+  "download": 49089413.08060565,
+  "upload": 14223408.169568071,
+  "ping": 36.415,
   "server": {
-    "url": "http://speedtest.fit.edu:8080/speedtest/upload.php",
-    "lat": "28.0836",
-    "lon": "-80.6081",
-    "name": "Melbourne, FL",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "Florida Institute of Technology",
-    "id": "44471",
-    "host": "speedtest.fit.edu:8080",
-    "d": 2021.8438671561019,
-    "latency": 62.476
+    "url": "http://speedtest.tor.fdcservers.net:8080/speedtest/upload.php",
+    "lat": "43.6481",
+    "lon": "-79.4042",
+    "name": "Toronto, ON",
+    "country": "Canada",
+    "cc": "CA",
+    "sponsor": "fdcservers.net",
+    "id": "9911",
+    "host": "speedtest.tor.fdcservers.net:8080",
+    "d": 1382.0142405219935,
+    "latency": 36.415
   },
-  "timestamp": "2026-12-16T03:49:17.143416Z",
-  "bytes_sent": 3588096,
-  "bytes_received": 107087248,
-  "share": "http://www.speedtest.net/result/20031919868.png",
+  "timestamp": "2026-12-16T03:54:16.725853Z",
+  "bytes_sent": 18030592,
+  "bytes_received": 62523756,
+  "share": "http://www.speedtest.net/result/20031929480.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-16T03:49:44Z",
+  "recorded_at": "2026-12-16T03:54:39Z",
   "host": "r510"
 }
