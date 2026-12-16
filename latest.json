@@ -1,24 +1,24 @@
 {
-  "download": 59842694.90812445,
-  "upload": 22632182.372274883,
-  "ping": 56.622,
+  "download": 80637832.57433033,
+  "upload": 20963908.916204028,
+  "ping": 63.67,
   "server": {
-    "url": "http://speed-server2.summit-broadband.com:8080/speedtest/upload.php",
-    "lat": "26.3548",
-    "lon": "-81.7387",
-    "name": "Bonita Springs, FL",
+    "url": "http://miami.fl.speedtest.frontier.com:8080/speedtest/upload.php",
+    "lat": "25.7878",
+    "lon": "-80.2242",
+    "name": "Miami, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Summit Broadband",
-    "id": "28914",
-    "host": "speed-server2.summit-broadband.com:8080",
-    "d": 2107.65865231971,
-    "latency": 56.622
+    "sponsor": "Frontier",
+    "id": "14237",
+    "host": "miami.fl.speedtest.frontier.com:8080",
+    "d": 2246.7351862895885,
+    "latency": 63.67
   },
-  "timestamp": "2026-12-16T14:04:20.365559Z",
-  "bytes_sent": 30949376,
-  "bytes_received": 75008776,
-  "share": "http://www.speedtest.net/result/20033629865.png",
+  "timestamp": "2026-12-16T14:09:20.505054Z",
+  "bytes_sent": 27295744,
+  "bytes_received": 102018448,
+  "share": "http://www.speedtest.net/result/20033649738.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-16T14:04:44Z",
+  "recorded_at": "2026-12-16T14:09:44Z",
   "host": "r510"
 }
