@@ -3195,3 +3195,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-16T13:24:19.704401Z,r510,59.355,99.186,18.723,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20033474047.png
 2026-12-16T13:29:20.104382Z,r510,60.102,74.173,24.565,28914,"Bonita Springs, FL",Summit Broadband,"Bonita Springs, FL, US",,http://www.speedtest.net/result/20033492945.png
 2026-12-16T13:34:20.024861Z,r510,58.298,68.203,21.764,28914,"Bonita Springs, FL",Summit Broadband,"Bonita Springs, FL, US",,http://www.speedtest.net/result/20033511660.png
+2026-12-16T13:39:19.686976Z,r510,60.392,86.280,21.320,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20033530663.png
