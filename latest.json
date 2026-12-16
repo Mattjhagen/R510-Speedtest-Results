@@ -1,24 +1,24 @@
 {
-  "download": 76945909.24724309,
-  "upload": 22951998.77052179,
-  "ping": null,
+  "download": 60702700.178893544,
+  "upload": 23591525.655412696,
+  "ping": 60.357,
   "server": {
-    "url": "http://speedtest1.acentek.net:8080/speedtest/upload.php",
-    "lat": "43.7633",
-    "lon": "-91.5685",
-    "name": "Houston, MN",
+    "url": "http://speed-server2.summit-broadband.com:8080/speedtest/upload.php",
+    "lat": "26.3548",
+    "lon": "-81.7387",
+    "name": "Bonita Springs, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "AcenTek",
-    "id": "12427",
-    "host": "speedtest1.acentek.net:8080",
-    "d": 456.0197518638703,
-    "latency": null
+    "sponsor": "Summit Broadband",
+    "id": "28914",
+    "host": "speed-server2.summit-broadband.com:8080",
+    "d": 2107.65865231971,
+    "latency": 60.357
   },
-  "timestamp": "2026-12-16T12:49:20.417358Z",
-  "bytes_sent": 30089216,
-  "bytes_received": 96397676,
-  "share": "http://www.speedtest.net/result/20033346712.png",
+  "timestamp": "2026-12-16T12:54:19.846125Z",
+  "bytes_sent": 31039488,
+  "bytes_received": 76053256,
+  "share": "http://www.speedtest.net/result/20033364179.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-16T12:49:43Z",
+  "recorded_at": "2026-12-16T12:54:43Z",
   "host": "r510"
 }
