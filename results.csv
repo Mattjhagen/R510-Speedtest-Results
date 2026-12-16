@@ -3092,3 +3092,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-16T04:49:17.146065Z,r510,34.117,107.598,22.650,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20032041507.png
 2026-12-16T04:54:16.598434Z,r510,33.303,71.938,24.297,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20032051504.png
 2026-12-16T04:59:17.406498Z,r510,32.456,109.242,22.775,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20032061675.png
+2026-12-16T05:04:16.897058Z,r510,38.621,105.527,25.658,9911,"Toronto, ON",fdcservers.net,"Toronto, ON, CA",,http://www.speedtest.net/result/20032072232.png
