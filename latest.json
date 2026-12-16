@@ -1,7 +1,7 @@
 {
-  "download": 102825272.57121153,
-  "upload": 24519427.45284461,
-  "ping": 34.826,
+  "download": 101184672.9936776,
+  "upload": 24595698.591594525,
+  "ping": 33.747,
   "server": {
     "url": "http://speedtest.tor.fdcservers.net:8080/speedtest/upload.php",
     "lat": "43.6481",
@@ -13,12 +13,12 @@
     "id": "9911",
     "host": "speedtest.tor.fdcservers.net:8080",
     "d": 1382.0142405219935,
-    "latency": 34.826
+    "latency": 33.747
   },
-  "timestamp": "2026-12-16T06:24:18.042327Z",
-  "bytes_sent": 34529280,
-  "bytes_received": 129285108,
-  "share": "http://www.speedtest.net/result/20032245343.png",
+  "timestamp": "2026-12-16T06:29:18.033267Z",
+  "bytes_sent": 31760384,
+  "bytes_received": 126565600,
+  "share": "http://www.speedtest.net/result/20032256839.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-16T06:24:41Z",
+  "recorded_at": "2026-12-16T06:29:40Z",
   "host": "r510"
 }
