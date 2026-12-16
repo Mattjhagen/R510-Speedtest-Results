@@ -3157,3 +3157,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-16T10:14:19.230718Z,r510,36.177,109.381,24.092,14576,"Clear Lake, SD",Interstate Telecommunications Coop. Inc.,"Clear Lake, SD, US",,http://www.speedtest.net/result/20032859642.png
 2026-12-16T10:19:18.575787Z,r510,35.391,87.911,24.001,14576,"Clear Lake, SD",Interstate Telecommunications Coop. Inc.,"Clear Lake, SD, US",,http://www.speedtest.net/result/20032874225.png
 2026-12-16T10:24:18.774226Z,r510,34.133,101.709,22.361,14576,"Clear Lake, SD",Interstate Telecommunications Coop. Inc.,"Clear Lake, SD, US",,http://www.speedtest.net/result/20032889078.png
+2026-12-16T10:29:18.922558Z,r510,,74.297,24.663,12427,"Houston, MN",AcenTek,"Houston, MN, US",,http://www.speedtest.net/result/20032903773.png
