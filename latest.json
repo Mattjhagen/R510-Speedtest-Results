@@ -1,24 +1,24 @@
 {
-  "download": 85678448.77294125,
-  "upload": 19388971.451910518,
-  "ping": 85.809,
+  "download": 71741277.97011787,
+  "upload": 19139538.730551608,
+  "ping": 80.322,
   "server": {
-    "url": "http://testcaracas.somosthunder.net:8080/speedtest/upload.php",
+    "url": "http://speedtest-caracas.fibextelecom.net:8080/speedtest/upload.php",
     "lat": "10.5000",
     "lon": "-66.8992",
     "name": "Caracas",
     "country": "Venezuela",
     "cc": "VE",
-    "sponsor": "Thundernet",
-    "id": "51075",
-    "host": "testcaracas.somosthunder.net:8080",
+    "sponsor": "Fibex Telecom",
+    "id": "38627",
+    "host": "speedtest-caracas.fibextelecom.net:8080",
     "d": 4444.445887250123,
-    "latency": 85.809
+    "latency": 80.322
   },
-  "timestamp": "2026-12-16T20:04:22.296873Z",
-  "bytes_sent": 25477120,
-  "bytes_received": 108718856,
-  "share": "http://www.speedtest.net/result/20034943417.png",
+  "timestamp": "2026-12-16T20:09:21.806908Z",
+  "bytes_sent": 24109056,
+  "bytes_received": 89737087,
+  "share": "http://www.speedtest.net/result/20034958256.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-16T20:04:47Z",
+  "recorded_at": "2026-12-16T20:09:46Z",
   "host": "r510"
 }
