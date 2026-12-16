@@ -1,24 +1,24 @@
 {
-  "download": 103854420.27677353,
-  "upload": 23123115.760025278,
-  "ping": 32.012,
+  "download": 104757185.17670304,
+  "upload": 23141242.600594826,
+  "ping": 33.54,
   "server": {
-    "url": "http://stgeorgetownwireless.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.6502",
-    "lon": "-79.9036",
-    "name": "Georgetown, ON",
+    "url": "http://stmilton.rogers.com:8080/speedtest/upload.php",
+    "lat": "43.5183",
+    "lon": "-79.8774",
+    "name": "Milton, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "Rogers Wireless",
-    "id": "47345",
-    "host": "stgeorgetownwireless.rogers.com:8080",
-    "d": 1342.0556458194842,
-    "latency": 32.012
+    "sponsor": "Rogers",
+    "id": "47540",
+    "host": "stmilton.rogers.com:8080",
+    "d": 1342.712776820032,
+    "latency": 33.54
   },
-  "timestamp": "2026-12-16T23:34:21.995191Z",
-  "bytes_sent": 29171712,
-  "bytes_received": 130143396,
-  "share": "http://www.speedtest.net/result/20035455544.png",
+  "timestamp": "2026-12-16T23:39:21.896091Z",
+  "bytes_sent": 29573120,
+  "bytes_received": 131493500,
+  "share": "http://www.speedtest.net/result/20035464841.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-16T23:34:44Z",
+  "recorded_at": "2026-12-16T23:39:44Z",
   "host": "r510"
 }
