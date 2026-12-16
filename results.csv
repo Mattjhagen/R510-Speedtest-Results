@@ -3260,3 +3260,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-16T18:49:21.708233Z,r510,20.175,94.429,23.532,5919,"Chicago, IL","Tzulo, Inc","Chicago, IL, US",,http://www.speedtest.net/result/20034707412.png
 2026-12-16T18:54:22.162735Z,r510,80.317,91.402,17.496,38627,Caracas,Fibex Telecom,"Caracas, VE",,http://www.speedtest.net/result/20034722433.png
 2026-12-16T18:59:22.087295Z,r510,86.585,61.261,13.963,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20034738806.png
+2026-12-16T19:04:22.200651Z,r510,79.692,80.725,20.084,38627,Caracas,Fibex Telecom,"Caracas, VE",,http://www.speedtest.net/result/20034755544.png
