@@ -1,24 +1,24 @@
 {
-  "download": 81966898.13485177,
-  "upload": 24387916.43434728,
-  "ping": 40.735,
+  "download": 105163887.77947737,
+  "upload": 23829444.825509414,
+  "ping": 42.796,
   "server": {
-    "url": "http://nyc1-speedtest.webnx.com:8080/speedtest/upload.php",
-    "lat": "40.7128",
-    "lon": "-74.0060",
+    "url": "http://nycny-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
+    "lat": "40.7127",
+    "lon": "-74.0059",
     "name": "New York, NY",
     "country": "United States",
     "cc": "US",
-    "sponsor": "WebNX Inc",
-    "id": "51171",
-    "host": "nyc1-speedtest.webnx.com:8080",
-    "d": 1839.012047505879,
-    "latency": 40.735
+    "sponsor": "Spectrum",
+    "id": "16976",
+    "host": "nycny-speedtest-ookla-01.st.charter.com:8080",
+    "d": 1839.022122284477,
+    "latency": 42.796
   },
-  "timestamp": "2026-12-17T02:04:23.274403Z",
-  "bytes_sent": 30580736,
-  "bytes_received": 103193588,
-  "share": "http://www.speedtest.net/result/20035746781.png",
+  "timestamp": "2026-12-17T02:09:23.359392Z",
+  "bytes_sent": 29974528,
+  "bytes_received": 132525578,
+  "share": "http://www.speedtest.net/result/20035756655.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-17T02:04:45Z",
+  "recorded_at": "2026-12-17T02:09:45Z",
   "host": "r510"
 }
