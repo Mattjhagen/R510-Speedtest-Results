@@ -3597,3 +3597,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-17T22:54:26.938116Z,r510,32.369,103.347,23.805,77267,"Cambridge, ON",TechMinds.ca Internet,"Cambridge, ON, CA",,http://www.speedtest.net/result/20039444138.png
 2026-12-17T22:59:26.884874Z,r510,40.82,105.531,15.321,47540,"Milton, ON",Rogers,"Milton, ON, CA",,http://www.speedtest.net/result/20039454194.png
 2026-12-17T23:04:26.763225Z,r510,30.901,105.576,23.896,47540,"Milton, ON",Rogers,"Milton, ON, CA",,http://www.speedtest.net/result/20039464457.png
+2026-12-17T23:09:26.705818Z,r510,30.62,99.161,23.072,77267,"Cambridge, ON",TechMinds.ca Internet,"Cambridge, ON, CA",,http://www.speedtest.net/result/20039474441.png
