@@ -1,24 +1,24 @@
 {
-  "download": 89771864.30018029,
-  "upload": 22220785.33791335,
-  "ping": 56.878,
+  "download": 76405149.16267057,
+  "upload": 22644187.474733744,
+  "ping": 52.39,
   "server": {
-    "url": "http://ftmyfl-speedtest.i3broadband.com:8080/speedtest/upload.php",
-    "lat": "26.6317",
-    "lon": "-81.8572",
-    "name": "Fort Myers, FL",
+    "url": "http://speedtest2.vt.mycci.net:8080/speedtest/upload.php",
+    "lat": "44.4667",
+    "lon": "-73.1500",
+    "name": "Burlington, VT",
     "country": "United States",
     "cc": "US",
-    "sponsor": "I3 Broadband",
-    "id": "75849",
-    "host": "ftmyfl-speedtest.i3broadband.com:8080",
-    "d": 2075.6435951950616,
-    "latency": 56.878
+    "sponsor": "Fidium",
+    "id": "75509",
+    "host": "speedtest2.vt.mycci.net:8080",
+    "d": 1887.0525230460942,
+    "latency": 52.39
   },
-  "timestamp": "2026-12-17T12:49:25.453694Z",
-  "bytes_sent": 27967488,
-  "bytes_received": 113064454,
-  "share": "http://www.speedtest.net/result/20037398786.png",
+  "timestamp": "2026-12-17T12:54:25.226085Z",
+  "bytes_sent": 29294592,
+  "bytes_received": 95713468,
+  "share": "http://www.speedtest.net/result/20037416494.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-17T12:49:48Z",
+  "recorded_at": "2026-12-17T12:54:48Z",
   "host": "r510"
 }
