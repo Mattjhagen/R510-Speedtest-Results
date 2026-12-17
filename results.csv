@@ -3476,3 +3476,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-17T12:49:25.453694Z,r510,56.878,89.772,22.221,75849,"Fort Myers, FL",I3 Broadband,"Fort Myers, FL, US",,http://www.speedtest.net/result/20037398786.png
 2026-12-17T12:54:25.226085Z,r510,52.39,76.405,22.644,75509,"Burlington, VT",Fidium,"Burlington, VT, US",,http://www.speedtest.net/result/20037416494.png
 2026-12-17T12:59:24.879331Z,r510,50.861,75.151,22.805,75509,"Burlington, VT",Fidium,"Burlington, VT, US",,http://www.speedtest.net/result/20037434683.png
+2026-12-17T13:04:24.633617Z,r510,51.514,66.225,24.717,75509,"Burlington, VT",Fidium,"Burlington, VT, US",,http://www.speedtest.net/result/20037453578.png
