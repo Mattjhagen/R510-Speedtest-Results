@@ -1,24 +1,24 @@
 {
-  "download": 96914997.03967184,
-  "upload": 20361338.178990863,
-  "ping": 56.981,
+  "download": 92905605.26267093,
+  "upload": 28411256.767748304,
+  "ping": 84.349,
   "server": {
-    "url": "http://ftmyfl-speedtest.i3broadband.com:8080/speedtest/upload.php",
+    "url": "http://fort-myers.speedtest.centurylink.net:8080/speedtest/upload.php",
     "lat": "26.6317",
     "lon": "-81.8572",
     "name": "Fort Myers, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "I3 Broadband",
-    "id": "75849",
-    "host": "ftmyfl-speedtest.i3broadband.com:8080",
+    "sponsor": "CenturyLink",
+    "id": "10148",
+    "host": "fort-myers.speedtest.centurylink.net:8080",
     "d": 2075.6435951950616,
-    "latency": 56.981
+    "latency": 84.349
   },
-  "timestamp": "2026-12-17T10:49:25.321310Z",
-  "bytes_sent": 26918912,
-  "bytes_received": 122726682,
-  "share": "http://www.speedtest.net/result/20037006196.png",
+  "timestamp": "2026-12-17T10:54:25.439706Z",
+  "bytes_sent": 35815424,
+  "bytes_received": 117248282,
+  "share": "http://www.speedtest.net/result/20037021301.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-17T10:49:48Z",
+  "recorded_at": "2026-12-17T10:54:48Z",
   "host": "r510"
 }
