@@ -1,7 +1,7 @@
 {
-  "download": 103840829.42108652,
-  "upload": 23408672.417367842,
-  "ping": 34.976,
+  "download": 101376458.8988208,
+  "upload": 23649980.658375327,
+  "ping": 34.158,
   "server": {
     "url": "http://wirelinespeedtestmarkham.srvr.bell.ca:8080/speedtest/upload.php",
     "lat": "43.6481",
@@ -13,12 +13,12 @@
     "id": "17394",
     "host": "wirelinespeedtestmarkham.srvr.bell.ca:8080",
     "d": 1382.0142405219935,
-    "latency": 34.976
+    "latency": 34.158
   },
-  "timestamp": "2026-12-17T04:59:22.975828Z",
-  "bytes_sent": 29835264,
-  "bytes_received": 130191642,
-  "share": "http://www.speedtest.net/result/20036098035.png",
+  "timestamp": "2026-12-17T05:04:23.341578Z",
+  "bytes_sent": 29769728,
+  "bytes_received": 128519568,
+  "share": "http://www.speedtest.net/result/20036108597.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-17T04:59:45Z",
+  "recorded_at": "2026-12-17T05:04:45Z",
   "host": "r510"
 }
