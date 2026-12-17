@@ -1,24 +1,24 @@
 {
-  "download": 16425135.04832266,
-  "upload": 12239440.085870354,
-  "ping": 73.136,
+  "download": 104206907.08394833,
+  "upload": 18314780.60283992,
+  "ping": 31.568,
   "server": {
-    "url": "http://st09.speedtest.techminds.ca:8080/speedtest/upload.php",
-    "lat": "43.2565",
-    "lon": "-79.8675",
-    "name": "Hamilton, ON",
+    "url": "http://stmilton.rogers.com:8080/speedtest/upload.php",
+    "lat": "43.5183",
+    "lon": "-79.8774",
+    "name": "Milton, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "TechMinds.ca Internet",
-    "id": "77237",
-    "host": "st09.speedtest.techminds.ca:8080",
-    "d": 1341.1192350545625,
-    "latency": 73.136
+    "sponsor": "Rogers",
+    "id": "47540",
+    "host": "stmilton.rogers.com:8080",
+    "d": 1342.712776820032,
+    "latency": 31.568
   },
-  "timestamp": "2026-12-17T23:39:27.180838Z",
-  "bytes_sent": 16343040,
-  "bytes_received": 20713416,
-  "share": "http://www.speedtest.net/result/20039531354.png",
+  "timestamp": "2026-12-17T23:44:26.746330Z",
+  "bytes_sent": 25214976,
+  "bytes_received": 130574854,
+  "share": "http://www.speedtest.net/result/20039540876.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-17T23:39:51Z",
+  "recorded_at": "2026-12-17T23:44:51Z",
   "host": "r510"
 }
