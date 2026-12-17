@@ -1,24 +1,24 @@
 {
-  "download": 104950494.15971217,
-  "upload": 24147821.06306626,
-  "ping": 31.477,
+  "download": 98570122.38859259,
+  "upload": 24323876.673409805,
+  "ping": 56.671,
   "server": {
-    "url": "http://sttorontowireless.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.6481",
-    "lon": "-79.4042",
-    "name": "Toronto, ON",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "Rogers Wireless",
-    "id": "46759",
-    "host": "sttorontowireless.rogers.com:8080",
-    "d": 1382.0142405219935,
-    "latency": 31.477
+    "url": "http://ftmyfl-speedtest.i3broadband.com:8080/speedtest/upload.php",
+    "lat": "26.6317",
+    "lon": "-81.8572",
+    "name": "Fort Myers, FL",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "I3 Broadband",
+    "id": "75849",
+    "host": "ftmyfl-speedtest.i3broadband.com:8080",
+    "d": 2075.6435951950616,
+    "latency": 56.671
   },
-  "timestamp": "2026-12-17T09:49:23.953871Z",
-  "bytes_sent": 30351360,
-  "bytes_received": 131556516,
-  "share": "http://www.speedtest.net/result/20036826369.png",
+  "timestamp": "2026-12-17T09:54:24.096505Z",
+  "bytes_sent": 30957568,
+  "bytes_received": 128959888,
+  "share": "http://www.speedtest.net/result/20036840968.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-17T09:49:46Z",
+  "recorded_at": "2026-12-17T09:54:48Z",
   "host": "r510"
 }
