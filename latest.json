@@ -1,24 +1,24 @@
 {
-  "download": 108910891.07334822,
-  "upload": 23606620.701167323,
-  "ping": 41.013,
+  "download": 99384947.71535885,
+  "upload": 24789999.75587951,
+  "ping": 43.151,
   "server": {
-    "url": "http://newyork02.speedtest.windstream.net:8080/speedtest/upload.php",
-    "lat": "40.7127",
-    "lon": "-74.0059",
+    "url": "http://speedtest.surfshark.com:8080/speedtest/upload.php",
+    "lat": "40.7128",
+    "lon": "-74.0060",
     "name": "New York, NY",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Uniti",
-    "id": "28032",
-    "host": "newyork02.speedtest.windstream.net:8080",
-    "d": 1839.022122284477,
-    "latency": 41.013
+    "sponsor": "Surfshark Ltd",
+    "id": "36817",
+    "host": "speedtest.surfshark.com:8080",
+    "d": 1839.012047505879,
+    "latency": 43.151
   },
-  "timestamp": "2026-12-17T17:34:26.510607Z",
-  "bytes_sent": 29696000,
-  "bytes_received": 136489242,
-  "share": "http://www.speedtest.net/result/20038510654.png",
+  "timestamp": "2026-12-17T17:39:26.210911Z",
+  "bytes_sent": 31211520,
+  "bytes_received": 124427016,
+  "share": "http://www.speedtest.net/result/20038528327.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-17T17:34:58Z",
+  "recorded_at": "2026-12-17T17:39:56Z",
   "host": "r510"
 }
