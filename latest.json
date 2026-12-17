@@ -1,7 +1,7 @@
 {
-  "download": 104744553.2106234,
-  "upload": 23233840.826806083,
-  "ping": 31.727,
+  "download": 104943414.46838312,
+  "upload": 23469581.006429054,
+  "ping": 31.919,
   "server": {
     "url": "http://falcon.its.utoronto.ca:8080/speedtest/upload.php",
     "lat": "43.6481",
@@ -13,12 +13,12 @@
     "id": "22138",
     "host": "falcon.its.utoronto.ca:8080",
     "d": 1382.0142405219935,
-    "latency": 31.727
+    "latency": 31.919
   },
-  "timestamp": "2026-12-17T06:34:23.241877Z",
-  "bytes_sent": 29884416,
-  "bytes_received": 131215642,
-  "share": "http://www.speedtest.net/result/20036304892.png",
+  "timestamp": "2026-12-17T06:39:23.441200Z",
+  "bytes_sent": 29491200,
+  "bytes_received": 131536036,
+  "share": "http://www.speedtest.net/result/20036316463.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-17T06:34:45Z",
+  "recorded_at": "2026-12-17T06:39:45Z",
   "host": "r510"
 }
