@@ -3460,3 +3460,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-17T11:29:24.683296Z,r510,56.895,85.979,22.223,75849,"Fort Myers, FL",I3 Broadband,"Fort Myers, FL, US",,http://www.speedtest.net/result/20037130464.png
 2026-12-17T11:34:25.129790Z,r510,58.769,88.823,20.332,75849,"Fort Myers, FL",I3 Broadband,"Fort Myers, FL, US",,http://www.speedtest.net/result/20037146290.png
 2026-12-17T11:39:24.787096Z,r510,61.916,95.901,18.971,10148,"Fort Myers, FL",CenturyLink,"Fort Myers, FL, US",,http://www.speedtest.net/result/20037162284.png
+2026-12-17T11:44:25.159443Z,r510,56.02,91.506,21.679,75849,"Fort Myers, FL",I3 Broadband,"Fort Myers, FL, US",,http://www.speedtest.net/result/20037178752.png
