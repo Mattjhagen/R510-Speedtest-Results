@@ -3565,3 +3565,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-17T20:14:26.717284Z,r510,43.451,71.191,20.508,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20039043127.png
 2026-12-17T20:19:27.154189Z,r510,44.751,93.083,24.213,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20039057977.png
 2026-12-17T20:24:27.233107Z,r510,42.102,95.263,23.716,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20039072967.png
+2026-12-17T20:29:27.411404Z,r510,41.006,98.373,24.181,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20039087683.png
