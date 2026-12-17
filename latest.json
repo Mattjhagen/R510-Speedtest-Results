@@ -1,24 +1,24 @@
 {
-  "download": 75048657.25202373,
-  "upload": 23339218.06407271,
-  "ping": 41.723,
+  "download": 96638696.62417096,
+  "upload": 23415647.248259235,
+  "ping": 34.437,
   "server": {
-    "url": "http://nyc1-speedtest.webnx.com:8080/speedtest/upload.php",
-    "lat": "40.7128",
-    "lon": "-74.0060",
-    "name": "New York, NY",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "WebNX Inc",
-    "id": "51171",
-    "host": "nyc1-speedtest.webnx.com:8080",
-    "d": 1839.012047505879,
-    "latency": 41.723
+    "url": "http://st09.speedtest.techminds.ca:8080/speedtest/upload.php",
+    "lat": "43.2565",
+    "lon": "-79.8675",
+    "name": "Hamilton, ON",
+    "country": "Canada",
+    "cc": "CA",
+    "sponsor": "TechMinds.ca Internet",
+    "id": "77237",
+    "host": "st09.speedtest.techminds.ca:8080",
+    "d": 1341.1192350545625,
+    "latency": 34.437
   },
-  "timestamp": "2026-12-17T21:49:27.169970Z",
-  "bytes_sent": 29556736,
-  "bytes_received": 94454536,
-  "share": "http://www.speedtest.net/result/20039301600.png",
+  "timestamp": "2026-12-17T21:54:27.484773Z",
+  "bytes_sent": 29433856,
+  "bytes_received": 121437820,
+  "share": "http://www.speedtest.net/result/20039313551.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-17T21:49:49Z",
+  "recorded_at": "2026-12-17T21:54:49Z",
   "host": "r510"
 }
