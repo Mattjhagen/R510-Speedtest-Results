@@ -1,7 +1,7 @@
 {
-  "download": 103458804.11430073,
-  "upload": 23007070.04611415,
-  "ping": 32.476,
+  "download": 104336815.15226197,
+  "upload": 23947641.53882738,
+  "ping": 32.093,
   "server": {
     "url": "http://stmilton.rogers.com:8080/speedtest/upload.php",
     "lat": "43.5183",
@@ -13,12 +13,12 @@
     "id": "47540",
     "host": "stmilton.rogers.com:8080",
     "d": 1342.712776820032,
-    "latency": 32.476
+    "latency": 32.093
   },
-  "timestamp": "2026-12-17T23:14:26.892525Z",
-  "bytes_sent": 29777920,
-  "bytes_received": 129745414,
-  "share": "http://www.speedtest.net/result/20039484751.png",
+  "timestamp": "2026-12-17T23:19:26.821119Z",
+  "bytes_sent": 30081024,
+  "bytes_received": 130636294,
+  "share": "http://www.speedtest.net/result/20039494259.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-17T23:14:49Z",
+  "recorded_at": "2026-12-17T23:19:49Z",
   "host": "r510"
 }
