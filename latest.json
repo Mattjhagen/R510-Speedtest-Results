@@ -1,24 +1,24 @@
 {
-  "download": 101376458.8988208,
-  "upload": 23649980.658375327,
-  "ping": 34.158,
+  "download": 107161727.96440086,
+  "upload": 23366966.200334072,
+  "ping": 31.44,
   "server": {
-    "url": "http://wirelinespeedtestmarkham.srvr.bell.ca:8080/speedtest/upload.php",
+    "url": "http://falcon.its.utoronto.ca:8080/speedtest/upload.php",
     "lat": "43.6481",
     "lon": "-79.4042",
-    "name": "Markham, ON",
+    "name": "Toronto, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "Bell Canada",
-    "id": "17394",
-    "host": "wirelinespeedtestmarkham.srvr.bell.ca:8080",
+    "sponsor": "University of Toronto",
+    "id": "22138",
+    "host": "falcon.its.utoronto.ca:8080",
     "d": 1382.0142405219935,
-    "latency": 34.158
+    "latency": 31.44
   },
-  "timestamp": "2026-12-17T05:04:23.341578Z",
-  "bytes_sent": 29769728,
-  "bytes_received": 128519568,
-  "share": "http://www.speedtest.net/result/20036108597.png",
+  "timestamp": "2026-12-17T05:09:23.376302Z",
+  "bytes_sent": 29319168,
+  "bytes_received": 134131088,
+  "share": "http://www.speedtest.net/result/20036118942.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-17T05:04:45Z",
+  "recorded_at": "2026-12-17T05:09:45Z",
   "host": "r510"
 }
