@@ -3584,3 +3584,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-17T21:49:27.169970Z,r510,41.723,75.049,23.339,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20039301600.png
 2026-12-17T21:54:27.484773Z,r510,34.437,96.639,23.416,77237,"Hamilton, ON",TechMinds.ca Internet,"Hamilton, ON, CA",,http://www.speedtest.net/result/20039313551.png
 2026-12-17T21:59:26.744017Z,r510,30.203,87.933,24.003,77267,"Cambridge, ON",TechMinds.ca Internet,"Cambridge, ON, CA",,http://www.speedtest.net/result/20039325410.png
+2026-12-17T22:04:26.692861Z,r510,33.89,100.148,23.858,77267,"Cambridge, ON",TechMinds.ca Internet,"Cambridge, ON, CA",,http://www.speedtest.net/result/20039337412.png
