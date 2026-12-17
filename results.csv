@@ -3504,3 +3504,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-17T15:09:25.019149Z,r510,63.116,73.251,24.785,75509,"Burlington, VT",Fidium,"Burlington, VT, US",,http://www.speedtest.net/result/20037952282.png
 2026-12-17T15:14:24.670593Z,r510,53.532,80.760,24.039,75509,"Burlington, VT",Fidium,"Burlington, VT, US",,http://www.speedtest.net/result/20037972633.png
 2026-12-17T15:19:25.129721Z,r510,51.913,63.458,23.282,75509,"Burlington, VT",Fidium,"Burlington, VT, US",,http://www.speedtest.net/result/20037992292.png
+2026-12-17T15:24:25.118307Z,r510,51.154,52.028,24.023,75509,"Burlington, VT",Fidium,"Burlington, VT, US",,http://www.speedtest.net/result/20038011524.png
