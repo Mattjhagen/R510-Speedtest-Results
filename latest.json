@@ -1,28 +1,28 @@
 {
-  "download": 88822902.94748956,
-  "upload": 20331782.991657693,
-  "ping": 58.769,
+  "download": 95901297.9512157,
+  "upload": 18970529.85303427,
+  "ping": 61.916,
   "server": {
-    "url": "http://ftmyfl-speedtest.i3broadband.com:8080/speedtest/upload.php",
+    "url": "http://fort-myers.speedtest.centurylink.net:8080/speedtest/upload.php",
     "lat": "26.6317",
     "lon": "-81.8572",
     "name": "Fort Myers, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "I3 Broadband",
-    "id": "75849",
-    "host": "ftmyfl-speedtest.i3broadband.com:8080",
-    "d": 1940.59883137214,
-    "latency": 58.769
+    "sponsor": "CenturyLink",
+    "id": "10148",
+    "host": "fort-myers.speedtest.centurylink.net:8080",
+    "d": 2075.6435951950616,
+    "latency": 61.916
   },
-  "timestamp": "2026-12-17T11:34:25.129790Z",
-  "bytes_sent": 25567232,
-  "bytes_received": 112422288,
-  "share": "http://www.speedtest.net/result/20037146290.png",
+  "timestamp": "2026-12-17T11:39:24.787096Z",
+  "bytes_sent": 25403392,
+  "bytes_received": 121312480,
+  "share": "http://www.speedtest.net/result/20037162284.png",
   "client": {
-    "lat": "37.751",
-    "lon": "-97.822",
-    "isp": "AT&T Wireless",
+    "lat": "41.2442",
+    "lon": "-95.9599",
+    "isp": "Cox Communications",
     "isprating": "3.7",
     "rating": "0",
     "ispdlavg": "0",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-17T11:34:48Z",
+  "recorded_at": "2026-12-17T11:39:48Z",
   "host": "r510"
 }
