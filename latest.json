@@ -1,24 +1,24 @@
 {
-  "download": 103208089.75370327,
-  "upload": 23236017.27731682,
-  "ping": 31.15,
+  "download": 103915501.43857424,
+  "upload": 23897522.354667943,
+  "ping": 40.88,
   "server": {
-    "url": "http://stgeorgetownwireless.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.6502",
-    "lon": "-79.9036",
-    "name": "Georgetown, ON",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "Rogers Wireless",
-    "id": "47345",
-    "host": "stgeorgetownwireless.rogers.com:8080",
-    "d": 1342.0556458194842,
-    "latency": 31.15
+    "url": "http://nyc1-speedtest.webnx.com:8080/speedtest/upload.php",
+    "lat": "40.7128",
+    "lon": "-74.0060",
+    "name": "New York, NY",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "WebNX Inc",
+    "id": "51171",
+    "host": "nyc1-speedtest.webnx.com:8080",
+    "d": 1839.012047505879,
+    "latency": 40.88
   },
-  "timestamp": "2026-12-17T00:49:22.514688Z",
-  "bytes_sent": 29556736,
-  "bytes_received": 129185168,
-  "share": "http://www.speedtest.net/result/20035598012.png",
+  "timestamp": "2026-12-17T00:54:23.447984Z",
+  "bytes_sent": 30048256,
+  "bytes_received": 130364938,
+  "share": "http://www.speedtest.net/result/20035607323.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-17T00:49:44Z",
+  "recorded_at": "2026-12-17T00:54:46Z",
   "host": "r510"
 }
