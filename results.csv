@@ -3510,3 +3510,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-17T15:39:24.974394Z,r510,47.485,78.690,24.829,75509,"Burlington, VT",Fidium,"Burlington, VT, US",,http://www.speedtest.net/result/20038069870.png
 2026-12-17T15:44:25.539131Z,r510,47.571,93.273,21.782,75509,"Burlington, VT",Fidium,"Burlington, VT, US",,http://www.speedtest.net/result/20038090462.png
 2026-12-17T15:49:24.943749Z,r510,43.401,82.377,19.799,68118,"Springfield, MA",Gateway Fiber,"Springfield, MA, US",,http://www.speedtest.net/result/20038109474.png
+2026-12-17T15:54:25.498700Z,r510,41.738,91.251,23.304,28032,"New York, NY",Uniti,"New York, NY, US",,http://www.speedtest.net/result/20038130357.png
