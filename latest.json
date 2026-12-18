@@ -1,7 +1,7 @@
 {
-  "download": 47038143.58033028,
-  "upload": 22881922.2662681,
-  "ping": 34.967,
+  "download": 93766599.93058169,
+  "upload": 23384695.505305663,
+  "ping": 35.376,
   "server": {
     "url": "http://sthamiltonwireless.rogers.com:8080/speedtest/upload.php",
     "lat": "43.2565",
@@ -13,12 +13,12 @@
     "id": "47326",
     "host": "sthamiltonwireless.rogers.com:8080",
     "d": 1341.1192350545625,
-    "latency": 34.967
+    "latency": 35.376
   },
-  "timestamp": "2026-12-18T00:34:31.752172Z",
-  "bytes_sent": 28778496,
-  "bytes_received": 58931235,
-  "share": "http://www.speedtest.net/result/20039631957.png",
+  "timestamp": "2026-12-18T00:39:27.035600Z",
+  "bytes_sent": 29450240,
+  "bytes_received": 117496996,
+  "share": "http://www.speedtest.net/result/20039640183.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-18T00:35:14Z",
+  "recorded_at": "2026-12-18T00:39:49Z",
   "host": "r510"
 }
