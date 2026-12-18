@@ -3749,3 +3749,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-18T11:34:27.798975Z,r510,,61.716,19.745,34059,"Miami, FL",EdgeUno,"Miami, FL, US",,http://www.speedtest.net/result/20041114516.png
 2026-12-18T11:39:28.548071Z,r510,65.998,69.411,18.577,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20041129283.png
 2026-12-18T11:44:28.766901Z,r510,57.925,86.696,19.736,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20041144934.png
+2026-12-18T11:49:28.909037Z,r510,,73.167,13.417,34059,"Miami, FL",EdgeUno,"Miami, FL, US",,http://www.speedtest.net/result/20041160166.png
