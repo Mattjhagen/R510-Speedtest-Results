@@ -1,24 +1,24 @@
 {
-  "download": 77052623.96774086,
-  "upload": 19770591.851912968,
-  "ping": null,
+  "download": 89181398.96228854,
+  "upload": 20015896.28235998,
+  "ping": 56.831,
   "server": {
-    "url": "http://spt-mia.edgeuno.com:8080/speedtest/upload.php",
+    "url": "http://miami.fl.speedtest.frontier.com:8080/speedtest/upload.php",
     "lat": "25.7878",
     "lon": "-80.2242",
     "name": "Miami, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "EdgeUno",
-    "id": "34059",
-    "host": "spt-mia.edgeuno.com:8080",
+    "sponsor": "Frontier",
+    "id": "14237",
+    "host": "miami.fl.speedtest.frontier.com:8080",
     "d": 2246.7351862895885,
-    "latency": null
+    "latency": 56.831
   },
-  "timestamp": "2026-12-18T12:34:29.116708Z",
-  "bytes_sent": 24780800,
-  "bytes_received": 96524888,
-  "share": "http://www.speedtest.net/result/20041303761.png",
+  "timestamp": "2026-12-18T12:39:28.612024Z",
+  "bytes_sent": 26058752,
+  "bytes_received": 113822214,
+  "share": "http://www.speedtest.net/result/20041320274.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-18T12:34:51Z",
+  "recorded_at": "2026-12-18T12:39:53Z",
   "host": "r510"
 }
