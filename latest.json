@@ -1,24 +1,24 @@
 {
-  "download": 12562353.207064155,
-  "upload": 13043284.65352902,
-  "ping": 160.669,
+  "download": 111876440.7750413,
+  "upload": 23813931.189149763,
+  "ping": 17.755,
   "server": {
-    "url": "http://speed.vello.com.br:8080/speedtest/upload.php",
-    "lat": "-23.0997",
-    "lon": "-45.7081",
-    "name": "Ca\u00e7apava",
-    "country": "Brazil",
-    "cc": "BR",
-    "sponsor": "Vello 100% Fibra",
-    "id": "32624",
-    "host": "speed.vello.com.br:8080",
-    "d": 8831.282988590889,
-    "latency": 160.669
+    "url": "http://exc-speedtest.unitedfiber.com:8080/speedtest/upload.php",
+    "lat": "39.3392",
+    "lon": "-94.2261",
+    "name": "Excelsior Springs, MO",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "United Fiber",
+    "id": "44390",
+    "host": "exc-speedtest.unitedfiber.com:8080",
+    "d": 257.85251069687916,
+    "latency": 17.755
   },
-  "timestamp": "2026-12-18T18:49:29.813540Z",
-  "bytes_sent": 17481728,
-  "bytes_received": 15943704,
-  "share": "http://www.speedtest.net/result/20042667095.png",
+  "timestamp": "2026-12-18T18:54:29.945658Z",
+  "bytes_sent": 30072832,
+  "bytes_received": 140500368,
+  "share": "http://www.speedtest.net/result/20042682450.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-18T18:50:00Z",
+  "recorded_at": "2026-12-18T18:54:52Z",
   "host": "r510"
 }
