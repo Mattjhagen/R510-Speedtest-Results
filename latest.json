@@ -1,24 +1,24 @@
 {
-  "download": 42389923.02670769,
-  "upload": 10485747.469032368,
-  "ping": 173.467,
+  "download": 13279043.812260255,
+  "upload": 12990076.009822592,
+  "ping": 163.058,
   "server": {
-    "url": "http://test.ubatell.com.br:8080/speedtest/upload.php",
-    "lat": "-23.4345",
-    "lon": "-45.0849",
-    "name": "Ubatuba",
+    "url": "http://speed.vello.com.br:8080/speedtest/upload.php",
+    "lat": "-23.0997",
+    "lon": "-45.7081",
+    "name": "Ca\u00e7apava",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "Ubatell",
-    "id": "69881",
-    "host": "test.ubatell.com.br:8080",
-    "d": 8898.907488014465,
-    "latency": 173.467
+    "sponsor": "Vello 100% Fibra",
+    "id": "32624",
+    "host": "speed.vello.com.br:8080",
+    "d": 8831.282988590889,
+    "latency": 163.058
   },
-  "timestamp": "2026-12-18T17:09:29.499254Z",
-  "bytes_sent": 13762560,
-  "bytes_received": 53067316,
-  "share": "http://www.speedtest.net/result/20042324012.png",
+  "timestamp": "2026-12-18T17:14:28.569966Z",
+  "bytes_sent": 17653760,
+  "bytes_received": 16763456,
+  "share": "http://www.speedtest.net/result/20042342567.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-18T17:10:01Z",
+  "recorded_at": "2026-12-18T17:14:58Z",
   "host": "r510"
 }
