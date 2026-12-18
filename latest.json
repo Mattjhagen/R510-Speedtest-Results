@@ -1,6 +1,6 @@
 {
-  "download": 63625107.52223527,
-  "upload": 19179936.14670972,
+  "download": 68800278.66467454,
+  "upload": 14509793.817967035,
   "ping": null,
   "server": {
     "url": "http://spt-mia.edgeuno.com:8080/speedtest/upload.php",
@@ -15,10 +15,10 @@
     "d": 2246.7351862895885,
     "latency": null
   },
-  "timestamp": "2026-12-18T09:59:28.216474Z",
-  "bytes_sent": 24174592,
-  "bytes_received": 80100516,
-  "share": "http://www.speedtest.net/result/20040841426.png",
+  "timestamp": "2026-12-18T10:04:27.901960Z",
+  "bytes_sent": 18776064,
+  "bytes_received": 86290796,
+  "share": "http://www.speedtest.net/result/20040855510.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-18T09:59:51Z",
+  "recorded_at": "2026-12-18T10:04:51Z",
   "host": "r510"
 }
