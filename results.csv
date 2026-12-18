@@ -3695,3 +3695,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-18T07:04:27.585793Z,r510,87.948,50.603,17.467,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20040393523.png
 2026-12-18T07:09:27.582619Z,r510,86.85,86.750,16.916,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20040404877.png
 2026-12-18T07:14:27.709145Z,r510,87.034,84.944,15.942,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20040416950.png
+2026-12-18T07:19:28.258763Z,r510,100.59,85.016,2.133,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20040428863.png
