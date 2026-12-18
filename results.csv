@@ -3799,3 +3799,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-18T15:44:29.231219Z,r510,58.837,94.205,89.288,60502,"Steele, MO",BPS Networks,"Steele, MO, US",,http://www.speedtest.net/result/20042005247.png
 2026-12-18T15:49:29.108893Z,r510,31.761,96.217,90.025,60502,"Steele, MO",BPS Networks,"Steele, MO, US",,http://www.speedtest.net/result/20042023862.png
 2026-12-18T15:54:28.776884Z,r510,160.406,11.885,10.264,32624,Caçapava,Vello 100% Fibra,"Caçapava, BR",,http://www.speedtest.net/result/20042043626.png
+2026-12-18T15:59:29.291189Z,r510,156.702,12.156,9.477,32624,Caçapava,Vello 100% Fibra,"Caçapava, BR",,http://www.speedtest.net/result/20042062162.png
