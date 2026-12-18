@@ -1,24 +1,24 @@
 {
-  "download": 73377251.06146587,
-  "upload": 11073394.339114856,
-  "ping": null,
+  "download": 41918746.70714068,
+  "upload": 12805895.657302015,
+  "ping": 118.763,
   "server": {
-    "url": "http://ookla.interalfa.net:8080/speedtest/upload.php",
-    "lat": "10.2709",
-    "lon": "-66.7041",
-    "name": "Santa Teresa del Tuy",
+    "url": "http://speedtest.wave.com.ve:8080/speedtest/upload.php",
+    "lat": "10.9570",
+    "lon": "-63.8700",
+    "name": "Porlamar",
     "country": "Venezuela",
     "cc": "VE",
-    "sponsor": "INTERALFA TELECOMUNICACIONES C.A",
-    "id": "60175",
-    "host": "ookla.interalfa.net:8080",
-    "d": 4477.534720621275,
-    "latency": null
+    "sponsor": "WAVE.COM.VE",
+    "id": "53225",
+    "host": "speedtest.wave.com.ve:8080",
+    "d": 4597.57275602139,
+    "latency": 118.763
   },
-  "timestamp": "2026-12-18T09:39:28.224958Z",
-  "bytes_sent": 13991936,
-  "bytes_received": 92997996,
-  "share": "http://www.speedtest.net/result/20040786775.png",
+  "timestamp": "2026-12-18T09:44:28.365039Z",
+  "bytes_sent": 16457728,
+  "bytes_received": 52632494,
+  "share": "http://www.speedtest.net/result/20040800706.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-18T09:40:08Z",
+  "recorded_at": "2026-12-18T09:45:07Z",
   "host": "r510"
 }
