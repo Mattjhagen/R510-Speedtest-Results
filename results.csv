@@ -3610,3 +3610,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-17T23:59:27.208038Z,r510,30.922,82.065,23.094,47540,"Milton, ON",Rogers,"Milton, ON, CA",,http://www.speedtest.net/result/20039567769.png
 2026-12-18T00:04:27.471280Z,r510,32.044,104.357,22.541,47540,"Milton, ON",Rogers,"Milton, ON, CA",,http://www.speedtest.net/result/20039577152.png
 2026-12-18T00:09:26.550775Z,r510,31.605,102.265,23.090,47540,"Milton, ON",Rogers,"Milton, ON, CA",,http://www.speedtest.net/result/20039585938.png
+2026-12-18T00:14:27.777003Z,r510,87.218,60.497,11.082,77267,"Cambridge, ON",TechMinds.ca Internet,"Cambridge, ON, CA",,http://www.speedtest.net/result/20039595617.png
