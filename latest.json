@@ -1,7 +1,7 @@
 {
-  "download": 11755314.913132772,
-  "upload": 14249334.855928646,
-  "ping": 163.581,
+  "download": 12620142.765757281,
+  "upload": 13455556.373688016,
+  "ping": 157.763,
   "server": {
     "url": "http://speed.vello.com.br:8080/speedtest/upload.php",
     "lat": "-23.0997",
@@ -13,12 +13,12 @@
     "id": "32624",
     "host": "speed.vello.com.br:8080",
     "d": 8831.282988590889,
-    "latency": 163.581
+    "latency": 157.763
   },
-  "timestamp": "2026-12-18T18:19:30.464896Z",
-  "bytes_sent": 18407424,
-  "bytes_received": 14828096,
-  "share": "http://www.speedtest.net/result/20042569062.png",
+  "timestamp": "2026-12-18T18:24:29.998136Z",
+  "bytes_sent": 19062784,
+  "bytes_received": 16209392,
+  "share": "http://www.speedtest.net/result/20042585597.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-18T18:19:58Z",
+  "recorded_at": "2026-12-18T18:24:58Z",
   "host": "r510"
 }
