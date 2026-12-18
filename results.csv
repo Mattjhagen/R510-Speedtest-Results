@@ -3690,3 +3690,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-18T06:39:28.026707Z,r510,31.398,106.482,23.564,63850,"Nora Springs, IA",OmniTel Communications,"Nora Springs, IA, US",,http://www.speedtest.net/result/20040334968.png
 2026-12-18T06:44:28.125532Z,r510,37.319,87.814,24.393,63850,"Nora Springs, IA",OmniTel Communications,"Nora Springs, IA, US",,http://www.speedtest.net/result/20040346759.png
 2026-12-18T06:49:28.223504Z,r510,31.809,107.856,22.960,63850,"Nora Springs, IA",OmniTel Communications,"Nora Springs, IA, US",,http://www.speedtest.net/result/20040358100.png
+2026-12-18T06:54:28.279923Z,r510,87.209,77.229,16.654,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20040369897.png
