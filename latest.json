@@ -1,7 +1,7 @@
 {
-  "download": 85654837.62370767,
-  "upload": 84665556.08990875,
-  "ping": 28.784,
+  "download": 100645628.23489828,
+  "upload": 58207102.101512425,
+  "ping": 30.524,
   "server": {
     "url": "http://stlstest.bpsnetworks.com:8080/speedtest/upload.php",
     "lat": "36.0840",
@@ -13,12 +13,12 @@
     "id": "60502",
     "host": "stlstest.bpsnetworks.com:8080",
     "d": 782.2335745250866,
-    "latency": 28.784
+    "latency": 30.524
   },
-  "timestamp": "2026-12-18T15:09:28.930002Z",
-  "bytes_sent": 15974400,
-  "bytes_received": 107289588,
-  "share": "http://www.speedtest.net/result/20041873054.png",
+  "timestamp": "2026-12-18T15:14:29.362699Z",
+  "bytes_sent": 21282816,
+  "bytes_received": 126208282,
+  "share": "http://www.speedtest.net/result/20041892626.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-18T15:09:42Z",
+  "recorded_at": "2026-12-18T15:14:44Z",
   "host": "r510"
 }
