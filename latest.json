@@ -1,24 +1,24 @@
 {
-  "download": 43374770.27341909,
-  "upload": 13796708.457763601,
-  "ping": null,
+  "download": 93249224.85191372,
+  "upload": 18322286.967354767,
+  "ping": 87.56,
   "server": {
-    "url": "http://ookla.interalfa.net:8080/speedtest/upload.php",
-    "lat": "10.2709",
-    "lon": "-66.7041",
-    "name": "Santa Teresa del Tuy",
+    "url": "http://testcaracas.somosthunder.net:8080/speedtest/upload.php",
+    "lat": "10.5000",
+    "lon": "-66.8992",
+    "name": "Caracas",
     "country": "Venezuela",
     "cc": "VE",
-    "sponsor": "INTERALFA TELECOMUNICACIONES C.A",
-    "id": "60175",
-    "host": "ookla.interalfa.net:8080",
-    "d": 4477.534720621275,
-    "latency": null
+    "sponsor": "Thundernet",
+    "id": "51075",
+    "host": "testcaracas.somosthunder.net:8080",
+    "d": 4444.445887250123,
+    "latency": 87.56
   },
-  "timestamp": "2026-12-18T08:34:27.634570Z",
-  "bytes_sent": 17416192,
-  "bytes_received": 54679916,
-  "share": "http://www.speedtest.net/result/20040614517.png",
+  "timestamp": "2026-12-18T08:39:27.684849Z",
+  "bytes_sent": 23232512,
+  "bytes_received": 118294140,
+  "share": "http://www.speedtest.net/result/20040627253.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-18T08:35:02Z",
+  "recorded_at": "2026-12-18T08:40:01Z",
   "host": "r510"
 }
