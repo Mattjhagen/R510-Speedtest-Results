@@ -3702,3 +3702,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-18T07:39:27.612523Z,r510,,82.722,14.019,60175,Santa Teresa del Tuy,INTERALFA TELECOMUNICACIONES C.A,"Santa Teresa del Tuy, VE",,http://www.speedtest.net/result/20040476278.png
 2026-12-18T07:44:27.985715Z,r510,87.761,72.015,15.760,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20040489068.png
 2026-12-18T07:49:28.262401Z,r510,87.872,63.806,17.169,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20040501217.png
+2026-12-18T07:54:28.294194Z,r510,86.437,80.222,17.228,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20040513510.png
