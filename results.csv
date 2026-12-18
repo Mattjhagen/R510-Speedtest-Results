@@ -3777,3 +3777,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-18T13:54:28.781626Z,r510,30.797,90.240,50.943,60502,"Steele, MO",BPS Networks,"Steele, MO, US",,http://www.speedtest.net/result/20041588487.png
 2026-12-18T13:59:29.413030Z,r510,29.666,89.773,115.153,60502,"Steele, MO",BPS Networks,"Steele, MO, US",,http://www.speedtest.net/result/20041607166.png
 2026-12-18T14:04:29.059017Z,r510,41.965,78.285,54.542,60502,"Steele, MO",BPS Networks,"Steele, MO, US",,http://www.speedtest.net/result/20041626508.png
+2026-12-18T14:09:28.757520Z,r510,55.631,75.068,29.240,60502,"Steele, MO",BPS Networks,"Steele, MO, US",,http://www.speedtest.net/result/20041645439.png
