@@ -1,24 +1,24 @@
 {
-  "download": 102037896.19659105,
-  "upload": 22858778.73712807,
-  "ping": 32.193,
+  "download": 47038143.58033028,
+  "upload": 22881922.2662681,
+  "ping": 34.967,
   "server": {
-    "url": "http://st09.speedtest.techminds.ca:8080/speedtest/upload.php",
+    "url": "http://sthamiltonwireless.rogers.com:8080/speedtest/upload.php",
     "lat": "43.2565",
     "lon": "-79.8675",
     "name": "Hamilton, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "TechMinds.ca Internet",
-    "id": "77237",
-    "host": "st09.speedtest.techminds.ca:8080",
+    "sponsor": "Rogers Wireless",
+    "id": "47326",
+    "host": "sthamiltonwireless.rogers.com:8080",
     "d": 1341.1192350545625,
-    "latency": 32.193
+    "latency": 34.967
   },
-  "timestamp": "2026-12-18T00:29:26.942874Z",
-  "bytes_sent": 28958720,
-  "bytes_received": 127782288,
-  "share": "http://www.speedtest.net/result/20039622360.png",
+  "timestamp": "2026-12-18T00:34:31.752172Z",
+  "bytes_sent": 28778496,
+  "bytes_received": 58931235,
+  "share": "http://www.speedtest.net/result/20039631957.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-18T00:29:49Z",
+  "recorded_at": "2026-12-18T00:35:14Z",
   "host": "r510"
 }

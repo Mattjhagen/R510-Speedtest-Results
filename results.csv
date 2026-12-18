@@ -3614,3 +3614,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-18T00:19:26.875094Z,r510,32.627,105.250,22.436,47540,"Milton, ON",Rogers,"Milton, ON, CA",,http://www.speedtest.net/result/20039604734.png
 2026-12-18T00:24:27.118991Z,r510,32.209,105.238,23.419,47540,"Milton, ON",Rogers,"Milton, ON, CA",,http://www.speedtest.net/result/20039613559.png
 2026-12-18T00:29:26.942874Z,r510,32.193,102.038,22.859,77237,"Hamilton, ON",TechMinds.ca Internet,"Hamilton, ON, CA",,http://www.speedtest.net/result/20039622360.png
+2026-12-18T00:34:31.752172Z,r510,34.967,47.038,22.882,47326,"Hamilton, ON",Rogers Wireless,"Hamilton, ON, CA",,http://www.speedtest.net/result/20039631957.png
