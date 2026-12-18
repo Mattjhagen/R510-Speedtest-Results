@@ -1,24 +1,24 @@
 {
-  "download": 87284533.52364534,
-  "upload": 16346334.828843502,
-  "ping": null,
+  "download": 87904865.54446328,
+  "upload": 40428756.11742998,
+  "ping": 53.24,
   "server": {
-    "url": "http://spt-mia.edgeuno.com:8080/speedtest/upload.php",
-    "lat": "25.7878",
-    "lon": "-80.2242",
-    "name": "Miami, FL",
+    "url": "http://stlstest.bpsnetworks.com:8080/speedtest/upload.php",
+    "lat": "36.0840",
+    "lon": "-89.8293",
+    "name": "Steele, MO",
     "country": "United States",
     "cc": "US",
-    "sponsor": "EdgeUno",
-    "id": "34059",
-    "host": "spt-mia.edgeuno.com:8080",
-    "d": 2246.7351862895885,
-    "latency": null
+    "sponsor": "BPS Networks",
+    "id": "60502",
+    "host": "stlstest.bpsnetworks.com:8080",
+    "d": 782.2335745250866,
+    "latency": 53.24
   },
-  "timestamp": "2026-12-18T12:49:28.927517Z",
-  "bytes_sent": 22372352,
-  "bytes_received": 109534608,
-  "share": "http://www.speedtest.net/result/20041353851.png",
+  "timestamp": "2026-12-18T12:54:29.321001Z",
+  "bytes_sent": 20209664,
+  "bytes_received": 110305562,
+  "share": "http://www.speedtest.net/result/20041370605.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-18T12:49:52Z",
+  "recorded_at": "2026-12-18T12:54:46Z",
   "host": "r510"
 }
