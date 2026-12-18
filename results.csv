@@ -3825,3 +3825,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-18T17:54:30.453438Z,r510,174.547,57.613,11.404,69881,Ubatuba,Ubatell,"Ubatuba, BR",,http://www.speedtest.net/result/20042485170.png
 2026-12-18T17:59:30.336825Z,r510,161.12,13.780,12.692,32624,Caçapava,Vello 100% Fibra,"Caçapava, BR",,http://www.speedtest.net/result/20042502113.png
 2026-12-18T18:04:30.161192Z,r510,158.958,11.569,13.079,32624,Caçapava,Vello 100% Fibra,"Caçapava, BR",,http://www.speedtest.net/result/20042519298.png
+2026-12-18T18:09:30.416522Z,r510,158.804,9.199,12.641,32624,Caçapava,Vello 100% Fibra,"Caçapava, BR",,http://www.speedtest.net/result/20042535645.png
