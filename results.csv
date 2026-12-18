@@ -3835,3 +3835,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-18T18:44:29.822569Z,r510,158.338,8.786,12.317,32624,Caçapava,Vello 100% Fibra,"Caçapava, BR",,http://www.speedtest.net/result/20042650895.png
 2026-12-18T18:49:29.813540Z,r510,160.669,12.562,13.043,32624,Caçapava,Vello 100% Fibra,"Caçapava, BR",,http://www.speedtest.net/result/20042667095.png
 2026-12-18T18:54:29.945658Z,r510,17.755,111.876,23.814,44390,"Excelsior Springs, MO",United Fiber,"Excelsior Springs, MO, US",,http://www.speedtest.net/result/20042682450.png
+2026-12-18T18:59:29.846726Z,r510,18.546,64.823,23.975,44390,"Excelsior Springs, MO",United Fiber,"Excelsior Springs, MO, US",,http://www.speedtest.net/result/20042698017.png
