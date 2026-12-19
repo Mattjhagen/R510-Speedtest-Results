@@ -1,24 +1,24 @@
 {
-  "download": 101634328.63930424,
-  "upload": 30055426.292289235,
-  "ping": 61.484,
+  "download": 86958685.4997412,
+  "upload": 23619233.004111174,
+  "ping": 31.663,
   "server": {
-    "url": "http://omaha.speedtest.centurylink.net:8080/speedtest/upload.php",
-    "lat": "41.2500",
-    "lon": "-96.0000",
-    "name": "Omaha, NE",
+    "url": "http://speedtest2.aureon.com:8080/speedtest/upload.php",
+    "lat": "41.5868",
+    "lon": "-93.6208",
+    "name": "Des Moines, IA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "CenturyLink",
-    "id": "10160",
-    "host": "omaha.speedtest.centurylink.net:8080",
-    "d": 3.41400909620611,
-    "latency": 61.484
+    "sponsor": "NetINS powered by Aureon",
+    "id": "30955",
+    "host": "speedtest2.aureon.com:8080",
+    "d": 198.73294264078518,
+    "latency": 31.663
   },
-  "timestamp": "2026-12-19T08:30:40.859313Z",
-  "bytes_sent": 37904384,
-  "bytes_received": 127137168,
-  "share": "http://www.speedtest.net/result/20044361800.png",
+  "timestamp": "2026-12-19T08:35:40.917860Z",
+  "bytes_sent": 29925376,
+  "bytes_received": 109035802,
+  "share": "http://www.speedtest.net/result/20044372646.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-19T08:31:33Z",
+  "recorded_at": "2026-12-19T08:36:33Z",
   "host": "r510"
 }
