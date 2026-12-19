@@ -1,7 +1,7 @@
 {
-  "download": 106649946.05149959,
-  "upload": 22952039.01707283,
-  "ping": 34.956,
+  "download": 97087680.69997711,
+  "upload": 23930011.78760332,
+  "ping": 34.21,
   "server": {
     "url": "http://stscarborough.rogers.com:8080/speedtest/upload.php",
     "lat": "43.7764",
@@ -13,12 +13,12 @@
     "id": "46431",
     "host": "stscarborough.rogers.com:8080",
     "d": 1397.2074541149664,
-    "latency": 34.956
+    "latency": 34.21
   },
-  "timestamp": "2026-12-19T17:15:43.184672Z",
-  "bytes_sent": 28983296,
-  "bytes_received": 133591322,
-  "share": "http://www.speedtest.net/result/20045903850.png",
+  "timestamp": "2026-12-19T17:20:43.187199Z",
+  "bytes_sent": 30064640,
+  "bytes_received": 121600282,
+  "share": "http://www.speedtest.net/result/20045919635.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-19T17:16:05Z",
+  "recorded_at": "2026-12-19T17:21:05Z",
   "host": "r510"
 }
