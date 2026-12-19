@@ -4089,3 +4089,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T15:55:42.775623Z,r510,31.644,96.209,23.934,46810,"Markham, ON",Rogers,"Markham, ON, CA",,http://www.speedtest.net/result/20045640920.png
 2026-12-19T16:00:42.659043Z,r510,32.259,99.197,23.684,46810,"Markham, ON",Rogers,"Markham, ON, CA",,http://www.speedtest.net/result/20045657852.png
 2026-12-19T16:05:42.583339Z,r510,32.163,106.976,23.747,46433,"Pickering, ON",Rogers,"Pickering, ON, CA",,http://www.speedtest.net/result/20045674728.png
+2026-12-19T16:10:43.458558Z,r510,30.89,105.604,23.582,46810,"Markham, ON",Rogers,"Markham, ON, CA",,http://www.speedtest.net/result/20045691383.png
