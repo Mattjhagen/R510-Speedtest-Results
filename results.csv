@@ -4119,3 +4119,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T18:25:43.384241Z,r510,32.135,102.035,23.987,46431,"Scarborough, ON",Rogers,"Scarborough, ON, CA",,http://www.speedtest.net/result/20046119242.png
 2026-12-19T18:30:43.379277Z,r510,30.528,107.857,23.627,77257,"Whitby, ON",TechMinds.ca Internet,"Whitby, ON, CA",,http://www.speedtest.net/result/20046133467.png
 2026-12-19T18:35:43.241590Z,r510,32.439,108.637,23.916,46810,"Markham, ON",Rogers,"Markham, ON, CA",,http://www.speedtest.net/result/20046147672.png
+2026-12-19T18:40:43.289092Z,r510,33.971,102.950,23.666,46433,"Pickering, ON",Rogers,"Pickering, ON, CA",,http://www.speedtest.net/result/20046161649.png
