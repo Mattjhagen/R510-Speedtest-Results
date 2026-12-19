@@ -3997,3 +3997,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T08:15:40.943768Z,r510,31.496,104.797,23.543,30955,"Des Moines, IA",NetINS powered by Aureon,"Des Moines, IA, US",,http://www.speedtest.net/result/20044329665.png
 2026-12-19T08:20:41.100605Z,r510,31.502,109.336,23.598,30955,"Des Moines, IA",NetINS powered by Aureon,"Des Moines, IA, US",,http://www.speedtest.net/result/20044340216.png
 2026-12-19T08:25:40.928630Z,r510,32.052,106.978,24.205,30955,"Des Moines, IA",NetINS powered by Aureon,"Des Moines, IA, US",,http://www.speedtest.net/result/20044350903.png
+2026-12-19T08:30:40.859313Z,r510,61.484,101.634,30.055,10160,"Omaha, NE",CenturyLink,"Omaha, NE, US",,http://www.speedtest.net/result/20044361800.png
