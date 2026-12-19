@@ -1,7 +1,7 @@
 {
-  "download": 106217966.27840722,
-  "upload": 23281365.50420344,
-  "ping": 30.944,
+  "download": 105277922.66638263,
+  "upload": 23806810.595754385,
+  "ping": 30.774,
   "server": {
     "url": "http://stpickering.rogers.com:8080/speedtest/upload.php",
     "lat": "43.8384",
@@ -13,12 +13,12 @@
     "id": "46433",
     "host": "stpickering.rogers.com:8080",
     "d": 1409.4913263899882,
-    "latency": 30.944
+    "latency": 30.774
   },
-  "timestamp": "2026-12-19T17:00:43.260815Z",
-  "bytes_sent": 29261824,
-  "bytes_received": 132971014,
-  "share": "http://www.speedtest.net/result/20045855441.png",
+  "timestamp": "2026-12-19T17:05:43.226668Z",
+  "bytes_sent": 29884416,
+  "bytes_received": 131796368,
+  "share": "http://www.speedtest.net/result/20045871295.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-19T17:01:05Z",
+  "recorded_at": "2026-12-19T17:06:05Z",
   "host": "r510"
 }
