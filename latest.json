@@ -1,24 +1,24 @@
 {
-  "download": 98267989.86152515,
-  "upload": 23850427.65661169,
-  "ping": 31.755,
+  "download": 106217966.27840722,
+  "upload": 23281365.50420344,
+  "ping": 30.944,
   "server": {
-    "url": "http://stmarkham.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.8561",
-    "lon": "-79.3370",
-    "name": "Markham, ON",
+    "url": "http://stpickering.rogers.com:8080/speedtest/upload.php",
+    "lat": "43.8384",
+    "lon": "-79.0868",
+    "name": "Pickering, ON",
     "country": "Canada",
     "cc": "CA",
     "sponsor": "Rogers",
-    "id": "46810",
-    "host": "stmarkham.rogers.com:8080",
-    "d": 1389.753042103149,
-    "latency": 31.755
+    "id": "46433",
+    "host": "stpickering.rogers.com:8080",
+    "d": 1409.4913263899882,
+    "latency": 30.944
   },
-  "timestamp": "2026-12-19T16:55:43.136028Z",
-  "bytes_sent": 30130176,
-  "bytes_received": 123174288,
-  "share": "http://www.speedtest.net/result/20045839327.png",
+  "timestamp": "2026-12-19T17:00:43.260815Z",
+  "bytes_sent": 29261824,
+  "bytes_received": 132971014,
+  "share": "http://www.speedtest.net/result/20045855441.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-19T16:56:05Z",
+  "recorded_at": "2026-12-19T17:01:05Z",
   "host": "r510"
 }
