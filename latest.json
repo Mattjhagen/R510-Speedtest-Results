@@ -1,7 +1,7 @@
 {
-  "download": 105543719.04123756,
-  "upload": 23187394.68816519,
-  "ping": 32.009,
+  "download": 100115393.27954637,
+  "upload": 24007431.922881186,
+  "ping": 33.119,
   "server": {
     "url": "http://stmississauga.rogers.com:8080/speedtest/upload.php",
     "lat": "43.6000",
@@ -13,12 +13,12 @@
     "id": "46147",
     "host": "stmississauga.rogers.com:8080",
     "d": 1361.81011481439,
-    "latency": 32.009
+    "latency": 33.119
   },
-  "timestamp": "2026-12-19T12:25:42.869738Z",
-  "bytes_sent": 29442048,
-  "bytes_received": 132154768,
-  "share": "http://www.speedtest.net/result/20044961921.png",
+  "timestamp": "2026-12-19T12:30:42.894637Z",
+  "bytes_sent": 30171136,
+  "bytes_received": 125665562,
+  "share": "http://www.speedtest.net/result/20044976399.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-19T12:26:05Z",
+  "recorded_at": "2026-12-19T12:31:05Z",
   "host": "r510"
 }
