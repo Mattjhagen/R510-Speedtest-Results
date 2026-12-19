@@ -1,24 +1,24 @@
 {
-  "download": 99732426.95043683,
-  "upload": 23901036.377662327,
-  "ping": 31.016,
+  "download": 105439939.79176763,
+  "upload": 24155478.38513113,
+  "ping": 31.245,
   "server": {
-    "url": "http://stscarborough.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.7764",
-    "lon": "-79.2318",
-    "name": "Scarborough, ON",
+    "url": "http://st29.speedtest.techminds.ca:8080/speedtest/upload.php",
+    "lat": "43.8975",
+    "lon": "-78.9429",
+    "name": "Whitby, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "Rogers",
-    "id": "46431",
-    "host": "stscarborough.rogers.com:8080",
-    "d": 1397.2074541149664,
-    "latency": 31.016
+    "sponsor": "TechMinds.ca Internet",
+    "id": "77257",
+    "host": "st29.speedtest.techminds.ca:8080",
+    "d": 1421.6536665199906,
+    "latency": 31.245
   },
-  "timestamp": "2026-12-19T16:20:43.492142Z",
-  "bytes_sent": 30023680,
-  "bytes_received": 124942854,
-  "share": "http://www.speedtest.net/result/20045725328.png",
+  "timestamp": "2026-12-19T16:25:43.384420Z",
+  "bytes_sent": 30416896,
+  "bytes_received": 131931658,
+  "share": "http://www.speedtest.net/result/20045741797.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-19T16:21:05Z",
+  "recorded_at": "2026-12-19T16:26:05Z",
   "host": "r510"
 }
