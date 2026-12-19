@@ -1,24 +1,24 @@
 {
-  "download": 101711169.14200462,
-  "upload": 23936642.592296388,
-  "ping": 29.542,
+  "download": 19004299.972783048,
+  "upload": 9107364.593880346,
+  "ping": 155.217,
   "server": {
-    "url": "http://speedtest2.mn.mycci.net:8080/speedtest/upload.php",
-    "lat": "44.8480",
-    "lon": "-93.1387",
-    "name": "Minneapolis, MN",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "Fidium",
-    "id": "74271",
-    "host": "speedtest2.mn.mycci.net:8080",
-    "d": 461.5955970289501,
-    "latency": 29.542
+    "url": "http://ooklaserver01.nipbr.com.br:8080/speedtest/upload.php",
+    "lat": "-23.0250",
+    "lon": "-45.5639",
+    "name": "Taubat\u00e9",
+    "country": "Brazil",
+    "cc": "BR",
+    "sponsor": "NipBr Telecom",
+    "id": "56792",
+    "host": "ooklaserver01.nipbr.com.br:8080",
+    "d": 8833.25371156068,
+    "latency": 155.217
   },
-  "timestamp": "2026-12-19T03:45:39.189754Z",
-  "bytes_sent": 30089216,
-  "bytes_received": 127306916,
-  "share": "http://www.speedtest.net/result/20043816860.png",
+  "timestamp": "2026-12-19T03:50:38.631170Z",
+  "bytes_sent": 11624448,
+  "bytes_received": 23958586,
+  "share": "http://www.speedtest.net/result/20043825150.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-19T03:46:02Z",
+  "recorded_at": "2026-12-19T03:51:06Z",
   "host": "r510"
 }
