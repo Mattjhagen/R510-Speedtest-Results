@@ -3942,3 +3942,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T03:40:38.821864Z,r510,28.813,104.858,23.790,74271,"Minneapolis, MN",Fidium,"Minneapolis, MN, US",,http://www.speedtest.net/result/20043808119.png
 2026-12-19T03:45:39.189754Z,r510,29.542,101.711,23.937,74271,"Minneapolis, MN",Fidium,"Minneapolis, MN, US",,http://www.speedtest.net/result/20043816860.png
 2026-12-19T03:50:38.631170Z,r510,155.217,19.004,9.107,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20043825150.png
+2026-12-19T03:55:39.256653Z,r510,156.913,29.293,8.751,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20043833416.png
