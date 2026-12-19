@@ -1,7 +1,7 @@
 {
-  "download": 21735610.599922527,
-  "upload": 9620701.26739583,
-  "ping": 183.052,
+  "download": 35388002.30660048,
+  "upload": 10969151.331464374,
+  "ping": 185.746,
   "server": {
     "url": "http://vel-tte.soumaster.com.br:8080/speedtest/upload.php",
     "lat": "-23.0205",
@@ -13,12 +13,12 @@
     "id": "15496",
     "host": "vel-tte.soumaster.com.br:8080",
     "d": 8833.30179738584,
-    "latency": 183.052
+    "latency": 185.746
   },
-  "timestamp": "2026-12-19T04:50:40.113701Z",
-  "bytes_sent": 13467648,
-  "bytes_received": 27248112,
-  "share": "http://www.speedtest.net/result/20043928830.png",
+  "timestamp": "2026-12-19T04:55:40.361792Z",
+  "bytes_sent": 14270464,
+  "bytes_received": 44328432,
+  "share": "http://www.speedtest.net/result/20043937355.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-19T04:51:08Z",
+  "recorded_at": "2026-12-19T04:56:07Z",
   "host": "r510"
 }
