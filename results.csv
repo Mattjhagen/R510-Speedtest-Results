@@ -4085,3 +4085,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T15:35:43.162446Z,r510,22.081,107.301,23.700,17384,"Chicago, IL",Uniti,"Chicago, IL, US",,http://www.speedtest.net/result/20045573415.png
 2026-12-19T15:40:42.717977Z,r510,22.502,109.035,23.258,17384,"Chicago, IL",Uniti,"Chicago, IL, US",,http://www.speedtest.net/result/20045590224.png
 2026-12-19T15:45:43.408792Z,r510,23.514,105.945,23.023,17384,"Chicago, IL",Uniti,"Chicago, IL, US",,http://www.speedtest.net/result/20045607507.png
+2026-12-19T15:50:42.757653Z,r510,31.341,94.536,23.933,46810,"Markham, ON",Rogers,"Markham, ON, CA",,http://www.speedtest.net/result/20045624205.png
