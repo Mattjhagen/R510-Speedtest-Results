@@ -1,7 +1,7 @@
 {
-  "download": 94535992.56862034,
-  "upload": 23933136.61611519,
-  "ping": 31.341,
+  "download": 96209417.50633486,
+  "upload": 23934084.552358042,
+  "ping": 31.644,
   "server": {
     "url": "http://stmarkham.rogers.com:8080/speedtest/upload.php",
     "lat": "43.8561",
@@ -13,12 +13,12 @@
     "id": "46810",
     "host": "stmarkham.rogers.com:8080",
     "d": 1389.753042103149,
-    "latency": 31.341
+    "latency": 31.644
   },
-  "timestamp": "2026-12-19T15:50:42.757653Z",
-  "bytes_sent": 30089216,
-  "bytes_received": 118535568,
-  "share": "http://www.speedtest.net/result/20045624205.png",
+  "timestamp": "2026-12-19T15:55:42.775623Z",
+  "bytes_sent": 30056448,
+  "bytes_received": 120709402,
+  "share": "http://www.speedtest.net/result/20045640920.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-19T15:51:05Z",
+  "recorded_at": "2026-12-19T15:56:05Z",
   "host": "r510"
 }
