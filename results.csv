@@ -4098,3 +4098,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T16:40:43.462207Z,r510,31.277,98.986,24.320,77257,"Whitby, ON",TechMinds.ca Internet,"Whitby, ON, CA",,http://www.speedtest.net/result/20045790485.png
 2026-12-19T16:45:43.450433Z,r510,32.031,108.795,23.706,46433,"Pickering, ON",Rogers,"Pickering, ON, CA",,http://www.speedtest.net/result/20045807322.png
 2026-12-19T16:50:43.381777Z,r510,32.418,103.223,23.322,46810,"Markham, ON",Rogers,"Markham, ON, CA",,http://www.speedtest.net/result/20045823247.png
+2026-12-19T16:55:43.136028Z,r510,31.755,98.268,23.850,46810,"Markham, ON",Rogers,"Markham, ON, CA",,http://www.speedtest.net/result/20045839327.png
