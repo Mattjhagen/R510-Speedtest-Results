@@ -4159,3 +4159,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T21:45:43.257526Z,r510,26.206,105.178,23.583,16973,"Livonia, MI",Spectrum,"Livonia, MI, US",,http://www.speedtest.net/result/20046631160.png
 2026-12-19T21:50:43.393768Z,r510,31.903,108.876,23.988,26652,"Dallas, TX",fdcservers.net,"Dallas, TX, US",,http://www.speedtest.net/result/20046642512.png
 2026-12-19T21:55:42.949635Z,r510,38.921,97.374,1.158,26652,"Dallas, TX",fdcservers.net,"Dallas, TX, US",,http://www.speedtest.net/result/20046653200.png
+2026-12-19T22:00:43.218542Z,r510,32.656,108.449,23.717,26652,"Dallas, TX",fdcservers.net,"Dallas, TX, US",,http://www.speedtest.net/result/20046662975.png
