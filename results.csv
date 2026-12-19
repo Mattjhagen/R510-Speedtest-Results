@@ -3979,3 +3979,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T06:45:40.037156Z,r510,160.392,20.123,12.069,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20044141897.png
 2026-12-19T06:50:39.812110Z,r510,32.984,104.712,23.096,30955,"Des Moines, IA",NetINS powered by Aureon,"Des Moines, IA, US",,http://www.speedtest.net/result/20044152402.png
 2026-12-19T06:55:39.861021Z,r510,32.868,112.959,22.946,30955,"Des Moines, IA",NetINS powered by Aureon,"Des Moines, IA, US",,http://www.speedtest.net/result/20044161916.png
+2026-12-19T07:00:39.643020Z,r510,33.333,105.310,23.611,30955,"Des Moines, IA",NetINS powered by Aureon,"Des Moines, IA, US",,http://www.speedtest.net/result/20044171994.png
