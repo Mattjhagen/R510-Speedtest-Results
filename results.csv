@@ -4123,3 +4123,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T18:45:43.275274Z,r510,32.183,104.594,23.741,46433,"Pickering, ON",Rogers,"Pickering, ON, CA",,http://www.speedtest.net/result/20046176453.png
 2026-12-19T18:50:43.273420Z,r510,26.395,89.859,23.843,16973,"Livonia, MI",Spectrum,"Livonia, MI, US",,http://www.speedtest.net/result/20046190396.png
 2026-12-19T18:55:42.531134Z,r510,25.494,104.137,23.697,16973,"Livonia, MI",Spectrum,"Livonia, MI, US",,http://www.speedtest.net/result/20046204052.png
+2026-12-19T19:00:42.868998Z,r510,26.557,109.538,23.607,16973,"Livonia, MI",Spectrum,"Livonia, MI, US",,http://www.speedtest.net/result/20046217751.png
