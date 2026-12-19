@@ -3914,3 +3914,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T01:20:39.044584Z,r510,30.243,97.104,23.927,74271,"Minneapolis, MN",Fidium,"Minneapolis, MN, US",,http://www.speedtest.net/result/20043576646.png
 2026-12-19T01:25:38.552494Z,r510,29.477,90.194,22.625,74271,"Minneapolis, MN",Fidium,"Minneapolis, MN, US",,http://www.speedtest.net/result/20043584837.png
 2026-12-19T01:30:39.082418Z,r510,29.045,88.569,23.200,74271,"Minneapolis, MN",Fidium,"Minneapolis, MN, US",,http://www.speedtest.net/result/20043593120.png
+2026-12-19T01:35:38.691563Z,r510,34.815,93.751,23.965,74271,"Minneapolis, MN",Fidium,"Minneapolis, MN, US",,http://www.speedtest.net/result/20043601075.png
