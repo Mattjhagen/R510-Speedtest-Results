@@ -1,24 +1,24 @@
 {
-  "download": 107856927.79027739,
-  "upload": 23626610.323431205,
-  "ping": 30.528,
+  "download": 108636724.45681052,
+  "upload": 23916367.368465554,
+  "ping": 32.439,
   "server": {
-    "url": "http://st29.speedtest.techminds.ca:8080/speedtest/upload.php",
-    "lat": "43.8975",
-    "lon": "-78.9429",
-    "name": "Whitby, ON",
+    "url": "http://stmarkham.rogers.com:8080/speedtest/upload.php",
+    "lat": "43.8561",
+    "lon": "-79.3370",
+    "name": "Markham, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "TechMinds.ca Internet",
-    "id": "77257",
-    "host": "st29.speedtest.techminds.ca:8080",
-    "d": 1421.6536665199906,
-    "latency": 30.528
+    "sponsor": "Rogers",
+    "id": "46810",
+    "host": "stmarkham.rogers.com:8080",
+    "d": 1389.753042103149,
+    "latency": 32.439
   },
-  "timestamp": "2026-12-19T18:30:43.379277Z",
-  "bytes_sent": 29704192,
-  "bytes_received": 135167498,
-  "share": "http://www.speedtest.net/result/20046133467.png",
+  "timestamp": "2026-12-19T18:35:43.241590Z",
+  "bytes_sent": 30081024,
+  "bytes_received": 136022534,
+  "share": "http://www.speedtest.net/result/20046147672.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-19T18:31:05Z",
+  "recorded_at": "2026-12-19T18:36:05Z",
   "host": "r510"
 }
