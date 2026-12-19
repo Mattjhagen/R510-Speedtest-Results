@@ -1,24 +1,24 @@
 {
-  "download": 104593792.06933138,
-  "upload": 23740943.76124996,
-  "ping": 32.183,
+  "download": 89858523.29800387,
+  "upload": 23842886.694224916,
+  "ping": 26.395,
   "server": {
-    "url": "http://stpickering.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.8384",
-    "lon": "-79.0868",
-    "name": "Pickering, ON",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "Rogers",
-    "id": "46433",
-    "host": "stpickering.rogers.com:8080",
-    "d": 1409.4913263899882,
-    "latency": 32.183
+    "url": "http://detmi-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
+    "lat": "42.3684",
+    "lon": "-83.3527",
+    "name": "Livonia, MI",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "Spectrum",
+    "id": "16973",
+    "host": "detmi-speedtest-ookla-01.st.charter.com:8080",
+    "d": 1051.409295367802,
+    "latency": 26.395
   },
-  "timestamp": "2026-12-19T18:45:43.275274Z",
-  "bytes_sent": 29769728,
-  "bytes_received": 131082522,
-  "share": "http://www.speedtest.net/result/20046176453.png",
+  "timestamp": "2026-12-19T18:50:43.273420Z",
+  "bytes_sent": 30007296,
+  "bytes_received": 112745636,
+  "share": "http://www.speedtest.net/result/20046190396.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-19T18:46:05Z",
+  "recorded_at": "2026-12-19T18:51:06Z",
   "host": "r510"
 }
