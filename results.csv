@@ -4044,3 +4044,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T12:10:43.221420Z,r510,34.626,98.680,23.250,77235,"Etobicoke, ON",TechMinds.ca Internet,"Etobicoke, ON, CA",,http://www.speedtest.net/result/20044919062.png
 2026-12-19T12:15:42.953589Z,r510,32.013,108.316,23.754,46147,"Mississauga, ON",Rogers,"Mississauga, ON, CA",,http://www.speedtest.net/result/20044933739.png
 2026-12-19T12:20:42.903538Z,r510,33.244,101.811,23.936,46147,"Mississauga, ON",Rogers,"Mississauga, ON, CA",,http://www.speedtest.net/result/20044947943.png
+2026-12-19T12:25:42.869738Z,r510,32.009,105.544,23.187,46147,"Mississauga, ON",Rogers,"Mississauga, ON, CA",,http://www.speedtest.net/result/20044961921.png
