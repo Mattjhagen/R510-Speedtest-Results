@@ -4040,3 +4040,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T11:50:48.469536Z,r510,31.597,98.521,23.497,77242,"Mississauga, ON",TechMinds.ca Internet,"Mississauga, ON, CA",,http://www.speedtest.net/result/20044863088.png
 2026-12-19T11:55:42.552594Z,r510,32.788,97.097,23.873,46147,"Mississauga, ON",Rogers,"Mississauga, ON, CA",,http://www.speedtest.net/result/20044876668.png
 2026-12-19T12:00:43.327017Z,r510,33.127,104.592,23.956,46147,"Mississauga, ON",Rogers,"Mississauga, ON, CA",,http://www.speedtest.net/result/20044890966.png
+2026-12-19T12:05:43.250788Z,r510,31.72,82.990,23.861,77235,"Etobicoke, ON",TechMinds.ca Internet,"Etobicoke, ON, CA",,http://www.speedtest.net/result/20044904902.png
