@@ -3983,3 +3983,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T07:05:40.400528Z,r510,31.693,106.876,24.031,30955,"Des Moines, IA",NetINS powered by Aureon,"Des Moines, IA, US",,http://www.speedtest.net/result/20044181988.png
 2026-12-19T07:10:40.345125Z,r510,31.425,109.326,23.709,30955,"Des Moines, IA",NetINS powered by Aureon,"Des Moines, IA, US",,http://www.speedtest.net/result/20044191953.png
 2026-12-19T07:15:40.181535Z,r510,33.989,106.276,23.541,30955,"Des Moines, IA",NetINS powered by Aureon,"Des Moines, IA, US",,http://www.speedtest.net/result/20044202733.png
+2026-12-19T07:20:40.172996Z,r510,30.216,109.088,24.057,30955,"Des Moines, IA",NetINS powered by Aureon,"Des Moines, IA, US",,http://www.speedtest.net/result/20044212809.png
