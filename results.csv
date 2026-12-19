@@ -4013,3 +4013,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T09:35:41.336270Z,r510,32.033,106.589,23.778,30955,"Des Moines, IA",NetINS powered by Aureon,"Des Moines, IA, US",,http://www.speedtest.net/result/20044511350.png
 2026-12-19T09:40:41.366102Z,r510,32.605,110.367,23.751,30955,"Des Moines, IA",NetINS powered by Aureon,"Des Moines, IA, US",,http://www.speedtest.net/result/20044523631.png
 2026-12-19T09:45:41.119246Z,r510,31.68,107.281,23.926,30955,"Des Moines, IA",NetINS powered by Aureon,"Des Moines, IA, US",,http://www.speedtest.net/result/20044536383.png
+2026-12-19T09:50:41.195277Z,r510,31.752,105.244,23.531,77235,"Etobicoke, ON",TechMinds.ca Internet,"Etobicoke, ON, CA",,http://www.speedtest.net/result/20044547371.png
