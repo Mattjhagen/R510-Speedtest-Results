@@ -4096,3 +4096,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T16:30:43.450656Z,r510,33.25,104.655,23.497,77257,"Whitby, ON",TechMinds.ca Internet,"Whitby, ON, CA",,http://www.speedtest.net/result/20045758013.png
 2026-12-19T16:35:42.562394Z,r510,32.1,92.540,23.781,77257,"Whitby, ON",TechMinds.ca Internet,"Whitby, ON, CA",,http://www.speedtest.net/result/20045774330.png
 2026-12-19T16:40:43.462207Z,r510,31.277,98.986,24.320,77257,"Whitby, ON",TechMinds.ca Internet,"Whitby, ON, CA",,http://www.speedtest.net/result/20045790485.png
+2026-12-19T16:45:43.450433Z,r510,32.031,108.795,23.706,46433,"Pickering, ON",Rogers,"Pickering, ON, CA",,http://www.speedtest.net/result/20045807322.png
