@@ -4018,3 +4018,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T10:00:41.150374Z,r510,31.895,98.888,23.614,46147,"Mississauga, ON",Rogers,"Mississauga, ON, CA",,http://www.speedtest.net/result/20044572332.png
 2026-12-19T10:05:41.381867Z,r510,31.504,105.419,23.925,46147,"Mississauga, ON",Rogers,"Mississauga, ON, CA",,http://www.speedtest.net/result/20044585003.png
 2026-12-19T10:10:41.391606Z,r510,32.096,103.628,23.714,46147,"Mississauga, ON",Rogers,"Mississauga, ON, CA",,http://www.speedtest.net/result/20044597546.png
+2026-12-19T10:15:40.545219Z,r510,33.088,97.637,23.496,77242,"Mississauga, ON",TechMinds.ca Internet,"Mississauga, ON, CA",,http://www.speedtest.net/result/20044610987.png
