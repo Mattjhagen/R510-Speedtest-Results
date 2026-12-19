@@ -1,7 +1,7 @@
 {
-  "download": 95488343.93626434,
-  "upload": 23882892.26917091,
-  "ping": 28.719,
+  "download": 109163233.4788333,
+  "upload": 23596855.806316826,
+  "ping": 27.69,
   "server": {
     "url": "http://detmi-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
     "lat": "42.3684",
@@ -13,12 +13,12 @@
     "id": "16973",
     "host": "detmi-speedtest-ookla-01.st.charter.com:8080",
     "d": 1051.409295367802,
-    "latency": 28.719
+    "latency": 27.69
   },
-  "timestamp": "2026-12-19T20:10:42.704002Z",
-  "bytes_sent": 29958144,
-  "bytes_received": 119918462,
-  "share": "http://www.speedtest.net/result/20046407898.png",
+  "timestamp": "2026-12-19T20:15:42.703292Z",
+  "bytes_sent": 29556736,
+  "bytes_received": 137492762,
+  "share": "http://www.speedtest.net/result/20046421397.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-19T20:11:05Z",
+  "recorded_at": "2026-12-19T20:16:05Z",
   "host": "r510"
 }
