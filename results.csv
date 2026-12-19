@@ -3959,3 +3959,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T05:05:40.368899Z,r510,197.691,33.362,6.892,15496,Taubaté,Master Internet,"Taubaté, BR",,http://www.speedtest.net/result/20043955264.png
 2026-12-19T05:10:39.815234Z,r510,167.437,27.135,10.353,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20043964016.png
 2026-12-19T05:15:40.322338Z,r510,158.82,25.826,13.157,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20043973540.png
+2026-12-19T05:20:39.793040Z,r510,153.678,73.234,13.990,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20043982545.png
