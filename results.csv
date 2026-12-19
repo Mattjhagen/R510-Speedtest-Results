@@ -4080,3 +4080,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-19T15:10:42.893432Z,r510,22.263,104.256,23.216,17384,"Chicago, IL",Uniti,"Chicago, IL, US",,http://www.speedtest.net/result/20045488979.png
 2026-12-19T15:15:42.591020Z,r510,23.943,100.123,23.733,17384,"Chicago, IL",Uniti,"Chicago, IL, US",,http://www.speedtest.net/result/20045506169.png
 2026-12-19T15:20:43.367426Z,r510,33.877,107.767,25.530,14228,"Chicago, IL",Frontier,"Chicago, IL, US",,http://www.speedtest.net/result/20045523116.png
+2026-12-19T15:25:42.626688Z,r510,23.706,109.236,23.456,17384,"Chicago, IL",Uniti,"Chicago, IL, US",,http://www.speedtest.net/result/20045539898.png
