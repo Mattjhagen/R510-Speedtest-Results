@@ -1,24 +1,24 @@
 {
-  "download": 31094225.20683408,
-  "upload": 16131099.053547362,
-  "ping": 74.047,
+  "download": 38419590.80609663,
+  "upload": 20036817.057709526,
+  "ping": 80.933,
   "server": {
-    "url": "http://spb.intertelco.com.gt:8080/speedtest/upload.php",
-    "lat": "14.6343",
-    "lon": "-90.5155",
-    "name": "Guatemala",
+    "url": "http://speedtest.intercel.com.gt:8080/speedtest/upload.php",
+    "lat": "14.9198",
+    "lon": "-91.4411",
+    "name": "San Crist\u00f3bal",
     "country": "Guatemala",
     "cc": "GT",
-    "sponsor": "Intertelco",
-    "id": "57123",
-    "host": "spb.intertelco.com.gt:8080",
-    "d": 3005.2321025986585,
-    "latency": 74.047
+    "sponsor": "INTERCEL",
+    "id": "76214",
+    "host": "speedtest.intercel.com.gt:8080",
+    "d": 2959.4216693091216,
+    "latency": 80.933
   },
-  "timestamp": "2026-12-20T05:20:44.629488Z",
-  "bytes_sent": 20316160,
-  "bytes_received": 39027713,
-  "share": "http://www.speedtest.net/result/20047359876.png",
+  "timestamp": "2026-12-20T05:25:44.969741Z",
+  "bytes_sent": 25722880,
+  "bytes_received": 48221514,
+  "share": "http://www.speedtest.net/result/20047368317.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-20T05:21:38Z",
+  "recorded_at": "2026-12-20T05:26:38Z",
   "host": "r510"
 }
