@@ -4441,3 +4441,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T21:15:52.800377Z,r510,33.929,101.722,18.758,47348,"Woodstock, ON",Rogers Wireless,"Woodstock, ON, CA",,http://www.speedtest.net/result/20049714679.png
 2026-12-20T21:20:52.832774Z,r510,32.933,107.553,16.766,47348,"Woodstock, ON",Rogers Wireless,"Woodstock, ON, CA",,http://www.speedtest.net/result/20049725113.png
 2026-12-20T21:25:52.811259Z,r510,33.696,97.953,19.055,46125,"Kitchener, ON",Rogers Wireless,"Kitchener, ON, CA",,http://www.speedtest.net/result/20049735501.png
+2026-12-20T21:30:52.946471Z,r510,35.813,101.988,19.464,47348,"Woodstock, ON",Rogers Wireless,"Woodstock, ON, CA",,http://www.speedtest.net/result/20049745755.png
