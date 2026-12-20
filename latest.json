@@ -1,7 +1,7 @@
 {
-  "download": 81521028.83446902,
-  "upload": 65625162.29852579,
-  "ping": 48.38,
+  "download": 92747436.96292947,
+  "upload": 61808039.7833109,
+  "ping": 48.338,
   "server": {
     "url": "http://prvdrips-ookla01.gonetspeed.com:8080/speedtest/upload.php",
     "lat": "41.8236",
@@ -13,12 +13,12 @@
     "id": "74553",
     "host": "prvdrips-ookla01.gonetspeed.com:8080",
     "d": 2036.5035293088831,
-    "latency": 48.38
+    "latency": 48.338
   },
-  "timestamp": "2026-12-20T13:45:48.285419Z",
-  "bytes_sent": 11476992,
-  "bytes_received": 102586474,
-  "share": "http://www.speedtest.net/result/20048475393.png",
+  "timestamp": "2026-12-20T13:50:47.923668Z",
+  "bytes_sent": 11411456,
+  "bytes_received": 116263276,
+  "share": "http://www.speedtest.net/result/20048489863.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-20T13:46:02Z",
+  "recorded_at": "2026-12-20T13:51:02Z",
   "host": "r510"
 }
