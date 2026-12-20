@@ -1,24 +1,24 @@
 {
-  "download": 60534371.76572536,
-  "upload": 14534732.336417798,
-  "ping": 158.244,
+  "download": 25528527.792234525,
+  "upload": 8865630.378150558,
+  "ping": 163.737,
   "server": {
-    "url": "http://teste.facilitude.net.br:8080/speedtest/upload.php",
-    "lat": "-23.1864",
-    "lon": "-45.8786",
+    "url": "http://testevelocidade.l2kinternet.com.br:8080/speedtest/upload.php",
+    "lat": "-23.2237",
+    "lon": "-45.9009",
     "name": "S\u00e3o Jos\u00e9 dos Campos",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "Facilitude",
-    "id": "43275",
-    "host": "teste.facilitude.net.br:8080",
-    "d": 8828.84491913433,
-    "latency": 158.244
+    "sponsor": "L2K INTERNET",
+    "id": "59714",
+    "host": "testevelocidade.l2kinternet.com.br:8080",
+    "d": 8830.86716718357,
+    "latency": 163.737
   },
-  "timestamp": "2026-12-20T07:50:46.309928Z",
-  "bytes_sent": 18759680,
-  "bytes_received": 75922996,
-  "share": "http://www.speedtest.net/result/20047625457.png",
+  "timestamp": "2026-12-20T07:55:45.803424Z",
+  "bytes_sent": 12058624,
+  "bytes_received": 32378352,
+  "share": "http://www.speedtest.net/result/20047634855.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-20T07:51:15Z",
+  "recorded_at": "2026-12-20T07:56:13Z",
   "host": "r510"
 }
