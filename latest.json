@@ -1,24 +1,24 @@
 {
-  "download": 98525063.14328477,
-  "upload": 19129060.32657231,
-  "ping": 34.386,
+  "download": 92914764.5551456,
+  "upload": 18871143.778017484,
+  "ping": 34.098,
   "server": {
-    "url": "http://stkitchener.rogers.com:8080/speedtest/upload.php",
+    "url": "http://stkitchenerwireless.rogers.com:8080/speedtest/upload.php",
     "lat": "43.4500",
     "lon": "-80.4833",
     "name": "Kitchener, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "Rogers",
-    "id": "46809",
-    "host": "stkitchener.rogers.com:8080",
+    "sponsor": "Rogers Wireless",
+    "id": "46125",
+    "host": "stkitchenerwireless.rogers.com:8080",
     "d": 1293.3279230746614,
-    "latency": 34.386
+    "latency": 34.098
   },
-  "timestamp": "2026-12-20T20:05:51.692450Z",
-  "bytes_sent": 24059904,
-  "bytes_received": 123471248,
-  "share": "http://www.speedtest.net/result/20049553339.png",
+  "timestamp": "2026-12-20T20:10:51.691638Z",
+  "bytes_sent": 24256512,
+  "bytes_received": 116464134,
+  "share": "http://www.speedtest.net/result/20049565588.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-20T20:06:14Z",
+  "recorded_at": "2026-12-20T20:11:14Z",
   "host": "r510"
 }
