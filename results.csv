@@ -4409,3 +4409,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T18:35:51.995471Z,r510,47.116,65.101,22.783,69206,"Greenwood, SC",Brightspeed,"Greenwood, SC, US",,http://www.speedtest.net/result/20049326268.png
 2026-12-20T18:40:51.787209Z,r510,46.398,70.554,22.770,69206,"Greenwood, SC",Brightspeed,"Greenwood, SC, US",,http://www.speedtest.net/result/20049339461.png
 2026-12-20T18:45:52.314760Z,r510,49.351,19.590,22.079,69206,"Greenwood, SC",Brightspeed,"Greenwood, SC, US",,http://www.speedtest.net/result/20049352995.png
+2026-12-20T18:50:52.347295Z,r510,31.759,106.313,23.454,47348,"Woodstock, ON",Rogers Wireless,"Woodstock, ON, CA",,http://www.speedtest.net/result/20049364345.png
