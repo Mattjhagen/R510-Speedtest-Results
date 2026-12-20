@@ -4235,3 +4235,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T04:05:44.173061Z,r510,80.848,39.755,16.939,76214,San Cristóbal,INTERCEL,"San Cristóbal, GT",,http://www.speedtest.net/result/20047240049.png
 2026-12-20T04:10:43.770506Z,r510,79.966,35.064,19.178,76214,San Cristóbal,INTERCEL,"San Cristóbal, GT",,http://www.speedtest.net/result/20047247781.png
 2026-12-20T04:15:43.746777Z,r510,73.71,42.545,20.228,57123,Guatemala,Intertelco,"Guatemala, GT",,http://www.speedtest.net/result/20047256129.png
+2026-12-20T04:20:44.022033Z,r510,75.264,31.061,19.703,57123,Guatemala,Intertelco,"Guatemala, GT",,http://www.speedtest.net/result/20047263863.png
