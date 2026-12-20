@@ -4287,3 +4287,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T08:25:45.589920Z,r510,155.027,56.312,13.853,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/20047694444.png
 2026-12-20T08:30:45.772665Z,r510,163.503,31.505,13.271,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/20047704392.png
 2026-12-20T08:35:45.918604Z,r510,157.766,16.031,13.064,59198,Caraguatatuba,Seja Fibra Internet,"Caraguatatuba, BR",,http://www.speedtest.net/result/20047714159.png
+2026-12-20T08:40:45.737202Z,r510,159.873,21.705,11.035,59198,Caraguatatuba,Seja Fibra Internet,"Caraguatatuba, BR",,http://www.speedtest.net/result/20047724195.png
