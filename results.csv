@@ -4337,3 +4337,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T12:35:46.781286Z,r510,50.551,76.488,63.379,46711,"Tampa, FL",Hivelocity,"Tampa, FL, US",,http://www.speedtest.net/result/20048278629.png
 2026-12-20T12:40:46.605348Z,r510,49.744,97.112,63.525,46711,"Tampa, FL",Hivelocity,"Tampa, FL, US",,http://www.speedtest.net/result/20048291967.png
 2026-12-20T12:45:47.476372Z,r510,49.396,85.740,64.609,46711,"Tampa, FL",Hivelocity,"Tampa, FL, US",,http://www.speedtest.net/result/20048305834.png
+2026-12-20T12:50:47.496979Z,r510,48.133,74.328,60.292,74553,"Providence, RI",GONETSPEED,"Providence, RI, US",,http://www.speedtest.net/result/20048319133.png
