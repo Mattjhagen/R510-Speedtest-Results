@@ -1,24 +1,24 @@
 {
-  "download": 103817765.52782555,
-  "upload": 19315724.403377015,
-  "ping": 36.124,
+  "download": 102223517.36762777,
+  "upload": 19029726.409213677,
+  "ping": 33.221,
   "server": {
-    "url": "http://stkitchener.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.4500",
-    "lon": "-80.4833",
-    "name": "Kitchener, ON",
+    "url": "http://stwoodstockwireless.rogers.com:8080/speedtest/upload.php",
+    "lat": "43.1315",
+    "lon": "-80.7472",
+    "name": "Woodstock, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "Rogers",
-    "id": "46809",
-    "host": "stkitchener.rogers.com:8080",
-    "d": 1293.3279230746614,
-    "latency": 36.124
+    "sponsor": "Rogers Wireless",
+    "id": "47348",
+    "host": "stwoodstockwireless.rogers.com:8080",
+    "d": 1268.9778055270103,
+    "latency": 33.221
   },
-  "timestamp": "2026-12-20T20:50:52.410281Z",
-  "bytes_sent": 24322048,
-  "bytes_received": 130014608,
-  "share": "http://www.speedtest.net/result/20049659593.png",
+  "timestamp": "2026-12-20T20:55:52.527762Z",
+  "bytes_sent": 24625152,
+  "bytes_received": 129953168,
+  "share": "http://www.speedtest.net/result/20049670564.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-20T20:51:14Z",
+  "recorded_at": "2026-12-20T20:56:15Z",
   "host": "r510"
 }
