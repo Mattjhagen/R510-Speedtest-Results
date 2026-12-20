@@ -1,7 +1,7 @@
 {
-  "download": 47333778.52550365,
-  "upload": 19145418.179601625,
-  "ping": 73.355,
+  "download": 53120598.75317172,
+  "upload": 17255104.96272927,
+  "ping": 73.528,
   "server": {
     "url": "http://spb.intertelco.com.gt:8080/speedtest/upload.php",
     "lat": "14.6343",
@@ -13,12 +13,12 @@
     "id": "57123",
     "host": "spb.intertelco.com.gt:8080",
     "d": 3005.2321025986585,
-    "latency": 73.355
+    "latency": 73.528
   },
-  "timestamp": "2026-12-20T05:00:44.305683Z",
-  "bytes_sent": 24158208,
-  "bytes_received": 59383114,
-  "share": "http://www.speedtest.net/result/20047326783.png",
+  "timestamp": "2026-12-20T05:05:44.503668Z",
+  "bytes_sent": 21651456,
+  "bytes_received": 67010595,
+  "share": "http://www.speedtest.net/result/20047334828.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-20T05:01:37Z",
+  "recorded_at": "2026-12-20T05:06:38Z",
   "host": "r510"
 }
