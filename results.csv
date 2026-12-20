@@ -4310,3 +4310,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T10:20:45.897986Z,r510,51.103,75.912,62.048,46711,"Tampa, FL",Hivelocity,"Tampa, FL, US",,http://www.speedtest.net/result/20047945222.png
 2026-12-20T10:25:46.014032Z,r510,49.729,81.672,67.558,46711,"Tampa, FL",Hivelocity,"Tampa, FL, US",,http://www.speedtest.net/result/20047956601.png
 2026-12-20T10:30:46.442117Z,r510,49.959,75.913,66.380,46711,"Tampa, FL",Hivelocity,"Tampa, FL, US",,http://www.speedtest.net/result/20047968158.png
+2026-12-20T10:35:46.439638Z,r510,49.709,88.743,65.328,46711,"Tampa, FL",Hivelocity,"Tampa, FL, US",,http://www.speedtest.net/result/20047979830.png
