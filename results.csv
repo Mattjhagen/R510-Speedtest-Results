@@ -4218,3 +4218,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T02:40:44.303680Z,r510,36.878,90.963,23.893,36817,"New York, NY",Surfshark Ltd,"New York, NY, US",,http://www.speedtest.net/result/20047110762.png
 2026-12-20T02:45:43.629828Z,r510,41.907,88.458,23.575,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20047118659.png
 2026-12-20T02:50:43.827597Z,r510,37.593,83.093,24.716,36817,"New York, NY",Surfshark Ltd,"New York, NY, US",,http://www.speedtest.net/result/20047125759.png
+2026-12-20T02:55:44.297686Z,r510,36.456,97.544,24.147,36817,"New York, NY",Surfshark Ltd,"New York, NY, US",,http://www.speedtest.net/result/20047132920.png
