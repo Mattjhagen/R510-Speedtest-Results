@@ -1,7 +1,7 @@
 {
-  "download": 56311867.03120706,
-  "upload": 13852970.216009473,
-  "ping": 155.027,
+  "download": 31504921.185294107,
+  "upload": 13270587.310610633,
+  "ping": 163.503,
   "server": {
     "url": "http://teste.facilitude.net.br:8080/speedtest/upload.php",
     "lat": "-23.1864",
@@ -13,12 +13,12 @@
     "id": "43275",
     "host": "teste.facilitude.net.br:8080",
     "d": 8828.84491913433,
-    "latency": 155.027
+    "latency": 163.503
   },
-  "timestamp": "2026-12-20T08:25:45.589920Z",
-  "bytes_sent": 17653760,
-  "bytes_received": 70587956,
-  "share": "http://www.speedtest.net/result/20047694444.png",
+  "timestamp": "2026-12-20T08:30:45.772665Z",
+  "bytes_sent": 16809984,
+  "bytes_received": 39464432,
+  "share": "http://www.speedtest.net/result/20047704392.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-20T08:26:12Z",
+  "recorded_at": "2026-12-20T08:31:15Z",
   "host": "r510"
 }
