@@ -4445,3 +4445,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T21:35:52.947260Z,r510,34.241,95.995,18.866,47348,"Woodstock, ON",Rogers Wireless,"Woodstock, ON, CA",,http://www.speedtest.net/result/20049755748.png
 2026-12-20T21:40:53.006808Z,r510,32.617,106.785,18.127,47348,"Woodstock, ON",Rogers Wireless,"Woodstock, ON, CA",,http://www.speedtest.net/result/20049765671.png
 2026-12-20T21:45:53.068147Z,r510,33.285,108.148,17.673,47348,"Woodstock, ON",Rogers Wireless,"Woodstock, ON, CA",,http://www.speedtest.net/result/20049776144.png
+2026-12-20T21:50:53.104651Z,r510,93.681,104.425,17.841,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20049785826.png

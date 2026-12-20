@@ -1,24 +1,24 @@
 {
-  "download": 108148477.87511528,
-  "upload": 17673440.52728471,
-  "ping": 33.285,
+  "download": 104424712.23001024,
+  "upload": 17840678.44843964,
+  "ping": 93.681,
   "server": {
-    "url": "http://stwoodstockwireless.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.1315",
-    "lon": "-80.7472",
-    "name": "Woodstock, ON",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "Rogers Wireless",
-    "id": "47348",
-    "host": "stwoodstockwireless.rogers.com:8080",
-    "d": 1268.9778055270103,
-    "latency": 33.285
+    "url": "http://speedtest.chie.fdcservers.net:8080/speedtest/upload.php",
+    "lat": "41.8369",
+    "lon": "-87.6847",
+    "name": "Chicago, IL",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "fdcservers.net",
+    "id": "11750",
+    "host": "speedtest.chie.fdcservers.net:8080",
+    "d": 691.601103150883,
+    "latency": 93.681
   },
-  "timestamp": "2026-12-20T21:45:53.068147Z",
-  "bytes_sent": 22618112,
-  "bytes_received": 135636368,
-  "share": "http://www.speedtest.net/result/20049776144.png",
+  "timestamp": "2026-12-20T21:50:53.104651Z",
+  "bytes_sent": 22577152,
+  "bytes_received": 131322374,
+  "share": "http://www.speedtest.net/result/20049785826.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-20T21:46:15Z",
+  "recorded_at": "2026-12-20T21:51:15Z",
   "host": "r510"
 }
