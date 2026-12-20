@@ -4391,3 +4391,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T17:05:49.530923Z,r510,48.037,59.357,23.456,69206,"Greenwood, SC",Brightspeed,"Greenwood, SC, US",,http://www.speedtest.net/result/20049072506.png
 2026-12-20T17:10:50.196387Z,r510,46.736,58.310,24.875,69206,"Greenwood, SC",Brightspeed,"Greenwood, SC, US",,http://www.speedtest.net/result/20049086903.png
 2026-12-20T17:15:49.916226Z,r510,50.516,65.510,23.224,69206,"Greenwood, SC",Brightspeed,"Greenwood, SC, US",,http://www.speedtest.net/result/20049101970.png
+2026-12-20T17:20:50.492325Z,r510,47.246,56.049,21.514,69206,"Greenwood, SC",Brightspeed,"Greenwood, SC, US",,http://www.speedtest.net/result/20049116500.png
