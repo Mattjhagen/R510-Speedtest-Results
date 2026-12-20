@@ -1,7 +1,7 @@
 {
-  "download": 96505192.48697348,
-  "upload": 22908698.54505018,
-  "ping": 33.586,
+  "download": 102768154.46289426,
+  "upload": 23899243.549977526,
+  "ping": 32.829,
   "server": {
     "url": "http://stkitchenerwireless.rogers.com:8080/speedtest/upload.php",
     "lat": "43.4500",
@@ -13,12 +13,12 @@
     "id": "46125",
     "host": "stkitchenerwireless.rogers.com:8080",
     "d": 1293.3279230746614,
-    "latency": 33.586
+    "latency": 32.829
   },
-  "timestamp": "2026-12-20T19:55:52.553678Z",
-  "bytes_sent": 29122560,
-  "bytes_received": 120851978,
-  "share": "http://www.speedtest.net/result/20049528300.png",
+  "timestamp": "2026-12-20T20:00:52.520855Z",
+  "bytes_sent": 30105600,
+  "bytes_received": 128908688,
+  "share": "http://www.speedtest.net/result/20049540801.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-20T19:56:14Z",
+  "recorded_at": "2026-12-20T20:01:14Z",
   "host": "r510"
 }
