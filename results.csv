@@ -4267,3 +4267,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T06:45:44.793601Z,r510,74.476,35.848,18.677,57123,Guatemala,Intertelco,"Guatemala, GT",,http://www.speedtest.net/result/20047502466.png
 2026-12-20T06:50:44.536445Z,r510,188.698,27.360,4.094,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/20047510294.png
 2026-12-20T06:55:45.103790Z,r510,160.326,37.222,10.103,59198,Caraguatatuba,Seja Fibra Internet,"Caraguatatuba, BR",,http://www.speedtest.net/result/20047519099.png
+2026-12-20T07:00:45.500239Z,r510,159.237,23.243,10.573,59198,Caraguatatuba,Seja Fibra Internet,"Caraguatatuba, BR",,http://www.speedtest.net/result/20047528558.png
