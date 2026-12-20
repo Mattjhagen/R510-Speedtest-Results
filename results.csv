@@ -4265,3 +4265,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T06:35:45.113744Z,r510,78.444,57.071,19.468,57123,Guatemala,Intertelco,"Guatemala, GT",,http://www.speedtest.net/result/20047484321.png
 2026-12-20T06:40:45.322464Z,r510,84.49,52.700,22.172,57123,Guatemala,Intertelco,"Guatemala, GT",,http://www.speedtest.net/result/20047492989.png
 2026-12-20T06:45:44.793601Z,r510,74.476,35.848,18.677,57123,Guatemala,Intertelco,"Guatemala, GT",,http://www.speedtest.net/result/20047502466.png
+2026-12-20T06:50:44.536445Z,r510,188.698,27.360,4.094,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/20047510294.png
