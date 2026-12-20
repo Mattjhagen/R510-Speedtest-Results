@@ -4201,3 +4201,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T01:15:43.589161Z,r510,44.77,77.111,22.998,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20046986404.png
 2026-12-20T01:20:43.774991Z,r510,38.649,84.599,23.722,36817,"New York, NY",Surfshark Ltd,"New York, NY, US",,http://www.speedtest.net/result/20046993410.png
 2026-12-20T01:25:44.292520Z,r510,42.269,85.853,24.254,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20047000407.png
+2026-12-20T01:30:43.599212Z,r510,37.019,80.618,23.654,36817,"New York, NY",Surfshark Ltd,"New York, NY, US",,http://www.speedtest.net/result/20047007551.png
