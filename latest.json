@@ -1,7 +1,7 @@
 {
-  "download": 96252955.51370102,
-  "upload": 21836115.984649368,
-  "ping": 32.468,
+  "download": 102593608.41311999,
+  "upload": 23147392.593717188,
+  "ping": 32.458,
   "server": {
     "url": "http://stwoodstockwireless.rogers.com:8080/speedtest/upload.php",
     "lat": "43.1315",
@@ -13,12 +13,12 @@
     "id": "47348",
     "host": "stwoodstockwireless.rogers.com:8080",
     "d": 1268.9778055270103,
-    "latency": 32.468
+    "latency": 32.458
   },
-  "timestamp": "2026-12-20T19:40:52.005041Z",
-  "bytes_sent": 27795456,
-  "bytes_received": 120473882,
-  "share": "http://www.speedtest.net/result/20049491077.png",
+  "timestamp": "2026-12-20T19:45:52.537567Z",
+  "bytes_sent": 29057024,
+  "bytes_received": 128309354,
+  "share": "http://www.speedtest.net/result/20049503911.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-20T19:41:14Z",
+  "recorded_at": "2026-12-20T19:46:14Z",
   "host": "r510"
 }
