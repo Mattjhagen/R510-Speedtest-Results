@@ -4374,3 +4374,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T15:40:49.808766Z,r510,48.255,70.781,59.264,74553,"Providence, RI",GONETSPEED,"Providence, RI, US",,http://www.speedtest.net/result/20048816510.png
 2026-12-20T15:45:49.714190Z,r510,46.844,93.566,61.760,74553,"Providence, RI",GONETSPEED,"Providence, RI, US",,http://www.speedtest.net/result/20048832251.png
 2026-12-20T15:50:49.794527Z,r510,47.159,69.162,23.874,69206,"Greenwood, SC",Brightspeed,"Greenwood, SC, US",,http://www.speedtest.net/result/20048849054.png
+2026-12-20T15:55:49.755092Z,r510,48.357,68.996,24.296,69206,"Greenwood, SC",Brightspeed,"Greenwood, SC, US",,http://www.speedtest.net/result/20048864003.png
