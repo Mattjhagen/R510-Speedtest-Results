@@ -1,24 +1,24 @@
 {
-  "download": 95959064.90370372,
-  "upload": 23695088.16430371,
-  "ping": 31.67,
+  "download": 77566390.04681565,
+  "upload": 24179338.81539289,
+  "ping": 36.856,
   "server": {
-    "url": "http://speedtest.dfw.fdcservers.net:8080/speedtest/upload.php",
-    "lat": "32.7767",
-    "lon": "-96.7970",
-    "name": "Dallas, TX",
+    "url": "http://speedtest.surfshark.com:8080/speedtest/upload.php",
+    "lat": "40.7128",
+    "lon": "-74.0060",
+    "name": "New York, NY",
     "country": "United States",
     "cc": "US",
-    "sponsor": "fdcservers.net",
-    "id": "26652",
-    "host": "speedtest.dfw.fdcservers.net:8080",
-    "d": 944.4578611696227,
-    "latency": 31.67
+    "sponsor": "Surfshark Ltd",
+    "id": "36817",
+    "host": "speedtest.surfshark.com:8080",
+    "d": 1839.012047505879,
+    "latency": 36.856
   },
-  "timestamp": "2026-12-20T00:45:44.502723Z",
-  "bytes_sent": 29786112,
-  "bytes_received": 120198490,
-  "share": "http://www.speedtest.net/result/20046942350.png",
+  "timestamp": "2026-12-20T00:50:44.432466Z",
+  "bytes_sent": 30416896,
+  "bytes_received": 97392922,
+  "share": "http://www.speedtest.net/result/20046948869.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-20T00:46:36Z",
+  "recorded_at": "2026-12-20T00:51:07Z",
   "host": "r510"
 }

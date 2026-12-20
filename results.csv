@@ -4193,3 +4193,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T00:35:43.617082Z,r510,32.832,71.080,23.324,26652,"Dallas, TX",fdcservers.net,"Dallas, TX, US",,http://www.speedtest.net/result/20046927011.png
 2026-12-20T00:40:43.984093Z,r510,32.47,105.511,23.261,26652,"Dallas, TX",fdcservers.net,"Dallas, TX, US",,http://www.speedtest.net/result/20046934485.png
 2026-12-20T00:45:44.502723Z,r510,31.67,95.959,23.695,26652,"Dallas, TX",fdcservers.net,"Dallas, TX, US",,http://www.speedtest.net/result/20046942350.png
+2026-12-20T00:50:44.432466Z,r510,36.856,77.566,24.179,36817,"New York, NY",Surfshark Ltd,"New York, NY, US",,http://www.speedtest.net/result/20046948869.png
