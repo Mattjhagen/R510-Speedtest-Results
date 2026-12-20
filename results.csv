@@ -4367,3 +4367,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T15:05:50.274456Z,r510,101.856,15.479,35.500,74553,"Providence, RI",GONETSPEED,"Providence, RI, US",,http://www.speedtest.net/result/20048712317.png
 2026-12-20T15:10:49.803690Z,r510,51.446,93.254,62.575,74553,"Providence, RI",GONETSPEED,"Providence, RI, US",,http://www.speedtest.net/result/20048727006.png
 2026-12-20T15:15:49.708526Z,r510,47.504,86.765,56.622,74553,"Providence, RI",GONETSPEED,"Providence, RI, US",,http://www.speedtest.net/result/20048742597.png
+2026-12-20T15:20:49.713710Z,r510,47.536,85.157,58.177,74553,"Providence, RI",GONETSPEED,"Providence, RI, US",,http://www.speedtest.net/result/20048757353.png
