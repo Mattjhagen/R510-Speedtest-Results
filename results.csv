@@ -4281,3 +4281,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T07:55:45.803424Z,r510,163.737,25.529,8.866,59714,São José dos Campos,L2K INTERNET,"São José dos Campos, BR",,http://www.speedtest.net/result/20047634855.png
 2026-12-20T08:00:45.832732Z,r510,158.544,21.997,12.267,59198,Caraguatatuba,Seja Fibra Internet,"Caraguatatuba, BR",,http://www.speedtest.net/result/20047644734.png
 2026-12-20T08:05:46.168680Z,r510,156.809,37.926,15.741,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/20047654605.png
+2026-12-20T08:10:45.647868Z,r510,173.561,40.326,8.920,43275,São José dos Campos,Facilitude,"São José dos Campos, BR",,http://www.speedtest.net/result/20047664308.png
