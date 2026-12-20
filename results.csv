@@ -4229,3 +4229,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T03:35:43.554469Z,r510,43.065,83.354,23.969,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20047193074.png
 2026-12-20T03:40:43.823114Z,r510,37.262,77.296,19.622,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20047200518.png
 2026-12-20T03:45:44.089860Z,r510,41.56,99.015,22.946,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20047208573.png
+2026-12-20T03:50:44.456292Z,r510,81.645,43.485,19.692,76214,San Cristóbal,INTERCEL,"San Cristóbal, GT",,http://www.speedtest.net/result/20047216960.png
