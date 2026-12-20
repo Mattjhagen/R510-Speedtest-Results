@@ -1,24 +1,24 @@
 {
-  "download": 87145542.24359557,
-  "upload": 23254827.629562482,
-  "ping": 43.862,
+  "download": 83006406.86377318,
+  "upload": 24648643.989813194,
+  "ping": 36.387,
   "server": {
-    "url": "http://ewr.speedtest.contabo.net:8080/speedtest/upload.php",
-    "lat": "40.8356",
-    "lon": "-74.0857",
-    "name": "Carlstadt, NJ",
+    "url": "http://speedtest.surfshark.com:8080/speedtest/upload.php",
+    "lat": "40.7128",
+    "lon": "-74.0060",
+    "name": "New York, NY",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Contabo",
-    "id": "73509",
-    "host": "ewr.speedtest.contabo.net:8080",
-    "d": 1830.2803795402463,
-    "latency": 43.862
+    "sponsor": "Surfshark Ltd",
+    "id": "36817",
+    "host": "speedtest.surfshark.com:8080",
+    "d": 1839.012047505879,
+    "latency": 36.387
   },
-  "timestamp": "2026-12-20T01:45:44.521646Z",
-  "bytes_sent": 29114368,
-  "bytes_received": 109429748,
-  "share": "http://www.speedtest.net/result/20047029796.png",
+  "timestamp": "2026-12-20T01:50:43.713715Z",
+  "bytes_sent": 30982144,
+  "bytes_received": 103838708,
+  "share": "http://www.speedtest.net/result/20047037053.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-20T01:46:07Z",
+  "recorded_at": "2026-12-20T01:51:07Z",
   "host": "r510"
 }
