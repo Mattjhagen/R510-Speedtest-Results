@@ -4189,3 +4189,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T00:15:43.692570Z,r510,31.787,104.000,23.719,26652,"Dallas, TX",fdcservers.net,"Dallas, TX, US",,http://www.speedtest.net/result/20046897611.png
 2026-12-20T00:20:43.834306Z,r510,32.091,110.591,23.968,26652,"Dallas, TX",fdcservers.net,"Dallas, TX, US",,http://www.speedtest.net/result/20046905054.png
 2026-12-20T00:25:43.960217Z,r510,36.572,79.801,3.444,26652,"Dallas, TX",fdcservers.net,"Dallas, TX, US",,http://www.speedtest.net/result/20046912410.png
+2026-12-20T00:30:44.455170Z,r510,34.139,94.412,16.529,26652,"Dallas, TX",fdcservers.net,"Dallas, TX, US",,http://www.speedtest.net/result/20046919813.png
