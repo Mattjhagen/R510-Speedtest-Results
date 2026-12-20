@@ -4220,3 +4220,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-20T02:50:43.827597Z,r510,37.593,83.093,24.716,36817,"New York, NY",Surfshark Ltd,"New York, NY, US",,http://www.speedtest.net/result/20047125759.png
 2026-12-20T02:55:44.297686Z,r510,36.456,97.544,24.147,36817,"New York, NY",Surfshark Ltd,"New York, NY, US",,http://www.speedtest.net/result/20047132920.png
 2026-12-20T03:00:43.706306Z,r510,45.777,85.444,22.759,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20047140746.png
+2026-12-20T03:05:43.818402Z,r510,47.26,74.779,21.512,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20047148142.png
