@@ -4576,3 +4576,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T08:30:56.086771Z,r510,36.936,96.053,23.348,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20051010235.png
 2026-12-21T08:35:56.346616Z,r510,36.27,76.687,24.237,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20051023377.png
 2026-12-21T08:40:55.760829Z,r510,39.647,66.420,24.056,55537,"Edison, NJ",NovoServe LLC,"Edison, NJ, US",,http://www.speedtest.net/result/20051036532.png
+2026-12-21T08:45:56.247932Z,r510,39.116,79.671,23.752,55537,"Edison, NJ",NovoServe LLC,"Edison, NJ, US",,http://www.speedtest.net/result/20051050409.png
