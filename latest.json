@@ -1,24 +1,24 @@
 {
-  "download": 81607647.35647652,
-  "upload": 24678541.0166579,
-  "ping": 58.265,
+  "download": 84112687.1711192,
+  "upload": 24560335.088173687,
+  "ping": 46.824,
   "server": {
-    "url": "http://speedtest.epbfi.com:8080/speedtest/upload.php",
-    "lat": "35.0456",
-    "lon": "-85.3097",
-    "name": "Chattanooga, TN",
+    "url": "http://falspeedtest1.epbfi.com:8080/speedtest/upload.php",
+    "lat": "35.2057",
+    "lon": "-85.2526",
+    "name": "Falling Water, TN",
     "country": "United States",
     "cc": "US",
     "sponsor": "EPB",
-    "id": "3965",
-    "host": "speedtest.epbfi.com:8080",
-    "d": 1157.203831437759,
-    "latency": 58.265
+    "id": "64453",
+    "host": "falspeedtest1.epbfi.com:8080",
+    "d": 1149.9441073553678,
+    "latency": 46.824
   },
-  "timestamp": "2026-12-21T15:20:57.617651Z",
-  "bytes_sent": 31145984,
-  "bytes_received": 102152062,
-  "share": "http://www.speedtest.net/result/20052371565.png",
+  "timestamp": "2026-12-21T15:25:57.936463Z",
+  "bytes_sent": 31088640,
+  "bytes_received": 105319176,
+  "share": "http://www.speedtest.net/result/20052390303.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-21T15:21:50Z",
+  "recorded_at": "2026-12-21T15:26:50Z",
   "host": "r510"
 }
