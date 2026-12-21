@@ -4517,3 +4517,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T03:35:55.212139Z,r510,43.615,97.611,23.230,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20050364059.png
 2026-12-21T03:40:54.989858Z,r510,45.409,87.524,23.215,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20050372874.png
 2026-12-21T03:45:54.761763Z,r510,44.963,92.314,23.913,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20050382413.png
+2026-12-21T03:50:55.482641Z,r510,156.835,26.028,11.003,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20050391220.png
