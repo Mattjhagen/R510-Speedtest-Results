@@ -4522,3 +4522,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T04:00:55.093564Z,r510,154.118,26.747,9.562,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20050409757.png
 2026-12-21T04:05:55.143273Z,r510,157.181,22.856,9.984,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20050418916.png
 2026-12-21T04:10:55.184401Z,r510,169.944,24.618,10.004,8412,Lorena,Velloznet,"Lorena, BR",,http://www.speedtest.net/result/20050428200.png
+2026-12-21T04:15:54.737757Z,r510,152.91,29.838,10.586,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20050438009.png
