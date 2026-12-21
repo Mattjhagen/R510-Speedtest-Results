@@ -4626,3 +4626,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T12:40:57.403193Z,r510,23.34,114.287,24.187,8705,"Chicago, IL",Sparklight,"Chicago, IL, US",,http://www.speedtest.net/result/20051763979.png
 2026-12-21T12:45:57.270557Z,r510,22.785,113.825,23.707,8705,"Chicago, IL",Sparklight,"Chicago, IL, US",,http://www.speedtest.net/result/20051781726.png
 2026-12-21T12:50:57.268423Z,r510,41.899,85.577,23.674,64453,"Falling Water, TN",EPB,"Falling Water, TN, US",,http://www.speedtest.net/result/20051799270.png
+2026-12-21T12:55:56.856828Z,r510,42.822,83.492,23.685,64453,"Falling Water, TN",EPB,"Falling Water, TN, US",,http://www.speedtest.net/result/20051816889.png
