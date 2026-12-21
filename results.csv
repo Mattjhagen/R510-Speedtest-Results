@@ -4735,3 +4735,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T21:45:59.688022Z,r510,29.406,103.401,23.492,15606,"Waterloo, IA",Waterloo Fiber,"Waterloo, IA, US",,http://www.speedtest.net/result/20053617977.png
 2026-12-21T21:50:59.857101Z,r510,44.55,87.129,23.085,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/20053629383.png
 2026-12-21T21:55:59.874141Z,r510,42.488,89.827,23.541,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/20053640717.png
+2026-12-21T22:00:59.579359Z,r510,43.05,92.172,23.230,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/20053652121.png
