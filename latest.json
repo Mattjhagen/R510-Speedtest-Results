@@ -1,24 +1,24 @@
 {
-  "download": 88421861.57099435,
-  "upload": 22953644.28210257,
-  "ping": 41.798,
+  "download": 83608404.36121424,
+  "upload": 26493969.615389645,
+  "ping": 63.267,
   "server": {
-    "url": "http://falspeedtest1.epbfi.com:8080/speedtest/upload.php",
-    "lat": "35.2057",
-    "lon": "-85.2526",
-    "name": "Falling Water, TN",
+    "url": "http://speedtest3.ptd.net:8080/speedtest/upload.php",
+    "lat": "40.8015",
+    "lon": "-75.6102",
+    "name": "Palmerton, PA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "EPB",
-    "id": "64453",
-    "host": "falspeedtest1.epbfi.com:8080",
-    "d": 1149.9441073553678,
-    "latency": 41.798
+    "sponsor": "PenTeleData",
+    "id": "75845",
+    "host": "speedtest3.ptd.net:8080",
+    "d": 1703.9585894211884,
+    "latency": 63.267
   },
-  "timestamp": "2026-12-21T15:45:58.338968Z",
-  "bytes_sent": 29646848,
-  "bytes_received": 110818056,
-  "share": "http://www.speedtest.net/result/20052465398.png",
+  "timestamp": "2026-12-21T15:50:58.031663Z",
+  "bytes_sent": 33300480,
+  "bytes_received": 104773502,
+  "share": "http://www.speedtest.net/result/20052482118.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-21T15:46:51Z",
+  "recorded_at": "2026-12-21T15:51:20Z",
   "host": "r510"
 }
