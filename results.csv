@@ -4474,3 +4474,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T00:00:53.438406Z,r510,27.685,89.920,18.597,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20050004386.png
 2026-12-21T00:05:53.265611Z,r510,22.056,108.142,14.854,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20050012102.png
 2026-12-21T00:10:53.057489Z,r510,93.659,82.368,19.007,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20050019691.png
+2026-12-21T00:15:53.229199Z,r510,21.271,102.680,20.327,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20050027752.png
