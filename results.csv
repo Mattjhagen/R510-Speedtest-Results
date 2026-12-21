@@ -4487,3 +4487,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T01:05:53.463687Z,r510,58.287,94.306,23.386,17170,"Tampa, FL",Spectrum,"Tampa, FL, US",,http://www.speedtest.net/result/20050104813.png
 2026-12-21T01:10:53.358930Z,r510,44.752,96.366,23.808,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20050112995.png
 2026-12-21T01:15:53.282322Z,r510,47.21,87.786,23.172,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20050121824.png
+2026-12-21T01:20:52.964480Z,r510,46.004,82.763,23.259,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20050130022.png
