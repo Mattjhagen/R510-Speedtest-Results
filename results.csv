@@ -4541,3 +4541,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T05:35:54.750834Z,r510,171.194,26.426,12.399,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20050595501.png
 2026-12-21T05:40:55.157764Z,r510,167.012,20.883,12.493,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20050605742.png
 2026-12-21T05:45:54.626660Z,r510,163.533,42.414,12.665,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20050616600.png
+2026-12-21T05:50:55.273789Z,r510,179.976,22.473,11.232,20459,Guaratinguetá,Provale Telecom,"Guaratinguetá, BR",,http://www.speedtest.net/result/20050626679.png
