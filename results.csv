@@ -4663,3 +4663,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T15:45:58.338968Z,r510,41.798,88.422,22.954,64453,"Falling Water, TN",EPB,"Falling Water, TN, US",,http://www.speedtest.net/result/20052465398.png
 2026-12-21T15:50:58.031663Z,r510,63.267,83.608,26.494,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20052482118.png
 2026-12-21T15:55:57.997635Z,r510,64.025,74.607,26.744,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20052500791.png
+2026-12-21T16:00:57.648657Z,r510,74.628,80.022,27.671,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20052519283.png
