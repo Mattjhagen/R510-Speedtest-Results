@@ -4745,3 +4745,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T22:36:00.097751Z,r510,42.136,91.249,23.565,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/20053727319.png
 2026-12-21T22:40:59.562053Z,r510,42.716,92.995,24.037,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/20053737446.png
 2026-12-21T22:46:00.080009Z,r510,45.427,59.912,23.109,70055,"Charlottesville, VA",Brightspeed,"Charlottesville, VA, US",,http://www.speedtest.net/result/20053748102.png
+2026-12-21T22:50:59.807229Z,r510,43.703,86.210,23.723,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/20053757738.png
