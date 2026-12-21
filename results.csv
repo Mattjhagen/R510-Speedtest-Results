@@ -4653,3 +4653,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T14:55:58.086406Z,r510,41.951,96.349,23.357,3965,"Chattanooga, TN",EPB,"Chattanooga, TN, US",,http://www.speedtest.net/result/20052276019.png
 2026-12-21T15:00:57.618037Z,r510,41.527,81.518,23.808,3965,"Chattanooga, TN",EPB,"Chattanooga, TN, US",,http://www.speedtest.net/result/20052295316.png
 2026-12-21T15:05:58.279679Z,r510,42.398,81.028,23.121,3965,"Chattanooga, TN",EPB,"Chattanooga, TN, US",,http://www.speedtest.net/result/20052314431.png
+2026-12-21T15:10:58.015506Z,r510,48.846,93.576,61.643,52275,"Atlanta, GA",Prestige Technology Systems,"Atlanta, GA, US",,http://www.speedtest.net/result/20052332885.png
