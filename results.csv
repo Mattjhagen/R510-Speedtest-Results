@@ -4554,3 +4554,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T06:40:55.785170Z,r510,164.796,30.269,9.436,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20050736191.png
 2026-12-21T06:45:56.035269Z,r510,164.293,19.569,12.113,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20050748229.png
 2026-12-21T06:50:56.506526Z,r510,39.569,85.317,24.458,55537,"Edison, NJ",NovoServe LLC,"Edison, NJ, US",,http://www.speedtest.net/result/20050760824.png
+2026-12-21T06:55:55.974277Z,r510,41.222,79.864,23.559,55537,"Edison, NJ",NovoServe LLC,"Edison, NJ, US",,http://www.speedtest.net/result/20050772452.png
