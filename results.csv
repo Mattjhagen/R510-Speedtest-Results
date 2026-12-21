@@ -4644,3 +4644,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T14:10:57.820689Z,r510,42.225,90.429,22.960,64453,"Falling Water, TN",EPB,"Falling Water, TN, US",,http://www.speedtest.net/result/20052099872.png
 2026-12-21T14:15:58.313469Z,r510,41.275,88.824,23.036,3965,"Chattanooga, TN",EPB,"Chattanooga, TN, US",,http://www.speedtest.net/result/20052120118.png
 2026-12-21T14:20:57.617355Z,r510,42.069,85.222,23.612,64453,"Falling Water, TN",EPB,"Falling Water, TN, US",,http://www.speedtest.net/result/20052139812.png
+2026-12-21T14:25:58.100873Z,r510,43.919,78.306,24.239,3965,"Chattanooga, TN",EPB,"Chattanooga, TN, US",,http://www.speedtest.net/result/20052159659.png
