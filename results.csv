@@ -4533,3 +4533,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T04:55:55.250232Z,r510,155.981,28.904,10.488,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20050514945.png
 2026-12-21T05:00:54.799040Z,r510,155.123,27.907,11.704,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20050524784.png
 2026-12-21T05:05:54.634009Z,r510,163.308,18.111,11.355,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20050534824.png
+2026-12-21T05:10:54.982206Z,r510,166.024,43.548,10.967,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20050544736.png
