@@ -4699,3 +4699,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T18:45:59.069365Z,r510,57.681,62.409,25.603,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20053104126.png
 2026-12-21T18:50:58.689649Z,r510,27.719,104.507,23.342,15606,"Waterloo, IA",Waterloo Fiber,"Waterloo, IA, US",,http://www.speedtest.net/result/20053119980.png
 2026-12-21T18:55:59.381896Z,r510,27.507,98.867,23.515,15606,"Waterloo, IA",Waterloo Fiber,"Waterloo, IA, US",,http://www.speedtest.net/result/20053136051.png
+2026-12-21T19:00:59.491564Z,r510,26.659,103.451,23.637,15606,"Waterloo, IA",Waterloo Fiber,"Waterloo, IA, US",,http://www.speedtest.net/result/20053151842.png

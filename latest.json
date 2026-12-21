@@ -1,7 +1,7 @@
 {
-  "download": 98866549.099322,
-  "upload": 23514938.484841798,
-  "ping": 27.507,
+  "download": 103450666.49926518,
+  "upload": 23637298.464940578,
+  "ping": 26.659,
   "server": {
     "url": "http://speedtest.waterloofiber.com:8080/speedtest/upload.php",
     "lat": "42.4928",
@@ -13,12 +13,12 @@
     "id": "15606",
     "host": "speedtest.waterloofiber.com:8080",
     "d": 330.1030374373792,
-    "latency": 27.507
+    "latency": 26.659
   },
-  "timestamp": "2026-12-21T18:55:59.381896Z",
-  "bytes_sent": 29589504,
-  "bytes_received": 124265636,
-  "share": "http://www.speedtest.net/result/20053136051.png",
+  "timestamp": "2026-12-21T19:00:59.491564Z",
+  "bytes_sent": 29843456,
+  "bytes_received": 129553808,
+  "share": "http://www.speedtest.net/result/20053151842.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-21T18:56:21Z",
+  "recorded_at": "2026-12-21T19:01:21Z",
   "host": "r510"
 }
