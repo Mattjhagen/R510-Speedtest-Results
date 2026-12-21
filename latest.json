@@ -1,24 +1,24 @@
 {
-  "download": 63058639.20742466,
-  "upload": 23646281.09137562,
-  "ping": 44.96,
+  "download": 86094728.5147864,
+  "upload": 24152233.467301175,
+  "ping": 47.651,
   "server": {
-    "url": "http://chvl-speedtest-02.brightspeed.com:8080/speedtest/upload.php",
-    "lat": "38.0293",
-    "lon": "-78.4767",
-    "name": "Charlottesville, VA",
+    "url": "http://ashburn02.speedtest.windstream.net:8080/speedtest/upload.php",
+    "lat": "39.0516",
+    "lon": "-77.4832",
+    "name": "Ashburn, VA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Brightspeed",
-    "id": "70055",
-    "host": "chvl-speedtest-02.brightspeed.com:8080",
-    "d": 1536.3077840882825,
-    "latency": 44.96
+    "sponsor": "Uniti",
+    "id": "17383",
+    "host": "ashburn02.speedtest.windstream.net:8080",
+    "d": 1586.1399766794157,
+    "latency": 47.651
   },
-  "timestamp": "2026-12-21T23:36:01.282587Z",
-  "bytes_sent": 29663232,
-  "bytes_received": 79035462,
-  "share": "http://www.speedtest.net/result/20053840896.png",
+  "timestamp": "2026-12-21T23:41:00.926052Z",
+  "bytes_sent": 30343168,
+  "bytes_received": 107929882,
+  "share": "http://www.speedtest.net/result/20053849659.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-21T23:36:24Z",
+  "recorded_at": "2026-12-21T23:41:23Z",
   "host": "r510"
 }
