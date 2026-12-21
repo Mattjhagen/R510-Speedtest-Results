@@ -4702,3 +4702,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T19:00:59.491564Z,r510,26.659,103.451,23.637,15606,"Waterloo, IA",Waterloo Fiber,"Waterloo, IA, US",,http://www.speedtest.net/result/20053151842.png
 2026-12-21T19:05:59.754827Z,r510,26.824,98.556,23.121,15606,"Waterloo, IA",Waterloo Fiber,"Waterloo, IA, US",,http://www.speedtest.net/result/20053167606.png
 2026-12-21T19:11:00.450291Z,r510,26.878,102.361,22.674,15606,"Waterloo, IA",Waterloo Fiber,"Waterloo, IA, US",,http://www.speedtest.net/result/20053183112.png
+2026-12-21T19:15:59.764646Z,r510,32.778,103.138,24.252,15606,"Waterloo, IA",Waterloo Fiber,"Waterloo, IA, US",,http://www.speedtest.net/result/20053198965.png
