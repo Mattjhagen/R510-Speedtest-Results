@@ -4572,3 +4572,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-21T08:10:56.385485Z,r510,38.638,78.867,24.108,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20050958330.png
 2026-12-21T08:15:55.712968Z,r510,37.412,92.631,24.135,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20050971696.png
 2026-12-21T08:20:55.972828Z,r510,40.932,73.566,23.891,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20050984424.png
+2026-12-21T08:25:56.350511Z,r510,36.676,80.247,23.061,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20050997193.png
