@@ -1,24 +1,24 @@
 {
-  "download": 69534985.73027836,
-  "upload": 24740490.364637982,
-  "ping": 41.503,
+  "download": 78074853.60359532,
+  "upload": 24134890.24652526,
+  "ping": 36.159,
   "server": {
-    "url": "http://speedtest.us.novoserve.com:8080/speedtest/upload.php",
-    "lat": "40.5187",
-    "lon": "-74.4121",
-    "name": "Edison, NJ",
+    "url": "http://ewr.speedtest.contabo.net:8080/speedtest/upload.php",
+    "lat": "40.8356",
+    "lon": "-74.0857",
+    "name": "Carlstadt, NJ",
     "country": "United States",
     "cc": "US",
-    "sponsor": "NovoServe LLC",
-    "id": "55537",
-    "host": "speedtest.us.novoserve.com:8080",
-    "d": 1808.6910815042193,
-    "latency": 41.503
+    "sponsor": "Contabo",
+    "id": "73509",
+    "host": "ewr.speedtest.contabo.net:8080",
+    "d": 1830.2803795402463,
+    "latency": 36.159
   },
-  "timestamp": "2026-12-21T07:50:55.979868Z",
-  "bytes_sent": 31186944,
-  "bytes_received": 87243116,
-  "share": "http://www.speedtest.net/result/20050907175.png",
+  "timestamp": "2026-12-21T07:55:56.455371Z",
+  "bytes_sent": 30318592,
+  "bytes_received": 97891728,
+  "share": "http://www.speedtest.net/result/20050919682.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-21T07:51:48Z",
+  "recorded_at": "2026-12-21T07:56:48Z",
   "host": "r510"
 }
