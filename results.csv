@@ -5018,3 +5018,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-22T21:54:29.422970Z,r510,26.59,102.252,23.047,69530,"Cameron, MO",Brightspeed,"Cameron, MO, US",,http://www.speedtest.net/result/20057465799.png
 2026-12-22T21:59:28.976266Z,r510,41.707,82.215,23.528,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20057476971.png
 2026-12-22T22:04:29.002440Z,r510,42.516,91.537,24.366,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20057488515.png
+2026-12-22T22:09:29.346243Z,r510,43.848,80.211,23.205,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20057499283.png
