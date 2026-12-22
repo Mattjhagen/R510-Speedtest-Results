@@ -4908,3 +4908,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-22T12:44:23.988497Z,r510,43.706,65.789,18.399,30514,"New York, NY",Optimum Online,"New York, NY, US",,http://www.speedtest.net/result/20055645377.png
 2026-12-22T12:49:23.843942Z,r510,45.03,103.966,16.599,30514,"New York, NY",Optimum Online,"New York, NY, US",,http://www.speedtest.net/result/20055662395.png
 2026-12-22T12:54:23.485556Z,r510,46.788,97.857,18.782,30514,"New York, NY",Optimum Online,"New York, NY, US",,http://www.speedtest.net/result/20055679699.png
+2026-12-22T12:59:24.102587Z,r510,43.13,70.791,23.949,3965,"Chattanooga, TN",EPB,"Chattanooga, TN, US",,http://www.speedtest.net/result/20055696113.png

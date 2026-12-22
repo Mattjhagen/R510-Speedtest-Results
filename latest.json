@@ -1,24 +1,24 @@
 {
-  "download": 97857012.85121477,
-  "upload": 18782371.15233435,
-  "ping": 46.788,
+  "download": 70790745.8664713,
+  "upload": 23948997.447663747,
+  "ping": 43.13,
   "server": {
-    "url": "http://speedgauge2.optonline.net:8080/speedtest/upload.php",
-    "lat": "40.7127",
-    "lon": "-74.0059",
-    "name": "New York, NY",
+    "url": "http://speedtest.epbfi.com:8080/speedtest/upload.php",
+    "lat": "35.0456",
+    "lon": "-85.3097",
+    "name": "Chattanooga, TN",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Optimum Online",
-    "id": "30514",
-    "host": "speedgauge2.optonline.net:8080",
-    "d": 1839.022122284477,
-    "latency": 46.788
+    "sponsor": "EPB",
+    "id": "3965",
+    "host": "speedtest.epbfi.com:8080",
+    "d": 1157.203831437759,
+    "latency": 43.13
   },
-  "timestamp": "2026-12-22T12:54:23.485556Z",
-  "bytes_sent": 3424256,
-  "bytes_received": 122872996,
-  "share": "http://www.speedtest.net/result/20055679699.png",
+  "timestamp": "2026-12-22T12:59:24.102587Z",
+  "bytes_sent": 30769152,
+  "bytes_received": 88973182,
+  "share": "http://www.speedtest.net/result/20055696113.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-22T12:55:07Z",
+  "recorded_at": "2026-12-22T12:59:47Z",
   "host": "r510"
 }
