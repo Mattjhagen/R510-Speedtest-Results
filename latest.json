@@ -1,24 +1,24 @@
 {
-  "download": 92280593.87633155,
-  "upload": 23483290.67809147,
-  "ping": 43.347,
+  "download": 21284797.707220048,
+  "upload": 3613426.2852663146,
+  "ping": 52.446,
   "server": {
-    "url": "http://ashburn02.speedtest.windstream.net:8080/speedtest/upload.php",
-    "lat": "39.0516",
-    "lon": "-77.4832",
-    "name": "Ashburn, VA",
+    "url": "http://speedtestmiabr.telxius.com:8080/speedtest/upload.php",
+    "lat": "25.7878",
+    "lon": "-80.2242",
+    "name": "Miami, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Uniti",
-    "id": "17383",
-    "host": "ashburn02.speedtest.windstream.net:8080",
-    "d": 1586.1399766794157,
-    "latency": 43.347
+    "sponsor": "Telxius",
+    "id": "69408",
+    "host": "speedtestmiabr.telxius.com:8080",
+    "d": 2246.7351862895885,
+    "latency": 52.446
   },
-  "timestamp": "2026-12-22T00:46:01.409275Z",
-  "bytes_sent": 29589504,
-  "bytes_received": 115770768,
-  "share": "http://www.speedtest.net/result/20053962255.png",
+  "timestamp": "2026-12-22T00:51:01.138592Z",
+  "bytes_sent": 4882432,
+  "bytes_received": 26750505,
+  "share": "http://www.speedtest.net/result/20053970756.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-22T00:46:24Z",
+  "recorded_at": "2026-12-22T00:51:27Z",
   "host": "r510"
 }
