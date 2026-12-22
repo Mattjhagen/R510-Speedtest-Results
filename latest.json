@@ -1,24 +1,24 @@
 {
-  "download": 74831673.28549822,
-  "upload": 24045628.968735714,
-  "ping": 41.715,
+  "download": 23652616.341544643,
+  "upload": 21528209.692291256,
+  "ping": 43.571,
   "server": {
-    "url": "http://speedtest.epbfi.com:8080/speedtest/upload.php",
-    "lat": "35.0456",
-    "lon": "-85.3097",
-    "name": "Chattanooga, TN",
+    "url": "http://ookla3.eaglecable.net:8080/speedtest/upload.php",
+    "lat": "39.9612",
+    "lon": "-82.9988",
+    "name": "Central City, NE",
     "country": "United States",
     "cc": "US",
-    "sponsor": "EPB",
-    "id": "3965",
-    "host": "speedtest.epbfi.com:8080",
-    "d": 1157.203831437759,
-    "latency": 41.715
+    "sponsor": "Vyve Broadband",
+    "id": "37261",
+    "host": "ookla3.eaglecable.net:8080",
+    "d": 1102.4297743880434,
+    "latency": 43.571
   },
-  "timestamp": "2026-12-22T15:54:24.884929Z",
-  "bytes_sent": 30195712,
-  "bytes_received": 93788348,
-  "share": "http://www.speedtest.net/result/20056363195.png",
+  "timestamp": "2026-12-22T15:59:25.232979Z",
+  "bytes_sent": 27262976,
+  "bytes_received": 29726192,
+  "share": "http://www.speedtest.net/result/20056379805.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-22T15:54:47Z",
+  "recorded_at": "2026-12-22T15:59:48Z",
   "host": "r510"
 }
