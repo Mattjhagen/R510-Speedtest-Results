@@ -4946,3 +4946,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-22T15:54:24.884929Z,r510,41.715,74.832,24.046,3965,"Chattanooga, TN",EPB,"Chattanooga, TN, US",,http://www.speedtest.net/result/20056363195.png
 2026-12-22T15:59:25.232979Z,r510,43.571,23.653,21.528,37261,"Central City, NE",Vyve Broadband,"Central City, NE, US",,http://www.speedtest.net/result/20056379805.png
 2026-12-22T16:04:25.431168Z,r510,42.872,17.629,20.520,37261,"Central City, NE",Vyve Broadband,"Central City, NE, US",,http://www.speedtest.net/result/20056398948.png
+2026-12-22T16:09:25.304109Z,r510,45.101,24.809,19.803,37261,"Central City, NE",Vyve Broadband,"Central City, NE, US",,http://www.speedtest.net/result/20056417581.png
