@@ -4835,3 +4835,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-22T06:39:21.375973Z,r510,63.623,55.493,20.770,38963,Mexico City,AxtelNetworks,"Mexico City, MX",,http://www.speedtest.net/result/20054635201.png
 2026-12-22T06:44:21.484194Z,r510,61.351,73.425,19.945,61292,Tlalnepantla,Megacable,"Tlalnepantla, MX",,http://www.speedtest.net/result/20054646771.png
 2026-12-22T06:49:22.288489Z,r510,62.464,52.735,20.418,61292,Tlalnepantla,Megacable,"Tlalnepantla, MX",,http://www.speedtest.net/result/20054658060.png
+2026-12-22T06:54:22.328935Z,r510,45.553,92.298,23.974,27833,"Charlotte, NC",Uniti,"Charlotte, NC, US",,http://www.speedtest.net/result/20054669466.png
