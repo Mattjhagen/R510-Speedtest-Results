@@ -4782,3 +4782,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-22T01:41:01.439953Z,r510,54.733,24.702,3.751,69408,"Miami, FL",Telxius,"Miami, FL, US",,http://www.speedtest.net/result/20054059033.png
 2026-12-22T01:46:01.024774Z,r510,54.303,9.126,5.845,69408,"Miami, FL",Telxius,"Miami, FL, US",,http://www.speedtest.net/result/20054068473.png
 2026-12-22T01:51:01.329957Z,r510,52.044,34.326,5.717,69408,"Miami, FL",Telxius,"Miami, FL, US",,http://www.speedtest.net/result/20054077438.png
+2026-12-22T01:56:00.844993Z,r510,55.747,31.796,4.889,69408,"Miami, FL",Telxius,"Miami, FL, US",,http://www.speedtest.net/result/20054086355.png
