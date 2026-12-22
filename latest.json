@@ -1,7 +1,7 @@
 {
-  "download": 57529868.56954703,
-  "upload": 21637584.587678228,
-  "ping": 62.824,
+  "download": 52296121.91207865,
+  "upload": 22540259.245812617,
+  "ping": 62.608,
   "server": {
     "url": "http://mivelocidadmex.axtel.com.mx:8080/speedtest/upload.php",
     "lat": "19.4326",
@@ -13,12 +13,12 @@
     "id": "38963",
     "host": "mivelocidadmex.axtel.com.mx:8080",
     "d": 2443.9144005475628,
-    "latency": 62.824
+    "latency": 62.608
   },
-  "timestamp": "2026-12-22T05:24:20.282239Z",
-  "bytes_sent": 27205632,
-  "bytes_received": 72121096,
-  "share": "http://www.speedtest.net/result/20054475927.png",
+  "timestamp": "2026-12-22T05:29:20.161405Z",
+  "bytes_sent": 28368896,
+  "bytes_received": 65666295,
+  "share": "http://www.speedtest.net/result/20054486302.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-22T05:24:43Z",
+  "recorded_at": "2026-12-22T05:29:43Z",
   "host": "r510"
 }
