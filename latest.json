@@ -1,24 +1,24 @@
 {
-  "download": 53251824.36085928,
-  "upload": 22839814.4275266,
-  "ping": 62.398,
+  "download": 55493048.38932475,
+  "upload": 20769871.65565895,
+  "ping": 63.623,
   "server": {
-    "url": "http://speedtest.tlnt.megared.net.mx:8080/speedtest/upload.php",
-    "lat": "19.5367",
-    "lon": "-99.1947",
-    "name": "Tlalnepantla",
+    "url": "http://mivelocidadmex.axtel.com.mx:8080/speedtest/upload.php",
+    "lat": "19.4326",
+    "lon": "-99.1332",
+    "name": "Mexico City",
     "country": "Mexico",
     "cc": "MX",
-    "sponsor": "Megacable",
-    "id": "61292",
-    "host": "speedtest.tlnt.megared.net.mx:8080",
-    "d": 2433.1379709282755,
-    "latency": 62.398
+    "sponsor": "AxtelNetworks",
+    "id": "38963",
+    "host": "mivelocidadmex.axtel.com.mx:8080",
+    "d": 2443.9144005475628,
+    "latency": 63.623
   },
-  "timestamp": "2026-12-22T06:34:21.304336Z",
-  "bytes_sent": 29753344,
-  "bytes_received": 66688976,
-  "share": "http://www.speedtest.net/result/20054624376.png",
+  "timestamp": "2026-12-22T06:39:21.375973Z",
+  "bytes_sent": 26132480,
+  "bytes_received": 69537099,
+  "share": "http://www.speedtest.net/result/20054635201.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-22T06:34:44Z",
+  "recorded_at": "2026-12-22T06:39:44Z",
   "host": "r510"
 }
