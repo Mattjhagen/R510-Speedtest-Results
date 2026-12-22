@@ -4802,3 +4802,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-22T03:54:17.700395Z,r510,89.949,9.152,18.423,61292,Tlalnepantla,Megacable,"Tlalnepantla, MX",,http://www.speedtest.net/result/20054301748.png
 2026-12-22T03:59:18.464386Z,r510,76.057,20.339,17.722,61292,Tlalnepantla,Megacable,"Tlalnepantla, MX",,http://www.speedtest.net/result/20054311127.png
 2026-12-22T04:04:18.213669Z,r510,67.396,10.002,19.649,38963,Mexico City,AxtelNetworks,"Mexico City, MX",,http://www.speedtest.net/result/20054321068.png
+2026-12-22T04:09:17.954681Z,r510,58.037,67.190,22.662,61292,Tlalnepantla,Megacable,"Tlalnepantla, MX",,http://www.speedtest.net/result/20054330155.png
