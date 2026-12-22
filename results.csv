@@ -5028,3 +5028,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-22T22:44:28.835120Z,r510,42.982,70.036,23.499,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20057571463.png
 2026-12-22T22:49:29.277394Z,r510,40.036,80.680,23.845,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20057581107.png
 2026-12-22T22:54:28.939245Z,r510,42.323,80.621,23.543,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20057590603.png
+2026-12-22T22:59:29.549977Z,r510,45.798,93.181,22.967,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20057600245.png
