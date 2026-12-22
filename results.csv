@@ -4872,3 +4872,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-22T09:44:21.837203Z,r510,57.987,58.860,22.952,24421,"Jefferson, SC",Sandhill Telephone Cooperative,"Jefferson, SC, US",,http://www.speedtest.net/result/20055099103.png
 2026-12-22T09:49:21.731079Z,r510,57.27,108.684,21.142,24421,"Jefferson, SC",Sandhill Telephone Cooperative,"Jefferson, SC, US",,http://www.speedtest.net/result/20055112666.png
 2026-12-22T09:54:22.418745Z,r510,55.932,84.319,22.405,24421,"Jefferson, SC",Sandhill Telephone Cooperative,"Jefferson, SC, US",,http://www.speedtest.net/result/20055126697.png
+2026-12-22T09:59:21.868993Z,r510,45.903,79.244,24.430,30514,"New York, NY",Optimum Online,"New York, NY, US",,http://www.speedtest.net/result/20055142227.png
