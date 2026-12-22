@@ -4981,3 +4981,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-22T18:49:26.192886Z,r510,47.506,26.020,22.033,37261,"Central City, NE",Vyve Broadband,"Central City, NE, US",,http://www.speedtest.net/result/20056959573.png
 2026-12-22T18:54:25.623444Z,r510,41.463,26.644,21.614,37261,"Central City, NE",Vyve Broadband,"Central City, NE, US",,http://www.speedtest.net/result/20056975094.png
 2026-12-22T18:59:26.273987Z,r510,39.637,86.764,23.053,69530,"Cameron, MO",Brightspeed,"Cameron, MO, US",,http://www.speedtest.net/result/20056990748.png
+2026-12-22T19:04:26.110499Z,r510,38.611,85.424,24.211,69530,"Cameron, MO",Brightspeed,"Cameron, MO, US",,http://www.speedtest.net/result/20057006699.png
