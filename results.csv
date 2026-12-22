@@ -4799,3 +4799,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-22T03:39:18.384494Z,r510,73.846,32.904,2.947,69408,"Miami, FL",Telxius,"Miami, FL, US",,http://www.speedtest.net/result/20054273475.png
 2026-12-22T03:44:17.581639Z,r510,54.39,38.517,3.176,69408,"Miami, FL",Telxius,"Miami, FL, US",,http://www.speedtest.net/result/20054283137.png
 2026-12-22T03:49:18.652118Z,r510,80.615,3.668,2.600,69408,"Miami, FL",Telxius,"Miami, FL, US",,http://www.speedtest.net/result/20054292388.png
+2026-12-22T03:54:17.700395Z,r510,89.949,9.152,18.423,61292,Tlalnepantla,Megacable,"Tlalnepantla, MX",,http://www.speedtest.net/result/20054301748.png
