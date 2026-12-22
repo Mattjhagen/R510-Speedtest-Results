@@ -4770,3 +4770,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-22T00:41:00.667195Z,r510,43.149,87.490,23.714,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/20053953379.png
 2026-12-22T00:46:01.409275Z,r510,43.347,92.281,23.483,17383,"Ashburn, VA",Uniti,"Ashburn, VA, US",,http://www.speedtest.net/result/20053962255.png
 2026-12-22T00:51:01.138592Z,r510,52.446,21.285,3.613,69408,"Miami, FL",Telxius,"Miami, FL, US",,http://www.speedtest.net/result/20053970756.png
+2026-12-22T00:56:01.089479Z,r510,52.534,2.190,5.380,69408,"Miami, FL",Telxius,"Miami, FL, US",,http://www.speedtest.net/result/20053979496.png
