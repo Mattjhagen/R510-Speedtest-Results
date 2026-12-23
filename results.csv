@@ -5059,3 +5059,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-23T01:19:30.811986Z,r510,47.041,85.621,23.785,73948,"Broken Arrow, OK",Uniti,"Broken Arrow, OK, US",,http://www.speedtest.net/result/20057840646.png
 2026-12-23T01:24:30.621109Z,r510,57.995,87.649,24.549,73948,"Broken Arrow, OK",Uniti,"Broken Arrow, OK, US",,http://www.speedtest.net/result/20057848700.png
 2026-12-23T01:29:31.276665Z,r510,50.73,89.020,23.910,73948,"Broken Arrow, OK",Uniti,"Broken Arrow, OK, US",,http://www.speedtest.net/result/20057857030.png
+2026-12-23T01:34:30.706994Z,r510,47.947,94.927,24.413,73948,"Broken Arrow, OK",Uniti,"Broken Arrow, OK, US",,http://www.speedtest.net/result/20057865156.png
