@@ -1,7 +1,7 @@
 {
-  "download": 85715700.04698339,
-  "upload": 23520907.005033713,
-  "ping": 45.725,
+  "download": 87447198.60548666,
+  "upload": 22753638.53637369,
+  "ping": 65.898,
   "server": {
     "url": "http://nyc1-speedtest.webnx.com:8080/speedtest/upload.php",
     "lat": "40.7128",
@@ -12,17 +12,17 @@
     "sponsor": "WebNX Inc",
     "id": "51171",
     "host": "nyc1-speedtest.webnx.com:8080",
-    "d": 350.25640112819724,
-    "latency": 45.725
+    "d": 1839.012047505879,
+    "latency": 65.898
   },
-  "timestamp": "2026-12-23T00:09:30.738191Z",
-  "bytes_sent": 30203904,
-  "bytes_received": 108101008,
-  "share": "http://www.speedtest.net/result/20057724245.png",
+  "timestamp": "2026-12-23T00:14:31.480532Z",
+  "bytes_sent": 28606464,
+  "bytes_received": 109483902,
+  "share": "http://www.speedtest.net/result/20057733148.png",
   "client": {
-    "lat": "39.0469",
-    "lon": "-77.4903",
-    "isp": "Datacamp",
+    "lat": "41.2442",
+    "lon": "-95.9599",
+    "isp": "Cox Communications",
     "isprating": "3.7",
     "rating": "0",
     "ispdlavg": "0",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-23T00:09:53Z",
+  "recorded_at": "2026-12-23T00:14:54Z",
   "host": "r510"
 }
