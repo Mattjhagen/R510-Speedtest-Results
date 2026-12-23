@@ -1,24 +1,24 @@
 {
-  "download": 37408836.3415075,
-  "upload": 16164794.788982859,
-  "ping": 48.546,
+  "download": 28371265.49065819,
+  "upload": 12609298.243596254,
+  "ping": 129.845,
   "server": {
-    "url": "http://speedtestboca.gethotwired.com:8080/speedtest/upload.php",
-    "lat": "26.3686",
-    "lon": "-80.1000",
-    "name": "Boca Raton, FL",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "Hotwire Fision",
-    "id": "6214",
-    "host": "speedtestboca.gethotwired.com:8080",
-    "d": 2202.415029497426,
-    "latency": 48.546
+    "url": "http://speed.liammytecsolutions.com:8080/speedtest/upload.php",
+    "lat": "19.4192",
+    "lon": "-71.6125",
+    "name": "Loma de Cabrera",
+    "country": "Dominican Republic",
+    "cc": "DO",
+    "sponsor": "Liammy Tec Solutions SRL",
+    "id": "61589",
+    "host": "speed.liammytecsolutions.com:8080",
+    "d": 3345.6470545715465,
+    "latency": 129.845
   },
-  "timestamp": "2026-12-23T15:54:34.262128Z",
-  "bytes_sent": 3440640,
-  "bytes_received": 47302196,
-  "share": "http://www.speedtest.net/result/20060000211.png",
+  "timestamp": "2026-12-23T15:59:34.321487Z",
+  "bytes_sent": 16531456,
+  "bytes_received": 35583472,
+  "share": "http://www.speedtest.net/result/20060016233.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-23T15:55:18Z",
+  "recorded_at": "2026-12-23T15:59:59Z",
   "host": "r510"
 }
