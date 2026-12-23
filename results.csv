@@ -5226,3 +5226,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-23T15:14:34.187180Z,r510,48.589,54.299,16.315,6214,"Boca Raton, FL",Hotwire Fision,"Boca Raton, FL, US",,http://www.speedtest.net/result/20059864045.png
 2026-12-23T15:19:34.327327Z,r510,48.101,24.456,15.570,6214,"Boca Raton, FL",Hotwire Fision,"Boca Raton, FL, US",,http://www.speedtest.net/result/20059880815.png
 2026-12-23T15:24:34.216073Z,r510,49.861,77.076,16.619,6214,"Boca Raton, FL",Hotwire Fision,"Boca Raton, FL, US",,http://www.speedtest.net/result/20059897955.png
+2026-12-23T15:29:34.156183Z,r510,48.93,51.241,38.870,6214,"Boca Raton, FL",Hotwire Fision,"Boca Raton, FL, US",,http://www.speedtest.net/result/20059915262.png
