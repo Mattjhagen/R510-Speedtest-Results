@@ -5198,3 +5198,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-23T12:54:33.707341Z,r510,44.067,90.511,18.284,18687,"West Hartford, CT",GoNetspeed,"West Hartford, CT, US",,http://www.speedtest.net/result/20059383151.png
 2026-12-23T12:59:33.758056Z,r510,48.216,27.343,22.290,6214,"Boca Raton, FL",Hotwire Fision,"Boca Raton, FL, US",,http://www.speedtest.net/result/20059401203.png
 2026-12-23T13:04:34.258677Z,r510,49.22,55.250,23.502,6214,"Boca Raton, FL",Hotwire Fision,"Boca Raton, FL, US",,http://www.speedtest.net/result/20059417063.png
+2026-12-23T13:09:33.611697Z,r510,48.362,13.320,27.277,6214,"Boca Raton, FL",Hotwire Fision,"Boca Raton, FL, US",,http://www.speedtest.net/result/20059433104.png
