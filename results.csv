@@ -5268,3 +5268,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-23T18:44:33.990006Z,r510,89.427,14.985,12.854,61589,Loma de Cabrera,Liammy Tec Solutions SRL,"Loma de Cabrera, DO",,http://www.speedtest.net/result/20060540676.png
 2026-12-23T18:49:33.728938Z,r510,86.77,11.169,13.290,61589,Loma de Cabrera,Liammy Tec Solutions SRL,"Loma de Cabrera, DO",,http://www.speedtest.net/result/20060555125.png
 2026-12-23T18:54:33.678245Z,r510,87.448,12.635,11.190,61589,Loma de Cabrera,Liammy Tec Solutions SRL,"Loma de Cabrera, DO",,http://www.speedtest.net/result/20060568976.png
+2026-12-23T18:59:33.964882Z,r510,37.912,92.637,18.702,26653,"Atlanta, GA",fdcservers.net,"Atlanta, GA, US",,http://www.speedtest.net/result/20060584440.png
