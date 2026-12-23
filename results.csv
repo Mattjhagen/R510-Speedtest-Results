@@ -5090,3 +5090,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-23T03:54:31.869549Z,r510,48.855,77.606,23.067,73948,"Broken Arrow, OK",Uniti,"Broken Arrow, OK, US",,http://www.speedtest.net/result/20058108784.png
 2026-12-23T03:59:31.650655Z,r510,38.528,109.834,23.643,48043,"Atlanta, GA",Melbicom,"Atlanta, GA, US",,http://www.speedtest.net/result/20058116990.png
 2026-12-23T04:04:32.428080Z,r510,38.974,91.702,24.208,48043,"Atlanta, GA",Melbicom,"Atlanta, GA, US",,http://www.speedtest.net/result/20058126446.png
+2026-12-23T04:09:32.140402Z,r510,38.79,103.739,24.490,48043,"Atlanta, GA",Melbicom,"Atlanta, GA, US",,http://www.speedtest.net/result/20058135620.png
