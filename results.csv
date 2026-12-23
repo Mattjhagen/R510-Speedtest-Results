@@ -5161,3 +5161,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-23T09:49:33.010501Z,r510,,72.561,21.687,13299,"Reading, PA",Reading School District,"Reading, PA, US",,http://www.speedtest.net/result/20058873184.png
 2026-12-23T09:54:32.536571Z,r510,,66.213,24.102,13299,"Reading, PA",Reading School District,"Reading, PA, US",,http://www.speedtest.net/result/20058885953.png
 2026-12-23T09:59:33.273050Z,r510,44.204,89.574,20.551,18687,"West Hartford, CT",GoNetspeed,"West Hartford, CT, US",,http://www.speedtest.net/result/20058895827.png
+2026-12-23T10:04:32.597949Z,r510,43.72,95.865,19.333,18687,"West Hartford, CT",GoNetspeed,"West Hartford, CT, US",,http://www.speedtest.net/result/20058909212.png
