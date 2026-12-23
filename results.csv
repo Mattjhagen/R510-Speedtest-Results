@@ -5302,3 +5302,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-23T21:34:34.463720Z,r510,41.837,93.414,22.663,26653,"Atlanta, GA",fdcservers.net,"Atlanta, GA, US",,http://www.speedtest.net/result/20060976960.png
 2026-12-23T21:39:33.976538Z,r510,40.523,91.659,21.556,26653,"Atlanta, GA",fdcservers.net,"Atlanta, GA, US",,http://www.speedtest.net/result/20060987980.png
 2026-12-23T21:44:33.569049Z,r510,,106.409,10.706,26653,"Atlanta, GA",fdcservers.net,"Atlanta, GA, US",,http://www.speedtest.net/result/20060999794.png
+2026-12-23T21:49:33.549407Z,r510,59.451,104.258,22.418,26653,"Atlanta, GA",fdcservers.net,"Atlanta, GA, US",,http://www.speedtest.net/result/20061010374.png
