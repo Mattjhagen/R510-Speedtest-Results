@@ -5234,3 +5234,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-23T15:54:34.262128Z,r510,48.546,37.409,16.165,6214,"Boca Raton, FL",Hotwire Fision,"Boca Raton, FL, US",,http://www.speedtest.net/result/20060000211.png
 2026-12-23T15:59:34.321487Z,r510,129.845,28.371,12.609,61589,Loma de Cabrera,Liammy Tec Solutions SRL,"Loma de Cabrera, DO",,http://www.speedtest.net/result/20060016233.png
 2026-12-23T16:04:34.479888Z,r510,92.63,13.760,13.810,61589,Loma de Cabrera,Liammy Tec Solutions SRL,"Loma de Cabrera, DO",,http://www.speedtest.net/result/20060033750.png
+2026-12-23T16:09:33.875107Z,r510,100.88,18.344,12.729,61589,Loma de Cabrera,Liammy Tec Solutions SRL,"Loma de Cabrera, DO",,http://www.speedtest.net/result/20060050550.png
