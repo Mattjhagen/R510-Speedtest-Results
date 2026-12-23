@@ -1,24 +1,24 @@
 {
-  "download": 27455753.798530634,
-  "upload": 10640535.123690693,
-  "ping": null,
+  "download": 77605995.61392206,
+  "upload": 23067349.03070414,
+  "ping": 48.855,
   "server": {
-    "url": "http://speedtest.okencore.com:8080/speedtest/upload.php",
-    "lat": "36.1539",
-    "lon": "-95.9925",
-    "name": "Tulsa, OK",
+    "url": "http://brokenarrow.speedtest.windstream.net:8080/speedtest/upload.php",
+    "lat": "36.0609",
+    "lon": "-95.7975",
+    "name": "Broken Arrow, OK",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Encore Communications, Inc.",
-    "id": "10936",
-    "host": "speedtest.okencore.com:8080",
-    "d": 566.0225915626906,
-    "latency": null
+    "sponsor": "Uniti",
+    "id": "73948",
+    "host": "brokenarrow.speedtest.windstream.net:8080",
+    "d": 576.5288239711389,
+    "latency": 48.855
   },
-  "timestamp": "2026-12-23T03:49:32.352259Z",
-  "bytes_sent": 13377536,
-  "bytes_received": 34385392,
-  "share": "http://www.speedtest.net/result/20058099843.png",
+  "timestamp": "2026-12-23T03:54:31.869549Z",
+  "bytes_sent": 29302784,
+  "bytes_received": 97528408,
+  "share": "http://www.speedtest.net/result/20058108784.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-23T03:50:24Z",
+  "recorded_at": "2026-12-23T03:55:24Z",
   "host": "r510"
 }
