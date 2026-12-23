@@ -5054,3 +5054,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-23T00:54:31.062857Z,r510,42.722,78.607,23.564,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20057798500.png
 2026-12-23T00:59:30.693225Z,r510,49.626,73.780,23.272,73948,"Broken Arrow, OK",Uniti,"Broken Arrow, OK, US",,http://www.speedtest.net/result/20057807027.png
 2026-12-23T01:04:31.534584Z,r510,,62.220,20.220,10936,"Tulsa, OK","Encore Communications, Inc.","Tulsa, OK, US",,http://www.speedtest.net/result/20057815452.png
+2026-12-23T01:09:31.011946Z,r510,48.013,70.149,22.964,73948,"Broken Arrow, OK",Uniti,"Broken Arrow, OK, US",,http://www.speedtest.net/result/20057823550.png
