@@ -1,24 +1,24 @@
 {
-  "download": 90510729.25711103,
-  "upload": 18284349.964417845,
-  "ping": 44.067,
+  "download": 27342746.84476036,
+  "upload": 22290427.7312735,
+  "ping": 48.216,
   "server": {
-    "url": "http://speed02.gonetspeed.com:8080/speedtest/upload.php",
-    "lat": "41.7621",
-    "lon": "-72.7420",
-    "name": "West Hartford, CT",
+    "url": "http://speedtestboca.gethotwired.com:8080/speedtest/upload.php",
+    "lat": "26.3686",
+    "lon": "-80.1000",
+    "name": "Boca Raton, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "GoNetspeed",
-    "id": "18687",
-    "host": "speed02.gonetspeed.com:8080",
-    "d": 1928.4746576019193,
-    "latency": 44.067
+    "sponsor": "Hotwire Fision",
+    "id": "6214",
+    "host": "speedtestboca.gethotwired.com:8080",
+    "d": 2202.415029497426,
+    "latency": 48.216
   },
-  "timestamp": "2026-12-23T12:54:33.707341Z",
-  "bytes_sent": 3530752,
-  "bytes_received": 114398608,
-  "share": "http://www.speedtest.net/result/20059383151.png",
+  "timestamp": "2026-12-23T12:59:33.758056Z",
+  "bytes_sent": 17702912,
+  "bytes_received": 43653155,
+  "share": "http://www.speedtest.net/result/20059401203.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-23T12:54:47Z",
+  "recorded_at": "2026-12-23T13:00:30Z",
   "host": "r510"
 }
