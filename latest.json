@@ -1,7 +1,7 @@
 {
-  "download": 87975044.12084018,
-  "upload": 23803287.999139808,
-  "ping": 46.861,
+  "download": 91538337.72323923,
+  "upload": 22704115.920263793,
+  "ping": 50.19,
   "server": {
     "url": "http://brokenarrow.speedtest.windstream.net:8080/speedtest/upload.php",
     "lat": "36.0609",
@@ -12,17 +12,17 @@
     "sponsor": "Uniti",
     "id": "73948",
     "host": "brokenarrow.speedtest.windstream.net:8080",
-    "d": 576.5288239711389,
-    "latency": 46.861
+    "d": 1068.4388959443686,
+    "latency": 50.19
   },
-  "timestamp": "2026-12-23T03:04:32.093422Z",
-  "bytes_sent": 29958144,
-  "bytes_received": 110247076,
-  "share": "http://www.speedtest.net/result/20058019398.png",
+  "timestamp": "2026-12-23T03:09:31.897024Z",
+  "bytes_sent": 29351936,
+  "bytes_received": 115077402,
+  "share": "http://www.speedtest.net/result/20058027870.png",
   "client": {
-    "lat": "41.2442",
-    "lon": "-95.9599",
-    "isp": "Cox Communications",
+    "lat": "34.0779",
+    "lon": "-84.3024",
+    "isp": "Comcast Business",
     "isprating": "3.7",
     "rating": "0",
     "ispdlavg": "0",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-23T03:05:25Z",
+  "recorded_at": "2026-12-23T03:10:25Z",
   "host": "r510"
 }
