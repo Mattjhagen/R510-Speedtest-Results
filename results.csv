@@ -5250,3 +5250,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-23T17:14:34.371040Z,r510,89.551,0.441,4.867,61589,Loma de Cabrera,Liammy Tec Solutions SRL,"Loma de Cabrera, DO",,http://www.speedtest.net/result/20060270754.png
 2026-12-23T17:19:34.215815Z,r510,87.252,27.113,13.621,61589,Loma de Cabrera,Liammy Tec Solutions SRL,"Loma de Cabrera, DO",,http://www.speedtest.net/result/20060283956.png
 2026-12-23T17:24:33.777754Z,r510,91.654,13.107,8.109,61589,Loma de Cabrera,Liammy Tec Solutions SRL,"Loma de Cabrera, DO",,http://www.speedtest.net/result/20060299630.png
+2026-12-23T17:29:34.074987Z,r510,90.039,17.366,13.669,61589,Loma de Cabrera,Liammy Tec Solutions SRL,"Loma de Cabrera, DO",,http://www.speedtest.net/result/20060315446.png
