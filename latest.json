@@ -1,6 +1,6 @@
 {
-  "download": 61151609.80213295,
-  "upload": 23601684.879916076,
+  "download": 72424814.77037422,
+  "upload": 21517014.667142056,
   "ping": null,
   "server": {
     "url": "http://speedtest.readingsd.org:8080/speedtest/upload.php",
@@ -15,10 +15,10 @@
     "d": 1685.7976671116253,
     "latency": null
   },
-  "timestamp": "2026-12-23T07:44:32.172443Z",
-  "bytes_sent": 29851648,
-  "bytes_received": 76733922,
-  "share": "http://www.speedtest.net/result/20058571845.png",
+  "timestamp": "2026-12-23T07:49:31.700728Z",
+  "bytes_sent": 27320320,
+  "bytes_received": 90867582,
+  "share": "http://www.speedtest.net/result/20058582575.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-23T07:45:54Z",
+  "recorded_at": "2026-12-23T07:50:42Z",
   "host": "r510"
 }
