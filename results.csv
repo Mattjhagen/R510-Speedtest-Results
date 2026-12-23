@@ -5064,3 +5064,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-23T01:44:31.139620Z,r510,48.25,93.011,24.493,73948,"Broken Arrow, OK",Uniti,"Broken Arrow, OK, US",,http://www.speedtest.net/result/20057882326.png
 2026-12-23T01:49:30.784656Z,r510,56.547,90.778,23.560,73948,"Broken Arrow, OK",Uniti,"Broken Arrow, OK, US",,http://www.speedtest.net/result/20057890763.png
 2026-12-23T01:54:31.274595Z,r510,,47.793,16.112,10936,"Tulsa, OK","Encore Communications, Inc.","Tulsa, OK, US",,http://www.speedtest.net/result/20057898858.png
+2026-12-23T01:59:31.216313Z,r510,48.78,84.004,22.977,73948,"Broken Arrow, OK",Uniti,"Broken Arrow, OK, US",,http://www.speedtest.net/result/20057907051.png
