@@ -1,24 +1,24 @@
 {
-  "download": 107445328.65244648,
-  "upload": 23399468.769931756,
-  "ping": 40.645,
+  "download": 60458739.92889732,
+  "upload": 23180160.953095913,
+  "ping": null,
   "server": {
-    "url": "http://speedtest-atl.melbicom.net:8080/speedtest/upload.php",
-    "lat": "33.7483",
-    "lon": "-84.3911",
-    "name": "Atlanta, GA",
+    "url": "http://speedtest.readingsd.org:8080/speedtest/upload.php",
+    "lat": "40.3356",
+    "lon": "-75.9269",
+    "name": "Reading, PA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Melbicom",
-    "id": "48043",
-    "host": "speedtest-atl.melbicom.net:8080",
-    "d": 1315.6586760637645,
-    "latency": 40.645
+    "sponsor": "Reading School District",
+    "id": "13299",
+    "host": "speedtest.readingsd.org:8080",
+    "d": 1685.7976671116253,
+    "latency": null
   },
-  "timestamp": "2026-12-23T06:54:32.098732Z",
-  "bytes_sent": 29941760,
-  "bytes_received": 134464676,
-  "share": "http://www.speedtest.net/result/20058457810.png",
+  "timestamp": "2026-12-23T06:59:32.002282Z",
+  "bytes_sent": 29753344,
+  "bytes_received": 76091756,
+  "share": "http://www.speedtest.net/result/20058470102.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-23T06:54:54Z",
+  "recorded_at": "2026-12-23T07:00:35Z",
   "host": "r510"
 }
