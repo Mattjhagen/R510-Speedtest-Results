@@ -1,24 +1,24 @@
 {
-  "download": 78607223.8283589,
-  "upload": 23563913.994151127,
-  "ping": 42.722,
+  "download": 73780218.60753019,
+  "upload": 23272472.161714267,
+  "ping": 49.626,
   "server": {
-    "url": "http://nyc1-speedtest.webnx.com:8080/speedtest/upload.php",
-    "lat": "40.7128",
-    "lon": "-74.0060",
-    "name": "New York, NY",
+    "url": "http://brokenarrow.speedtest.windstream.net:8080/speedtest/upload.php",
+    "lat": "36.0609",
+    "lon": "-95.7975",
+    "name": "Broken Arrow, OK",
     "country": "United States",
     "cc": "US",
-    "sponsor": "WebNX Inc",
-    "id": "51171",
-    "host": "nyc1-speedtest.webnx.com:8080",
-    "d": 1839.012047505879,
-    "latency": 42.722
+    "sponsor": "Uniti",
+    "id": "73948",
+    "host": "brokenarrow.speedtest.windstream.net:8080",
+    "d": 576.5288239711389,
+    "latency": 49.626
   },
-  "timestamp": "2026-12-23T00:54:31.062857Z",
-  "bytes_sent": 29843456,
-  "bytes_received": 98345736,
-  "share": "http://www.speedtest.net/result/20057798500.png",
+  "timestamp": "2026-12-23T00:59:30.693225Z",
+  "bytes_sent": 29589504,
+  "bytes_received": 92654756,
+  "share": "http://www.speedtest.net/result/20057807027.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-23T00:54:53Z",
+  "recorded_at": "2026-12-23T01:00:23Z",
   "host": "r510"
 }
