@@ -5170,3 +5170,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-23T10:34:33.394218Z,r510,42.487,90.001,21.559,18687,"West Hartford, CT",GoNetspeed,"West Hartford, CT, US",,http://www.speedtest.net/result/20058986744.png
 2026-12-23T10:39:33.493819Z,r510,41.932,96.327,18.406,18687,"West Hartford, CT",GoNetspeed,"West Hartford, CT, US",,http://www.speedtest.net/result/20058999442.png
 2026-12-23T10:44:33.448379Z,r510,43.015,82.740,20.812,18687,"West Hartford, CT",GoNetspeed,"West Hartford, CT, US",,http://www.speedtest.net/result/20059012929.png
+2026-12-23T10:49:32.673587Z,r510,43.39,104.533,20.461,18687,"West Hartford, CT",GoNetspeed,"West Hartford, CT, US",,http://www.speedtest.net/result/20059025737.png
