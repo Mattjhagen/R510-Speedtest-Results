@@ -5125,3 +5125,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-23T06:49:32.380909Z,r510,38.773,100.090,23.837,48043,"Atlanta, GA",Melbicom,"Atlanta, GA, US",,http://www.speedtest.net/result/20058447381.png
 2026-12-23T06:54:32.098732Z,r510,40.645,107.445,23.399,48043,"Atlanta, GA",Melbicom,"Atlanta, GA, US",,http://www.speedtest.net/result/20058457810.png
 2026-12-23T06:59:32.002282Z,r510,,60.459,23.180,13299,"Reading, PA",Reading School District,"Reading, PA, US",,http://www.speedtest.net/result/20058470102.png
+2026-12-23T07:04:32.180206Z,r510,,67.881,23.282,13299,"Reading, PA",Reading School District,"Reading, PA, US",,http://www.speedtest.net/result/20058481529.png
