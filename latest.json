@@ -1,24 +1,24 @@
 {
-  "download": 100228480.64912498,
-  "upload": 23005892.559318498,
-  "ping": 39.423,
+  "download": 107210080.79845375,
+  "upload": 23543435.926030695,
+  "ping": 22.671,
   "server": {
-    "url": "http://speedtest.atl.fdcservers.net:8080/speedtest/upload.php",
-    "lat": "33.7483",
-    "lon": "-84.3911",
-    "name": "Atlanta, GA",
+    "url": "http://speedtest.chie.fdcservers.net:8080/speedtest/upload.php",
+    "lat": "41.8369",
+    "lon": "-87.6847",
+    "name": "Chicago, IL",
     "country": "United States",
     "cc": "US",
     "sponsor": "fdcservers.net",
-    "id": "26653",
-    "host": "speedtest.atl.fdcservers.net:8080",
-    "d": 1315.6586760637645,
-    "latency": 39.423
+    "id": "11750",
+    "host": "speedtest.chie.fdcservers.net:8080",
+    "d": 691.601103150883,
+    "latency": 22.671
   },
-  "timestamp": "2026-12-23T21:54:34.387979Z",
-  "bytes_sent": 29179904,
-  "bytes_received": 125336016,
-  "share": "http://www.speedtest.net/result/20061020839.png",
+  "timestamp": "2026-12-23T21:59:33.962273Z",
+  "bytes_sent": 29556736,
+  "bytes_received": 134207892,
+  "share": "http://www.speedtest.net/result/20061029918.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-23T21:55:27Z",
+  "recorded_at": "2026-12-23T21:59:56Z",
   "host": "r510"
 }
