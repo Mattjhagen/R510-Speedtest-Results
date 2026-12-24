@@ -1,28 +1,28 @@
 {
-  "download": 102232532.15881647,
-  "upload": 19648988.106273755,
-  "ping": 24.161,
+  "download": 101516077.1705896,
+  "upload": 23832151.458064333,
+  "ping": 20.303,
   "server": {
-    "url": "http://chich0003ooklaspeedtestserver01.wiline.com:8080/speedtest/upload.php",
+    "url": "http://st1.tzulo.com:8080/speedtest/upload.php",
     "lat": "41.8369",
     "lon": "-87.6847",
     "name": "Chicago, IL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "WiLine Networks",
-    "id": "63973",
-    "host": "chich0003ooklaspeedtestserver01.wiline.com:8080",
-    "d": 691.601103150883,
-    "latency": 24.161
+    "sponsor": "Tzulo, Inc",
+    "id": "5919",
+    "host": "st1.tzulo.com:8080",
+    "d": 31.77050816360589,
+    "latency": 20.303
   },
-  "timestamp": "2026-12-24T18:59:06.538320Z",
-  "bytes_sent": 3375104,
-  "bytes_received": 128044196,
-  "share": "http://www.speedtest.net/result/20063828355.png",
+  "timestamp": "2026-12-24T19:04:06.873172Z",
+  "bytes_sent": 29917184,
+  "bytes_received": 127194870,
+  "share": "http://www.speedtest.net/result/20063840276.png",
   "client": {
-    "lat": "41.2442",
-    "lon": "-95.9599",
-    "isp": "Cox Communications",
+    "lat": "42.0048",
+    "lon": "-87.9954",
+    "isp": "Vultr",
     "isprating": "3.7",
     "rating": "0",
     "ispdlavg": "0",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-24T18:59:20Z",
+  "recorded_at": "2026-12-24T19:04:29Z",
   "host": "r510"
 }
