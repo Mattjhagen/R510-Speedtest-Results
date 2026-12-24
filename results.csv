@@ -5429,3 +5429,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-24T08:09:36.886620Z,r510,20.069,107.889,22.902,70277,"Kenosha, WI",SUMOFIBER,"Kenosha, WI, US",,http://www.speedtest.net/result/20062092497.png
 2026-12-24T08:14:36.779631Z,r510,18.894,104.479,12.794,70277,"Kenosha, WI",SUMOFIBER,"Kenosha, WI, US",,http://www.speedtest.net/result/20062103708.png
 2026-12-24T08:19:36.649290Z,r510,20.249,102.358,20.408,70277,"Kenosha, WI",SUMOFIBER,"Kenosha, WI, US",,http://www.speedtest.net/result/20062114293.png
+2026-12-24T08:24:37.514274Z,r510,20.7,106.819,22.684,70277,"Kenosha, WI",SUMOFIBER,"Kenosha, WI, US",,http://www.speedtest.net/result/20062125211.png
