@@ -1,24 +1,24 @@
 {
-  "download": 101003527.13666652,
-  "upload": 18663098.213464987,
-  "ping": 22.78,
+  "download": 95078150.26238638,
+  "upload": 15430017.578378012,
+  "ping": 56.396,
   "server": {
-    "url": "http://chich0003ooklaspeedtestserver01.wiline.com:8080/speedtest/upload.php",
-    "lat": "41.8369",
-    "lon": "-87.6847",
-    "name": "Chicago, IL",
+    "url": "http://speedok.nctc.com:8080/speedtest/upload.php",
+    "lat": "36.7534",
+    "lon": "-86.1905",
+    "name": "Scottsville, KY",
     "country": "United States",
     "cc": "US",
-    "sponsor": "WiLine Networks",
-    "id": "63973",
-    "host": "chich0003ooklaspeedtestserver01.wiline.com:8080",
-    "d": 691.601103150883,
-    "latency": 22.78
+    "sponsor": "North Central Telephone Coop",
+    "id": "63242",
+    "host": "speedok.nctc.com:8080",
+    "d": 979.9579949632133,
+    "latency": 56.396
   },
-  "timestamp": "2026-12-24T21:54:06.631849Z",
-  "bytes_sent": 3416064,
-  "bytes_received": 126546202,
-  "share": "http://www.speedtest.net/result/20064179276.png",
+  "timestamp": "2026-12-24T21:59:06.889011Z",
+  "bytes_sent": 3342336,
+  "bytes_received": 119325928,
+  "share": "http://www.speedtest.net/result/20064187609.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-24T21:54:19Z",
+  "recorded_at": "2026-12-24T21:59:21Z",
   "host": "r510"
 }
