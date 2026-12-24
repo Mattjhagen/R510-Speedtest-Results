@@ -5340,3 +5340,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-24T00:44:33.993115Z,r510,21.495,109.431,23.515,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20061310623.png
 2026-12-24T00:49:34.110702Z,r510,23.228,105.208,22.977,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20061318003.png
 2026-12-24T00:54:34.305281Z,r510,21.889,108.532,23.784,11750,"Chicago, IL",fdcservers.net,"Chicago, IL, US",,http://www.speedtest.net/result/20061325376.png
+2026-12-24T00:59:33.715053Z,r510,49.644,93.592,25.086,56485,"Secaucus, NJ",Frontier,"Secaucus, NJ, US",,http://www.speedtest.net/result/20061332555.png
