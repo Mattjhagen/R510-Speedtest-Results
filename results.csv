@@ -5484,3 +5484,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-24T12:49:03.137972Z,r510,41.26,98.798,23.521,17387,"Atlanta, GA",Uniti,"Atlanta, GA, US",,http://www.speedtest.net/result/20062788478.png
 2026-12-24T12:54:02.847513Z,r510,42.38,83.881,23.437,17387,"Atlanta, GA",Uniti,"Atlanta, GA, US",,http://www.speedtest.net/result/20062802413.png
 2026-12-24T12:59:03.511789Z,r510,45.845,97.262,23.513,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/20062815057.png
+2026-12-24T13:04:02.889622Z,r510,53.234,78.972,24.429,70055,"Charlottesville, VA",Brightspeed,"Charlottesville, VA, US",,http://www.speedtest.net/result/20062829766.png
