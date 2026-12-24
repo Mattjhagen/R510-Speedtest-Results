@@ -5555,3 +5555,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-24T18:44:05.623044Z,r510,23.771,112.345,21.779,17384,"Chicago, IL",Uniti,"Chicago, IL, US",,http://www.speedtest.net/result/20063794283.png
 2026-12-24T18:49:05.542658Z,r510,22.38,112.075,23.635,17384,"Chicago, IL",Uniti,"Chicago, IL, US",,http://www.speedtest.net/result/20063805912.png
 2026-12-24T18:54:06.579512Z,r510,23.708,111.176,23.139,17384,"Chicago, IL",Uniti,"Chicago, IL, US",,http://www.speedtest.net/result/20063817377.png
+2026-12-24T18:59:06.538320Z,r510,24.161,102.233,19.649,63973,"Chicago, IL",WiLine Networks,"Chicago, IL, US",,http://www.speedtest.net/result/20063828355.png
