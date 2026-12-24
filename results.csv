@@ -5343,3 +5343,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-24T00:59:33.715053Z,r510,49.644,93.592,25.086,56485,"Secaucus, NJ",Frontier,"Secaucus, NJ, US",,http://www.speedtest.net/result/20061332555.png
 2026-12-24T01:04:33.569667Z,r510,40.324,98.137,23.556,56485,"Secaucus, NJ",Frontier,"Secaucus, NJ, US",,http://www.speedtest.net/result/20061340185.png
 2026-12-24T01:09:34.143256Z,r510,41.537,82.286,22.633,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20061347636.png
+2026-12-24T01:14:33.712048Z,r510,40.624,96.155,22.899,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20061355655.png
