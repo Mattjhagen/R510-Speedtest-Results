@@ -1,7 +1,7 @@
 {
-  "download": 107975698.17865987,
-  "upload": 23869039.780493807,
-  "ping": 34.924,
+  "download": 102063545.01270095,
+  "upload": 24071325.506231613,
+  "ping": 34.689,
   "server": {
     "url": "http://speedtest-mcl.omnifiber.com:8080/speedtest/upload.php",
     "lat": "41.5587",
@@ -13,12 +13,12 @@
     "id": "62531",
     "host": "speedtest-mcl.omnifiber.com:8080",
     "d": 1019.5525748324384,
-    "latency": 34.924
+    "latency": 34.689
   },
-  "timestamp": "2026-12-24T04:29:36.857708Z",
+  "timestamp": "2026-12-24T04:34:37.402417Z",
   "bytes_sent": 30244864,
-  "bytes_received": 135127322,
-  "share": "http://www.speedtest.net/result/20061670398.png",
+  "bytes_received": 127723802,
+  "share": "http://www.speedtest.net/result/20061679369.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-24T04:29:59Z",
+  "recorded_at": "2026-12-24T04:34:59Z",
   "host": "r510"
 }
