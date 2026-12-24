@@ -1,24 +1,24 @@
 {
-  "download": 54762918.60109501,
-  "upload": 23090606.07532173,
-  "ping": 46.707,
+  "download": 102588448.53092133,
+  "upload": 24586603.985951677,
+  "ping": 52.566,
   "server": {
-    "url": "http://chvl-speedtest-02.brightspeed.com:8080/speedtest/upload.php",
-    "lat": "38.0293",
-    "lon": "-78.4767",
-    "name": "Charlottesville, VA",
+    "url": "http://speedtest.iad.fdcservers.net:8080/speedtest/upload.php",
+    "lat": "39.0438",
+    "lon": "-77.4874",
+    "name": "Ashburn, VA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Brightspeed",
-    "id": "70055",
-    "host": "chvl-speedtest-02.brightspeed.com:8080",
-    "d": 1536.3077840882825,
-    "latency": 46.707
+    "sponsor": "fdcservers.net",
+    "id": "6030",
+    "host": "speedtest.iad.fdcservers.net:8080",
+    "d": 1586.0100810102185,
+    "latency": 52.566
   },
-  "timestamp": "2026-12-24T13:14:02.905534Z",
-  "bytes_sent": 29712384,
-  "bytes_received": 68731656,
-  "share": "http://www.speedtest.net/result/20062859314.png",
+  "timestamp": "2026-12-24T13:19:03.274947Z",
+  "bytes_sent": 30867456,
+  "bytes_received": 129423642,
+  "share": "http://www.speedtest.net/result/20062873750.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-24T13:14:25Z",
+  "recorded_at": "2026-12-24T13:19:26Z",
   "host": "r510"
 }

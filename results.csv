@@ -5487,3 +5487,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-24T13:04:02.889622Z,r510,53.234,78.972,24.429,70055,"Charlottesville, VA",Brightspeed,"Charlottesville, VA, US",,http://www.speedtest.net/result/20062829766.png
 2026-12-24T13:09:02.719066Z,r510,48.34,57.377,23.169,70055,"Charlottesville, VA",Brightspeed,"Charlottesville, VA, US",,http://www.speedtest.net/result/20062844116.png
 2026-12-24T13:14:02.905534Z,r510,46.707,54.763,23.091,70055,"Charlottesville, VA",Brightspeed,"Charlottesville, VA, US",,http://www.speedtest.net/result/20062859314.png
+2026-12-24T13:19:03.274947Z,r510,52.566,102.588,24.587,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/20062873750.png
