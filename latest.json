@@ -1,24 +1,24 @@
 {
-  "download": 100270069.57932122,
-  "upload": 19025147.008442346,
-  "ping": 20.951,
+  "download": 84677394.41017574,
+  "upload": 23787386.475408714,
+  "ping": 42.946,
   "server": {
-    "url": "http://st-kenosha.sumofiber.com:8080/speedtest/upload.php",
-    "lat": "42.6074",
-    "lon": "-87.8305",
-    "name": "Kenosha, WI",
+    "url": "http://atlanta02.speedtest.windstream.net:8080/speedtest/upload.php",
+    "lat": "33.7483",
+    "lon": "-84.3911",
+    "name": "Atlanta, GA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "SUMOFIBER",
-    "id": "70277",
-    "host": "st-kenosha.sumofiber.com:8080",
-    "d": 689.1185007514438,
-    "latency": 20.951
+    "sponsor": "Uniti",
+    "id": "17387",
+    "host": "atlanta02.speedtest.windstream.net:8080",
+    "d": 1315.6586760637645,
+    "latency": 42.946
   },
-  "timestamp": "2026-12-24T09:54:38.363483Z",
-  "bytes_sent": 3375104,
-  "bytes_received": 125658276,
-  "share": "http://www.speedtest.net/result/20062329015.png",
+  "timestamp": "2026-12-24T09:59:37.686682Z",
+  "bytes_sent": 29892608,
+  "bytes_received": 109800848,
+  "share": "http://www.speedtest.net/result/20062342358.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-24T09:54:51Z",
+  "recorded_at": "2026-12-24T10:00:30Z",
   "host": "r510"
 }
