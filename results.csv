@@ -5414,3 +5414,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-24T06:54:37.210241Z,r510,37.624,106.281,23.046,62531,"Monclova, OH",Omni Fiber,"Monclova, OH, US",,http://www.speedtest.net/result/20061937615.png
 2026-12-24T06:59:36.985508Z,r510,19.427,98.390,22.607,70277,"Kenosha, WI",SUMOFIBER,"Kenosha, WI, US",,http://www.speedtest.net/result/20061947311.png
 2026-12-24T07:04:37.259735Z,r510,22.478,88.755,22.707,70277,"Kenosha, WI",SUMOFIBER,"Kenosha, WI, US",,http://www.speedtest.net/result/20061957799.png
+2026-12-24T07:09:37.512597Z,r510,21.909,107.972,18.379,70277,"Kenosha, WI",SUMOFIBER,"Kenosha, WI, US",,http://www.speedtest.net/result/20061967827.png
