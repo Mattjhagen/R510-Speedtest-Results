@@ -1,7 +1,7 @@
 {
-  "download": 106123315.1395768,
-  "upload": 22417275.06628178,
-  "ping": 19.797,
+  "download": 108349606.31288674,
+  "upload": 24526121.178200137,
+  "ping": 20.359,
   "server": {
     "url": "http://st-kenosha.sumofiber.com:8080/speedtest/upload.php",
     "lat": "42.6074",
@@ -13,12 +13,12 @@
     "id": "70277",
     "host": "st-kenosha.sumofiber.com:8080",
     "d": 689.1185007514438,
-    "latency": 19.797
+    "latency": 20.359
   },
-  "timestamp": "2026-12-24T09:04:37.688030Z",
-  "bytes_sent": 3375104,
-  "bytes_received": 133563556,
-  "share": "http://www.speedtest.net/result/20062215293.png",
+  "timestamp": "2026-12-24T09:09:37.733312Z",
+  "bytes_sent": 3457024,
+  "bytes_received": 135766534,
+  "share": "http://www.speedtest.net/result/20062226260.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-24T09:04:50Z",
+  "recorded_at": "2026-12-24T09:09:50Z",
   "host": "r510"
 }
