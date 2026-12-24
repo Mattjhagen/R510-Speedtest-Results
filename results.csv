@@ -5592,3 +5592,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-24T21:49:06.676571Z,r510,23.698,102.686,20.629,63973,"Chicago, IL",WiLine Networks,"Chicago, IL, US",,http://www.speedtest.net/result/20064171139.png
 2026-12-24T21:54:06.631849Z,r510,22.78,101.004,18.663,63973,"Chicago, IL",WiLine Networks,"Chicago, IL, US",,http://www.speedtest.net/result/20064179276.png
 2026-12-24T21:59:06.889011Z,r510,56.396,95.078,15.430,63242,"Scottsville, KY",North Central Telephone Coop,"Scottsville, KY, US",,http://www.speedtest.net/result/20064187609.png
+2026-12-24T22:04:07.034787Z,r510,53.675,80.992,14.117,63242,"Scottsville, KY",North Central Telephone Coop,"Scottsville, KY, US",,http://www.speedtest.net/result/20064196085.png
