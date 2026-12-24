@@ -5377,3 +5377,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-24T03:49:37.045385Z,r510,42.046,83.733,24.058,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20061599771.png
 2026-12-24T03:54:36.835976Z,r510,41.647,94.105,23.914,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20061608143.png
 2026-12-24T03:59:36.776753Z,r510,34.545,91.551,24.219,62531,"Monclova, OH",Omni Fiber,"Monclova, OH, US",,http://www.speedtest.net/result/20061616404.png
+2026-12-24T04:04:37.537386Z,r510,35.83,110.418,22.722,62531,"Monclova, OH",Omni Fiber,"Monclova, OH, US",,http://www.speedtest.net/result/20061625282.png
