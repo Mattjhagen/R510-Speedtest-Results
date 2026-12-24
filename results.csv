@@ -5408,3 +5408,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-24T06:24:36.716883Z,r510,34.585,89.449,23.474,62531,"Monclova, OH",Omni Fiber,"Monclova, OH, US",,http://www.speedtest.net/result/20061879429.png
 2026-12-24T06:29:37.345548Z,r510,34.834,89.874,23.622,62531,"Monclova, OH",Omni Fiber,"Monclova, OH, US",,http://www.speedtest.net/result/20061888725.png
 2026-12-24T06:34:37.041251Z,r510,40.676,111.543,21.478,62531,"Monclova, OH",Omni Fiber,"Monclova, OH, US",,http://www.speedtest.net/result/20061898192.png
+2026-12-24T06:39:37.403048Z,r510,34.524,110.754,22.853,62531,"Monclova, OH",Omni Fiber,"Monclova, OH, US",,http://www.speedtest.net/result/20061907689.png
