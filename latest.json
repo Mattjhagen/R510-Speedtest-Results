@@ -1,24 +1,24 @@
 {
-  "download": 97948097.41267058,
-  "upload": 23203949.42778017,
-  "ping": 41.919,
+  "download": 86388715.6430975,
+  "upload": 24176975.375125572,
+  "ping": 42.504,
   "server": {
-    "url": "http://secaucus.nj.speedtest.frontier.com:8080/speedtest/upload.php",
-    "lat": "40.7895",
-    "lon": "-74.0565",
-    "name": "Secaucus, NJ",
+    "url": "http://nyc1-speedtest.webnx.com:8080/speedtest/upload.php",
+    "lat": "40.7128",
+    "lon": "-74.0060",
+    "name": "New York, NY",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Frontier",
-    "id": "56485",
-    "host": "secaucus.nj.speedtest.frontier.com:8080",
-    "d": 1833.4859958490117,
-    "latency": 41.919
+    "sponsor": "WebNX Inc",
+    "id": "51171",
+    "host": "nyc1-speedtest.webnx.com:8080",
+    "d": 1839.012047505879,
+    "latency": 42.504
   },
-  "timestamp": "2026-12-24T01:59:35.197574Z",
-  "bytes_sent": 31268864,
-  "bytes_received": 123320602,
-  "share": "http://www.speedtest.net/result/20061422797.png",
+  "timestamp": "2026-12-24T02:04:35.455925Z",
+  "bytes_sent": 30392320,
+  "bytes_received": 108203612,
+  "share": "http://www.speedtest.net/result/20061430823.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-24T01:59:58Z",
+  "recorded_at": "2026-12-24T02:04:58Z",
   "host": "r510"
 }
