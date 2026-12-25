@@ -1,24 +1,24 @@
 {
-  "download": 96240504.23748702,
-  "upload": 23462505.25874424,
-  "ping": 33.878,
+  "download": 101425446.3691155,
+  "upload": 23853625.108919922,
+  "ping": 33.579,
   "server": {
-    "url": "http://st07.speedtest.techminds.ca:8080/speedtest/upload.php",
-    "lat": "43.6205",
-    "lon": "-79.5132",
-    "name": "Etobicoke, ON",
+    "url": "http://sttorontowireless.rogers.com:8080/speedtest/upload.php",
+    "lat": "43.6481",
+    "lon": "-79.4042",
+    "name": "Toronto, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "TechMinds.ca Internet",
-    "id": "77235",
-    "host": "st07.speedtest.techminds.ca:8080",
-    "d": 1372.9907193437773,
-    "latency": 33.878
+    "sponsor": "Rogers Wireless",
+    "id": "46759",
+    "host": "sttorontowireless.rogers.com:8080",
+    "d": 1382.0142405219935,
+    "latency": 33.579
   },
-  "timestamp": "2026-12-25T08:39:09.203830Z",
-  "bytes_sent": 29573120,
-  "bytes_received": 120647962,
-  "share": "http://www.speedtest.net/result/20065091034.png",
+  "timestamp": "2026-12-25T08:44:09.012086Z",
+  "bytes_sent": 30056448,
+  "bytes_received": 127317156,
+  "share": "http://www.speedtest.net/result/20065100562.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T08:39:31Z",
+  "recorded_at": "2026-12-25T08:44:31Z",
   "host": "r510"
 }
