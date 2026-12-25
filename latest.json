@@ -1,24 +1,24 @@
 {
-  "download": 98233253.54840007,
-  "upload": 18922381.445489436,
-  "ping": 33.966,
+  "download": 89960071.13052768,
+  "upload": 18781007.17879211,
+  "ping": 35.405,
   "server": {
-    "url": "http://stwindsorwireless.rogers.com:8080/speedtest/upload.php",
-    "lat": "42.2833",
-    "lon": "-83.0000",
-    "name": "Windsor, ON",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "Rogers Wireless",
-    "id": "46126",
-    "host": "stwindsorwireless.rogers.com:8080",
-    "d": 1080.02346821483,
-    "latency": 33.966
+    "url": "http://mnfd-speedtest-02.brightspeed.com:8080/speedtest/upload.php",
+    "lat": "40.7584",
+    "lon": "-82.5154",
+    "name": "Mansfield, OH",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "Brightspeed",
+    "id": "68869",
+    "host": "mnfd-speedtest-02.brightspeed.com:8080",
+    "d": 1128.4038737061026,
+    "latency": 35.405
   },
-  "timestamp": "2026-12-25T18:29:15.390142Z",
-  "bytes_sent": 23773184,
-  "bytes_received": 123088036,
-  "share": "http://www.speedtest.net/result/20066465247.png",
+  "timestamp": "2026-12-25T18:34:14.731178Z",
+  "bytes_sent": 23748608,
+  "bytes_received": 112945022,
+  "share": "http://www.speedtest.net/result/20066476590.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T18:29:37Z",
+  "recorded_at": "2026-12-25T18:34:37Z",
   "host": "r510"
 }
