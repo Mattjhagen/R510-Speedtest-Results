@@ -5808,3 +5808,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-25T15:49:13.668059Z,r510,42.56,86.022,24.362,39292,"Ann Arbor, MI",University of Michigan,"Ann Arbor, MI, US",,http://www.speedtest.net/result/20066073010.png
 2026-12-25T15:54:14.046543Z,r510,43.918,83.666,21.565,39292,"Ann Arbor, MI",University of Michigan,"Ann Arbor, MI, US",,http://www.speedtest.net/result/20066085174.png
 2026-12-25T15:59:14.267937Z,r510,34.52,98.412,23.568,47344,"Chatham, ON",Rogers Wireless,"Chatham, ON, CA",,http://www.speedtest.net/result/20066097532.png
+2026-12-25T16:04:13.803199Z,r510,33.284,92.480,23.625,47344,"Chatham, ON",Rogers Wireless,"Chatham, ON, CA",,http://www.speedtest.net/result/20066110429.png
