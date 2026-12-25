@@ -5845,3 +5845,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-25T18:54:15.367779Z,r510,34.448,85.242,19.044,68869,"Mansfield, OH",Brightspeed,"Mansfield, OH, US",,http://www.speedtest.net/result/20066520980.png
 2026-12-25T18:59:14.555712Z,r510,52.638,72.689,17.598,43029,"Poplarville, MS",CoastConnect LLC,"Poplarville, MS, US",,http://www.speedtest.net/result/20066531857.png
 2026-12-25T19:04:14.626546Z,r510,52.534,90.994,17.337,43029,"Poplarville, MS",CoastConnect LLC,"Poplarville, MS, US",,http://www.speedtest.net/result/20066543374.png
+2026-12-25T19:09:15.426485Z,r510,52.702,82.978,18.072,43029,"Poplarville, MS",CoastConnect LLC,"Poplarville, MS, US",,http://www.speedtest.net/result/20066554331.png
