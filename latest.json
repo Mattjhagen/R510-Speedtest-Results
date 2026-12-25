@@ -1,24 +1,24 @@
 {
-  "download": 85313848.99523021,
-  "upload": 17609902.163430214,
-  "ping": 50.644,
+  "download": 92573935.84750375,
+  "upload": 14500014.646633202,
+  "ping": 47.462,
   "server": {
-    "url": "http://liveoak02.speedtest.windstream.net:8080/speedtest/upload.php",
-    "lat": "30.2949",
-    "lon": "-82.9840",
-    "name": "Live Oak, FL",
+    "url": "http://ssrb-ict-irs-prod-speedtest-01.server.ufl.edu:8080/speedtest/upload.php",
+    "lat": "29.6516",
+    "lon": "-82.3248",
+    "name": "Gainesville, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Uniti",
-    "id": "70742",
-    "host": "liveoak02.speedtest.windstream.net:8080",
-    "d": 1685.2745579250752,
-    "latency": 50.644
+    "sponsor": "University of Florida",
+    "id": "31407",
+    "host": "ssrb-ict-irs-prod-speedtest-01.server.ufl.edu:8080",
+    "d": 1780.8897215962013,
+    "latency": 47.462
   },
-  "timestamp": "2026-12-25T02:39:07.039459Z",
-  "bytes_sent": 22134784,
-  "bytes_received": 107190142,
-  "share": "http://www.speedtest.net/result/20064549259.png",
+  "timestamp": "2026-12-25T02:44:07.301559Z",
+  "bytes_sent": 18415616,
+  "bytes_received": 116224282,
+  "share": "http://www.speedtest.net/result/20064555937.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T02:40:00Z",
+  "recorded_at": "2026-12-25T02:45:00Z",
   "host": "r510"
 }
