@@ -1,7 +1,7 @@
 {
-  "download": 81885698.53284568,
-  "upload": 17383977.67787023,
-  "ping": 53.046,
+  "download": 88118291.96934852,
+  "upload": 18627751.781920277,
+  "ping": 56.212,
   "server": {
     "url": "http://speedtest.coastconnect.com:8080/speedtest/upload.php",
     "lat": "30.8402",
@@ -13,12 +13,12 @@
     "id": "43029",
     "host": "speedtest.coastconnect.com:8080",
     "d": 1292.1429394059498,
-    "latency": 53.046
+    "latency": 56.212
   },
-  "timestamp": "2026-12-25T21:19:14.694991Z",
-  "bytes_sent": 22380544,
-  "bytes_received": 102482696,
-  "share": "http://www.speedtest.net/result/20066820094.png",
+  "timestamp": "2026-12-25T21:24:14.969413Z",
+  "bytes_sent": 23339008,
+  "bytes_received": 110297688,
+  "share": "http://www.speedtest.net/result/20066829439.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T21:19:37Z",
+  "recorded_at": "2026-12-25T21:24:37Z",
   "host": "r510"
 }
