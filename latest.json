@@ -1,24 +1,24 @@
 {
-  "download": 105817530.276392,
-  "upload": 23339106.031781554,
-  "ping": 32.693,
+  "download": 101761014.83816274,
+  "upload": 23747519.907990597,
+  "ping": 33.038,
   "server": {
-    "url": "http://strichmondhillwireless.rogers.com:8080/speedtest/upload.php",
+    "url": "http://strichmondhill.rogers.com:8080/speedtest/upload.php",
     "lat": "43.8828",
     "lon": "-79.4403",
     "name": "Richmond Hill, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "Rogers Wireless",
-    "id": "46762",
-    "host": "strichmondhillwireless.rogers.com:8080",
+    "sponsor": "Rogers",
+    "id": "46145",
+    "host": "strichmondhill.rogers.com:8080",
     "d": 1381.8566837715787,
-    "latency": 32.693
+    "latency": 33.038
   },
-  "timestamp": "2026-12-25T10:19:10.698082Z",
-  "bytes_sent": 29769728,
-  "bytes_received": 132935962,
-  "share": "http://www.speedtest.net/result/20065287893.png",
+  "timestamp": "2026-12-25T10:24:10.911510Z",
+  "bytes_sent": 29982720,
+  "bytes_received": 127339014,
+  "share": "http://www.speedtest.net/result/20065298485.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T10:19:33Z",
+  "recorded_at": "2026-12-25T10:24:33Z",
   "host": "r510"
 }
