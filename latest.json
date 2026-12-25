@@ -1,24 +1,24 @@
 {
-  "download": 61205224.43042096,
-  "upload": 17642686.80557252,
-  "ping": 85.265,
+  "download": 70282338.96899155,
+  "upload": 3290532.267007271,
+  "ping": 94.523,
   "server": {
-    "url": "http://barquisimeto.somosthunder.net:8080/speedtest/upload.php",
-    "lat": "10.0637",
-    "lon": "-69.2899",
-    "name": "Barquisimeto",
+    "url": "http://speed.hhfalcon.com:8080/speedtest/upload.php",
+    "lat": "10.7906",
+    "lon": "-68.3235",
+    "name": "Tucacas",
     "country": "Venezuela",
     "cc": "VE",
-    "sponsor": "Thundernet",
-    "id": "35041",
-    "host": "barquisimeto.somosthunder.net:8080",
-    "d": 4340.3723386699685,
-    "latency": 85.265
+    "sponsor": "Hhnetwork T, C.a.",
+    "id": "64484",
+    "host": "speed.hhfalcon.com:8080",
+    "d": 4330.270140841028,
+    "latency": 94.523
   },
-  "timestamp": "2026-12-25T23:44:16.757550Z",
-  "bytes_sent": 22806528,
-  "bytes_received": 81039642,
-  "share": "http://www.speedtest.net/result/20067056476.png",
+  "timestamp": "2026-12-25T23:49:17.201357Z",
+  "bytes_sent": 4685824,
+  "bytes_received": 92255396,
+  "share": "http://www.speedtest.net/result/20067063416.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T23:45:41Z",
+  "recorded_at": "2026-12-25T23:50:43Z",
   "host": "r510"
 }
