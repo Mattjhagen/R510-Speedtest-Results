@@ -5879,3 +5879,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-25T21:44:15.477664Z,r510,50.601,90.550,17.846,43029,"Poplarville, MS",CoastConnect LLC,"Poplarville, MS, US",,http://www.speedtest.net/result/20066865937.png
 2026-12-25T21:49:14.614302Z,r510,52.345,86.066,17.661,43029,"Poplarville, MS",CoastConnect LLC,"Poplarville, MS, US",,http://www.speedtest.net/result/20066874537.png
 2026-12-25T21:54:15.494940Z,r510,50.284,88.211,18.845,43029,"Poplarville, MS",CoastConnect LLC,"Poplarville, MS, US",,http://www.speedtest.net/result/20066883091.png
+2026-12-25T21:59:15.301876Z,r510,88.979,93.279,15.827,35041,Barquisimeto,Thundernet,"Barquisimeto, VE",,http://www.speedtest.net/result/20066892484.png
