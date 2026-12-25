@@ -1,7 +1,7 @@
 {
-  "download": 98542339.64021666,
-  "upload": 17162492.91666148,
-  "ping": 33.037,
+  "download": 98299697.83296248,
+  "upload": 19653446.27594993,
+  "ping": 34.884,
   "server": {
     "url": "http://stchathamwireless.rogers.com:8080/speedtest/upload.php",
     "lat": "42.4048",
@@ -13,12 +13,12 @@
     "id": "47344",
     "host": "stchathamwireless.rogers.com:8080",
     "d": 1146.904049967295,
-    "latency": 33.037
+    "latency": 34.884
   },
-  "timestamp": "2026-12-25T17:19:14.053130Z",
-  "bytes_sent": 22568960,
-  "bytes_received": 123518116,
-  "share": "http://www.speedtest.net/result/20066298269.png",
+  "timestamp": "2026-12-25T17:24:14.184006Z",
+  "bytes_sent": 24707072,
+  "bytes_received": 123115802,
+  "share": "http://www.speedtest.net/result/20066310702.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T17:19:36Z",
+  "recorded_at": "2026-12-25T17:24:36Z",
   "host": "r510"
 }
