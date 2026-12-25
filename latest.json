@@ -1,6 +1,6 @@
 {
-  "download": 43426636.342000484,
-  "upload": 20297197.351901524,
+  "download": 51807713.19440125,
+  "upload": 20679921.30350362,
   "ping": null,
   "server": {
     "url": "http://speedtest.northernbroadband.net:8080/speedtest/upload.php",
@@ -15,10 +15,10 @@
     "d": 1072.5444731479474,
     "latency": null
   },
-  "timestamp": "2026-12-25T13:24:14.480425Z",
-  "bytes_sent": 25559040,
-  "bytes_received": 54905774,
-  "share": "http://www.speedtest.net/result/20065707719.png",
+  "timestamp": "2026-12-25T13:29:14.514295Z",
+  "bytes_sent": 25985024,
+  "bytes_received": 64887961,
+  "share": "http://www.speedtest.net/result/20065719881.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T13:24:38Z",
+  "recorded_at": "2026-12-25T13:29:37Z",
   "host": "r510"
 }
