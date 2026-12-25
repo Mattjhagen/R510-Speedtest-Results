@@ -5774,3 +5774,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-25T12:59:14.403312Z,r510,,40.438,20.709,45743,"North Branch, MI",Northern Broadband,"North Branch, MI, US",,http://www.speedtest.net/result/20065646758.png
 2026-12-25T13:04:14.348724Z,r510,83.74,41.354,21.497,39292,"Ann Arbor, MI",University of Michigan,"Ann Arbor, MI, US",,http://www.speedtest.net/result/20065659304.png
 2026-12-25T13:09:13.807658Z,r510,62.817,50.783,22.798,39292,"Ann Arbor, MI",University of Michigan,"Ann Arbor, MI, US",,http://www.speedtest.net/result/20065670879.png
+2026-12-25T13:14:14.497802Z,r510,,55.803,22.747,45743,"North Branch, MI",Northern Broadband,"North Branch, MI, US",,http://www.speedtest.net/result/20065683546.png
