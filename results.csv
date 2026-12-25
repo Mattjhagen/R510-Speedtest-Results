@@ -5763,3 +5763,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-25T12:04:12.776179Z,r510,31.083,103.249,24.055,77245,"North York, ON",TechMinds.ca Internet,"North York, ON, CA",,http://www.speedtest.net/result/20065518200.png
 2026-12-25T12:09:13.047783Z,r510,31.763,103.423,23.789,46762,"Richmond Hill, ON",Rogers Wireless,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20065529681.png
 2026-12-25T12:14:13.511047Z,r510,34.106,107.367,23.433,46762,"Richmond Hill, ON",Rogers Wireless,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20065541450.png
+2026-12-25T12:19:13.055026Z,r510,56.86,45.750,21.550,46762,"Richmond Hill, ON",Rogers Wireless,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20065553001.png
