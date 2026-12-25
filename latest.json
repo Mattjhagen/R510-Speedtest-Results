@@ -1,7 +1,7 @@
 {
-  "download": 44162705.647009976,
-  "upload": 22331526.38004453,
-  "ping": 78.865,
+  "download": 49177094.568158075,
+  "upload": 20810277.323991906,
+  "ping": 84.69,
   "server": {
     "url": "http://speedtest.it.umich.edu:8080/speedtest/upload.php",
     "lat": "42.2814",
@@ -13,12 +13,12 @@
     "id": "39292",
     "host": "speedtest.it.umich.edu:8080",
     "d": 1018.497012166099,
-    "latency": 78.865
+    "latency": 84.69
   },
-  "timestamp": "2026-12-25T13:34:13.650945Z",
-  "bytes_sent": 28016640,
-  "bytes_received": 55506896,
-  "share": "http://www.speedtest.net/result/20065731989.png",
+  "timestamp": "2026-12-25T13:39:13.963130Z",
+  "bytes_sent": 26288128,
+  "bytes_received": 61640656,
+  "share": "http://www.speedtest.net/result/20065744363.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T13:34:36Z",
+  "recorded_at": "2026-12-25T13:39:38Z",
   "host": "r510"
 }
