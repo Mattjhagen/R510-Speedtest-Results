@@ -5664,3 +5664,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-25T03:49:06.700014Z,r510,48.241,97.045,17.608,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20064638485.png
 2026-12-25T03:54:07.448184Z,r510,48.781,82.178,23.745,70742,"Live Oak, FL",Uniti,"Live Oak, FL, US",,http://www.speedtest.net/result/20064644626.png
 2026-12-25T03:59:07.493075Z,r510,42.507,97.544,23.451,16976,"New York, NY",Spectrum,"New York, NY, US",,http://www.speedtest.net/result/20064650483.png
+2026-12-25T04:04:07.293300Z,r510,41.359,101.957,23.465,16976,"New York, NY",Spectrum,"New York, NY, US",,http://www.speedtest.net/result/20064657552.png
