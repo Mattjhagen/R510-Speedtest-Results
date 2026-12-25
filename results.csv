@@ -5700,3 +5700,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-25T06:49:08.450762Z,r510,46.109,49.443,20.347,16976,"New York, NY",Spectrum,"New York, NY, US",,http://www.speedtest.net/result/20064901956.png
 2026-12-25T06:54:07.941586Z,r510,71.898,59.353,18.810,16976,"New York, NY",Spectrum,"New York, NY, US",,http://www.speedtest.net/result/20064909932.png
 2026-12-25T06:59:07.638987Z,r510,75.904,29.187,19.306,77235,"Etobicoke, ON",TechMinds.ca Internet,"Etobicoke, ON, CA",,http://www.speedtest.net/result/20064918428.png
+2026-12-25T07:04:08.501209Z,r510,37.761,68.867,22.238,77235,"Etobicoke, ON",TechMinds.ca Internet,"Etobicoke, ON, CA",,http://www.speedtest.net/result/20064927144.png
