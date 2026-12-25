@@ -1,7 +1,7 @@
 {
-  "download": 68251537.9519056,
-  "upload": 13130489.587318156,
-  "ping": 84.896,
+  "download": 67327596.64284627,
+  "upload": 7550592.237081153,
+  "ping": 88.994,
   "server": {
     "url": "http://barquisimeto.somosthunder.net:8080/speedtest/upload.php",
     "lat": "10.0637",
@@ -13,12 +13,12 @@
     "id": "35041",
     "host": "barquisimeto.somosthunder.net:8080",
     "d": 4340.3723386699685,
-    "latency": 84.896
+    "latency": 88.994
   },
-  "timestamp": "2026-12-25T22:49:17.011941Z",
-  "bytes_sent": 16736256,
-  "bytes_received": 86459556,
-  "share": "http://www.speedtest.net/result/20066974974.png",
+  "timestamp": "2026-12-25T22:54:16.671072Z",
+  "bytes_sent": 18620416,
+  "bytes_received": 84266467,
+  "share": "http://www.speedtest.net/result/20066982747.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T22:50:40Z",
+  "recorded_at": "2026-12-25T22:55:51Z",
   "host": "r510"
 }
