@@ -5843,3 +5843,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-25T18:44:14.684233Z,r510,34.232,93.379,17.909,68869,"Mansfield, OH",Brightspeed,"Mansfield, OH, US",,http://www.speedtest.net/result/20066499175.png
 2026-12-25T18:49:14.815543Z,r510,35.437,93.870,18.322,68869,"Mansfield, OH",Brightspeed,"Mansfield, OH, US",,http://www.speedtest.net/result/20066509917.png
 2026-12-25T18:54:15.367779Z,r510,34.448,85.242,19.044,68869,"Mansfield, OH",Brightspeed,"Mansfield, OH, US",,http://www.speedtest.net/result/20066520980.png
+2026-12-25T18:59:14.555712Z,r510,52.638,72.689,17.598,43029,"Poplarville, MS",CoastConnect LLC,"Poplarville, MS, US",,http://www.speedtest.net/result/20066531857.png
