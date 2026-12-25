@@ -5706,3 +5706,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-25T07:19:09.344365Z,r510,33.05,106.881,23.866,46759,"Toronto, ON",Rogers Wireless,"Toronto, ON, CA",,http://www.speedtest.net/result/20064953078.png
 2026-12-25T07:24:08.647118Z,r510,33.452,97.998,23.614,46759,"Toronto, ON",Rogers Wireless,"Toronto, ON, CA",,http://www.speedtest.net/result/20064961227.png
 2026-12-25T07:29:08.866787Z,r510,32.079,104.370,23.536,46759,"Toronto, ON",Rogers Wireless,"Toronto, ON, CA",,http://www.speedtest.net/result/20064969341.png
+2026-12-25T07:34:09.066343Z,r510,31.642,92.535,24.080,46759,"Toronto, ON",Rogers Wireless,"Toronto, ON, CA",,http://www.speedtest.net/result/20064977817.png
