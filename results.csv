@@ -5694,3 +5694,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-25T06:19:08.026231Z,r510,75.735,71.856,20.507,16976,"New York, NY",Spectrum,"New York, NY, US",,http://www.speedtest.net/result/20064853865.png
 2026-12-25T06:24:07.664984Z,r510,75.624,9.108,24.252,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20064861576.png
 2026-12-25T06:29:07.832146Z,r510,77.785,33.487,18.644,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20064869325.png
+2026-12-25T06:34:07.974206Z,r510,88.48,12.469,19.099,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20064877505.png
