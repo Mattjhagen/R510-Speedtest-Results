@@ -1,24 +1,24 @@
 {
-  "download": 40437612.90352776,
-  "upload": 20709078.09947673,
-  "ping": null,
+  "download": 41353697.26467744,
+  "upload": 21496712.48695707,
+  "ping": 83.74,
   "server": {
-    "url": "http://speedtest.northernbroadband.net:8080/speedtest/upload.php",
-    "lat": "43.2295",
-    "lon": "-83.1966",
-    "name": "North Branch, MI",
+    "url": "http://speedtest.it.umich.edu:8080/speedtest/upload.php",
+    "lat": "42.2814",
+    "lon": "-83.7483",
+    "name": "Ann Arbor, MI",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Northern Broadband",
-    "id": "45743",
-    "host": "speedtest.northernbroadband.net:8080",
-    "d": 1072.5444731479474,
-    "latency": null
+    "sponsor": "University of Michigan",
+    "id": "39292",
+    "host": "speedtest.it.umich.edu:8080",
+    "d": 1018.497012166099,
+    "latency": 83.74
   },
-  "timestamp": "2026-12-25T12:59:14.403312Z",
-  "bytes_sent": 27049984,
-  "bytes_received": 50765213,
-  "share": "http://www.speedtest.net/result/20065646758.png",
+  "timestamp": "2026-12-25T13:04:14.348724Z",
+  "bytes_sent": 27377664,
+  "bytes_received": 51879476,
+  "share": "http://www.speedtest.net/result/20065659304.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T12:59:38Z",
+  "recorded_at": "2026-12-25T13:04:37Z",
   "host": "r510"
 }

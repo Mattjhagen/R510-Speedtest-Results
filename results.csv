@@ -5772,3 +5772,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-25T12:49:14.142611Z,r510,52.048,63.086,22.488,46762,"Richmond Hill, ON",Rogers Wireless,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20065622950.png
 2026-12-25T12:54:14.355500Z,r510,57.053,72.635,21.631,77245,"North York, ON",TechMinds.ca Internet,"North York, ON, CA",,http://www.speedtest.net/result/20065634603.png
 2026-12-25T12:59:14.403312Z,r510,,40.438,20.709,45743,"North Branch, MI",Northern Broadband,"North Branch, MI, US",,http://www.speedtest.net/result/20065646758.png
+2026-12-25T13:04:14.348724Z,r510,83.74,41.354,21.497,39292,"Ann Arbor, MI",University of Michigan,"Ann Arbor, MI, US",,http://www.speedtest.net/result/20065659304.png
