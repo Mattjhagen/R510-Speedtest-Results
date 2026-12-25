@@ -1,24 +1,24 @@
 {
-  "download": 95343109.34066924,
-  "upload": 18712732.89758644,
-  "ping": 38.058,
+  "download": 92692329.9697158,
+  "upload": 19066275.433302205,
+  "ping": 36.19,
   "server": {
-    "url": "http://stwindsorwireless.rogers.com:8080/speedtest/upload.php",
-    "lat": "42.2833",
-    "lon": "-83.0000",
-    "name": "Windsor, ON",
+    "url": "http://stchathamwireless.rogers.com:8080/speedtest/upload.php",
+    "lat": "42.4048",
+    "lon": "-82.1910",
+    "name": "Chatham, ON",
     "country": "Canada",
     "cc": "CA",
     "sponsor": "Rogers Wireless",
-    "id": "46126",
-    "host": "stwindsorwireless.rogers.com:8080",
-    "d": 1080.02346821483,
-    "latency": 38.058
+    "id": "47344",
+    "host": "stchathamwireless.rogers.com:8080",
+    "d": 1146.904049967295,
+    "latency": 36.19
   },
-  "timestamp": "2026-12-25T17:29:14.506048Z",
-  "bytes_sent": 23650304,
-  "bytes_received": 119490842,
-  "share": "http://www.speedtest.net/result/20066323350.png",
+  "timestamp": "2026-12-25T17:34:13.586708Z",
+  "bytes_sent": 23945216,
+  "bytes_received": 116052372,
+  "share": "http://www.speedtest.net/result/20066335435.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T17:29:36Z",
+  "recorded_at": "2026-12-25T17:34:35Z",
   "host": "r510"
 }
