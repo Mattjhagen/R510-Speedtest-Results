@@ -1,24 +1,24 @@
 {
-  "download": 71856224.91173811,
-  "upload": 20507292.727426182,
-  "ping": 75.735,
+  "download": 9108484.558489632,
+  "upload": 24252271.974036425,
+  "ping": 75.624,
   "server": {
-    "url": "http://nycny-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
-    "lat": "40.7127",
-    "lon": "-74.0059",
-    "name": "New York, NY",
+    "url": "http://speedtest3.ptd.net:8080/speedtest/upload.php",
+    "lat": "40.8015",
+    "lon": "-75.6102",
+    "name": "Palmerton, PA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Spectrum",
-    "id": "16976",
-    "host": "nycny-speedtest-ookla-01.st.charter.com:8080",
-    "d": 1839.022122284477,
-    "latency": 75.735
+    "sponsor": "PenTeleData",
+    "id": "75845",
+    "host": "speedtest3.ptd.net:8080",
+    "d": 1703.9585894211884,
+    "latency": 75.624
   },
-  "timestamp": "2026-12-25T06:19:08.026231Z",
-  "bytes_sent": 26173440,
-  "bytes_received": 89984482,
-  "share": "http://www.speedtest.net/result/20064853865.png",
+  "timestamp": "2026-12-25T06:24:07.664984Z",
+  "bytes_sent": 30433280,
+  "bytes_received": 11472208,
+  "share": "http://www.speedtest.net/result/20064861576.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T06:19:32Z",
+  "recorded_at": "2026-12-25T06:24:33Z",
   "host": "r510"
 }
