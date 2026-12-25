@@ -1,7 +1,7 @@
 {
-  "download": 105130949.82853891,
-  "upload": 23711756.28325427,
-  "ping": 33.18,
+  "download": 107006764.06925485,
+  "upload": 23748478.941560727,
+  "ping": 33.018,
   "server": {
     "url": "http://strichmondhillwireless.rogers.com:8080/speedtest/upload.php",
     "lat": "43.8828",
@@ -13,12 +13,12 @@
     "id": "46762",
     "host": "strichmondhillwireless.rogers.com:8080",
     "d": 1381.8566837715787,
-    "latency": 33.18
+    "latency": 33.018
   },
-  "timestamp": "2026-12-25T10:49:10.675627Z",
-  "bytes_sent": 29745152,
-  "bytes_received": 131729020,
-  "share": "http://www.speedtest.net/result/20065351154.png",
+  "timestamp": "2026-12-25T10:54:11.534865Z",
+  "bytes_sent": 29884416,
+  "bytes_received": 133926288,
+  "share": "http://www.speedtest.net/result/20065361516.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T10:49:32Z",
+  "recorded_at": "2026-12-25T10:54:34Z",
   "host": "r510"
 }
