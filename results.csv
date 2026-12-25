@@ -5819,3 +5819,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-25T16:44:13.625527Z,r510,37.002,92.582,23.452,68869,"Mansfield, OH",Brightspeed,"Mansfield, OH, US",,http://www.speedtest.net/result/20066211005.png
 2026-12-25T16:49:13.906057Z,r510,33.17,99.371,23.711,47344,"Chatham, ON",Rogers Wireless,"Chatham, ON, CA",,http://www.speedtest.net/result/20066223183.png
 2026-12-25T16:54:14.343441Z,r510,33.338,94.689,23.793,46126,"Windsor, ON",Rogers Wireless,"Windsor, ON, CA",,http://www.speedtest.net/result/20066235569.png
+2026-12-25T16:59:13.954762Z,r510,34.198,94.995,23.183,47344,"Chatham, ON",Rogers Wireless,"Chatham, ON, CA",,http://www.speedtest.net/result/20066247977.png
