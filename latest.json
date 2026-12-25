@@ -1,24 +1,24 @@
 {
-  "download": 107610307.42009488,
-  "upload": 23250172.2539844,
-  "ping": 32.552,
+  "download": 100770000.8369344,
+  "upload": 23080187.510961186,
+  "ping": 33.186,
   "server": {
-    "url": "http://strichmondhillwireless.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.8828",
-    "lon": "-79.4403",
-    "name": "Richmond Hill, ON",
+    "url": "http://st17.speedtest.techminds.ca:8080/speedtest/upload.php",
+    "lat": "43.7615",
+    "lon": "-79.4111",
+    "name": "North York, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "Rogers Wireless",
-    "id": "46762",
-    "host": "strichmondhillwireless.rogers.com:8080",
-    "d": 1381.8566837715787,
-    "latency": 32.552
+    "sponsor": "TechMinds.ca Internet",
+    "id": "77245",
+    "host": "st17.speedtest.techminds.ca:8080",
+    "d": 1382.7160055394256,
+    "latency": 33.186
   },
-  "timestamp": "2026-12-25T11:09:12.185919Z",
-  "bytes_sent": 29843456,
-  "bytes_received": 134783494,
-  "share": "http://www.speedtest.net/result/20065393901.png",
+  "timestamp": "2026-12-25T11:14:11.571699Z",
+  "bytes_sent": 29491200,
+  "bytes_received": 126262436,
+  "share": "http://www.speedtest.net/result/20065405561.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T11:09:34Z",
+  "recorded_at": "2026-12-25T11:14:34Z",
   "host": "r510"
 }
