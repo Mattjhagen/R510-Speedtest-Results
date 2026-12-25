@@ -1,24 +1,24 @@
 {
-  "download": 72635483.75187862,
-  "upload": 21630695.24760289,
-  "ping": 57.053,
+  "download": 40437612.90352776,
+  "upload": 20709078.09947673,
+  "ping": null,
   "server": {
-    "url": "http://st17.speedtest.techminds.ca:8080/speedtest/upload.php",
-    "lat": "43.7615",
-    "lon": "-79.4111",
-    "name": "North York, ON",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "TechMinds.ca Internet",
-    "id": "77245",
-    "host": "st17.speedtest.techminds.ca:8080",
-    "d": 1382.7160055394256,
-    "latency": 57.053
+    "url": "http://speedtest.northernbroadband.net:8080/speedtest/upload.php",
+    "lat": "43.2295",
+    "lon": "-83.1966",
+    "name": "North Branch, MI",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "Northern Broadband",
+    "id": "45743",
+    "host": "speedtest.northernbroadband.net:8080",
+    "d": 1072.5444731479474,
+    "latency": null
   },
-  "timestamp": "2026-12-25T12:54:14.355500Z",
-  "bytes_sent": 27484160,
-  "bytes_received": 91113836,
-  "share": "http://www.speedtest.net/result/20065634603.png",
+  "timestamp": "2026-12-25T12:59:14.403312Z",
+  "bytes_sent": 27049984,
+  "bytes_received": 50765213,
+  "share": "http://www.speedtest.net/result/20065646758.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T12:54:37Z",
+  "recorded_at": "2026-12-25T12:59:38Z",
   "host": "r510"
 }
