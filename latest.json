@@ -1,24 +1,24 @@
 {
-  "download": 82177908.79866171,
-  "upload": 23745182.985622786,
-  "ping": 48.781,
+  "download": 97543575.54640004,
+  "upload": 23451362.663304277,
+  "ping": 42.507,
   "server": {
-    "url": "http://liveoak02.speedtest.windstream.net:8080/speedtest/upload.php",
-    "lat": "30.2949",
-    "lon": "-82.9840",
-    "name": "Live Oak, FL",
+    "url": "http://nycny-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
+    "lat": "40.7127",
+    "lon": "-74.0059",
+    "name": "New York, NY",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Uniti",
-    "id": "70742",
-    "host": "liveoak02.speedtest.windstream.net:8080",
-    "d": 1685.2745579250752,
-    "latency": 48.781
+    "sponsor": "Spectrum",
+    "id": "16976",
+    "host": "nycny-speedtest-ookla-01.st.charter.com:8080",
+    "d": 1839.022122284477,
+    "latency": 42.507
   },
-  "timestamp": "2026-12-25T03:54:07.448184Z",
-  "bytes_sent": 30580736,
-  "bytes_received": 103042942,
-  "share": "http://www.speedtest.net/result/20064644626.png",
+  "timestamp": "2026-12-25T03:59:07.493075Z",
+  "bytes_sent": 29941760,
+  "bytes_received": 122073688,
+  "share": "http://www.speedtest.net/result/20064650483.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T03:55:00Z",
+  "recorded_at": "2026-12-25T03:59:30Z",
   "host": "r510"
 }
