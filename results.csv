@@ -5662,3 +5662,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-25T03:39:06.726764Z,r510,46.558,96.132,17.574,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20064624871.png
 2026-12-25T03:44:06.923574Z,r510,44.49,94.476,16.115,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20064631996.png
 2026-12-25T03:49:06.700014Z,r510,48.241,97.045,17.608,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20064638485.png
+2026-12-25T03:54:07.448184Z,r510,48.781,82.178,23.745,70742,"Live Oak, FL",Uniti,"Live Oak, FL, US",,http://www.speedtest.net/result/20064644626.png
