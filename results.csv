@@ -5678,3 +5678,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-25T04:59:08.417537Z,r510,52.192,80.832,20.419,16976,"New York, NY",Spectrum,"New York, NY, US",,http://www.speedtest.net/result/20064734242.png
 2026-12-25T05:04:07.630161Z,r510,56.837,25.765,19.579,16976,"New York, NY",Spectrum,"New York, NY, US",,http://www.speedtest.net/result/20064741487.png
 2026-12-25T05:09:08.501758Z,r510,53.738,73.385,21.296,16976,"New York, NY",Spectrum,"New York, NY, US",,http://www.speedtest.net/result/20064748373.png
+2026-12-25T05:14:07.937851Z,r510,64.772,85.997,19.762,16976,"New York, NY",Spectrum,"New York, NY, US",,http://www.speedtest.net/result/20064755928.png
