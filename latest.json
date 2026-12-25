@@ -1,24 +1,24 @@
 {
-  "download": 83665890.93513308,
-  "upload": 21564952.615682516,
-  "ping": 43.918,
+  "download": 98412003.47605017,
+  "upload": 23567881.436664104,
+  "ping": 34.52,
   "server": {
-    "url": "http://speedtest.it.umich.edu:8080/speedtest/upload.php",
-    "lat": "42.2814",
-    "lon": "-83.7483",
-    "name": "Ann Arbor, MI",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "University of Michigan",
-    "id": "39292",
-    "host": "speedtest.it.umich.edu:8080",
-    "d": 1018.497012166099,
-    "latency": 43.918
+    "url": "http://stchathamwireless.rogers.com:8080/speedtest/upload.php",
+    "lat": "42.4048",
+    "lon": "-82.1910",
+    "name": "Chatham, ON",
+    "country": "Canada",
+    "cc": "CA",
+    "sponsor": "Rogers Wireless",
+    "id": "47344",
+    "host": "stchathamwireless.rogers.com:8080",
+    "d": 1146.904049967295,
+    "latency": 34.52
   },
-  "timestamp": "2026-12-25T15:54:14.046543Z",
-  "bytes_sent": 27189248,
-  "bytes_received": 105042202,
-  "share": "http://www.speedtest.net/result/20066085174.png",
+  "timestamp": "2026-12-25T15:59:14.267937Z",
+  "bytes_sent": 29655040,
+  "bytes_received": 123381258,
+  "share": "http://www.speedtest.net/result/20066097532.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-25T15:54:36Z",
+  "recorded_at": "2026-12-25T15:59:36Z",
   "host": "r510"
 }
