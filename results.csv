@@ -6150,3 +6150,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T20:19:21.618732Z,r510,55.107,34.735,23.175,75612,"Atlanta, GA",GOZFLY LLC,"Atlanta, GA, US",,http://www.speedtest.net/result/20069759454.png
 2026-12-26T20:24:22.433378Z,r510,43.19,52.455,22.316,75612,"Atlanta, GA",GOZFLY LLC,"Atlanta, GA, US",,http://www.speedtest.net/result/20069770901.png
 2026-12-26T20:29:22.368652Z,r510,41.048,37.876,23.221,75612,"Atlanta, GA",GOZFLY LLC,"Atlanta, GA, US",,http://www.speedtest.net/result/20069782269.png
+2026-12-26T20:34:22.348789Z,r510,43.357,58.755,24.260,75612,"Atlanta, GA",GOZFLY LLC,"Atlanta, GA, US",,http://www.speedtest.net/result/20069793564.png
