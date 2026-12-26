@@ -6029,3 +6029,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T10:14:19.235228Z,r510,47.509,56.221,23.203,69057,"South Burlington, VT",Fidium,"South Burlington, VT, US",,http://www.speedtest.net/result/20068115734.png
 2026-12-26T10:19:19.052318Z,r510,47.73,89.534,23.246,69057,"South Burlington, VT",Fidium,"South Burlington, VT, US",,http://www.speedtest.net/result/20068127274.png
 2026-12-26T10:24:18.900712Z,r510,46.741,72.048,23.416,69057,"South Burlington, VT",Fidium,"South Burlington, VT, US",,http://www.speedtest.net/result/20068138676.png
+2026-12-26T10:29:19.321133Z,r510,49.582,77.611,21.309,69057,"South Burlington, VT",Fidium,"South Burlington, VT, US",,http://www.speedtest.net/result/20068150125.png
