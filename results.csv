@@ -5945,3 +5945,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T03:14:17.065217Z,r510,47.067,91.009,24.922,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20067339744.png
 2026-12-26T03:19:17.342394Z,r510,45.764,84.454,22.706,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20067346748.png
 2026-12-26T03:24:16.683636Z,r510,64.33,86.442,26.783,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20067353834.png
+2026-12-26T03:29:16.602454Z,r510,61.692,62.068,26.344,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20067361178.png
