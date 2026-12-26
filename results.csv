@@ -6097,3 +6097,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T15:54:20.993723Z,r510,44.605,90.864,24.285,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20069042615.png
 2026-12-26T15:59:21.252468Z,r510,53.453,96.261,16.395,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069055279.png
 2026-12-26T16:04:21.372128Z,r510,,80.042,17.979,60283,"East Hartford, CT",GoNetspeed,"East Hartford, CT, US",,http://www.speedtest.net/result/20069070486.png
+2026-12-26T16:09:21.494783Z,r510,53.998,86.605,16.342,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069085154.png
