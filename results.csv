@@ -6099,3 +6099,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T16:04:21.372128Z,r510,,80.042,17.979,60283,"East Hartford, CT",GoNetspeed,"East Hartford, CT, US",,http://www.speedtest.net/result/20069070486.png
 2026-12-26T16:09:21.494783Z,r510,53.998,86.605,16.342,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069085154.png
 2026-12-26T16:14:20.745384Z,r510,53.082,93.240,16.729,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069100523.png
+2026-12-26T16:19:20.882811Z,r510,54.146,86.560,16.173,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069115297.png
