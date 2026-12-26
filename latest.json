@@ -1,24 +1,24 @@
 {
-  "download": 79882472.31855288,
-  "upload": 23844692.07176498,
-  "ping": 56.221,
+  "download": 54476673.06216712,
+  "upload": 23677676.279194675,
+  "ping": 59.444,
   "server": {
-    "url": "http://ftmyfl-speedtest.i3broadband.com:8080/speedtest/upload.php",
-    "lat": "26.6317",
-    "lon": "-81.8572",
-    "name": "Fort Myers, FL",
+    "url": "http://speedtest.ibt.us:8080/speedtest/upload.php",
+    "lat": "27.4956",
+    "lon": "-81.4409",
+    "name": "Sebring, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "I3 Broadband",
-    "id": "75849",
-    "host": "ftmyfl-speedtest.i3broadband.com:8080",
-    "d": 2075.6435951950616,
-    "latency": 56.221
+    "sponsor": "IBT Broadband",
+    "id": "76661",
+    "host": "speedtest.ibt.us:8080",
+    "d": 2022.203884743891,
+    "latency": 59.444
   },
-  "timestamp": "2026-12-26T05:14:16.809848Z",
-  "bytes_sent": 30187520,
-  "bytes_received": 125803014,
-  "share": "http://www.speedtest.net/result/20067532022.png",
+  "timestamp": "2026-12-26T05:19:16.970663Z",
+  "bytes_sent": 29712384,
+  "bytes_received": 68394961,
+  "share": "http://www.speedtest.net/result/20067540530.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-26T05:14:42Z",
+  "recorded_at": "2026-12-26T05:19:40Z",
   "host": "r510"
 }
