@@ -5928,3 +5928,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T01:49:16.488923Z,r510,45.516,52.062,23.814,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20067222218.png
 2026-12-26T01:54:17.354177Z,r510,80.207,74.829,29.070,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20067228618.png
 2026-12-26T01:59:16.761719Z,r510,46.342,76.467,24.314,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20067235005.png
+2026-12-26T02:04:17.430495Z,r510,77.298,98.222,27.832,14229,"Ashburn, VA",Frontier,"Ashburn, VA, US",,http://www.speedtest.net/result/20067242009.png
