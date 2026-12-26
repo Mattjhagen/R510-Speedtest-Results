@@ -1,24 +1,24 @@
 {
-  "download": 80516128.48838507,
-  "upload": 10651760.730765324,
-  "ping": 90.56,
+  "download": 93993094.37948078,
+  "upload": 24257572.47639512,
+  "ping": 50.128,
   "server": {
-    "url": "http://speed.hhfalcon.com:8080/speedtest/upload.php",
-    "lat": "10.7906",
-    "lon": "-68.3235",
-    "name": "Tucacas",
-    "country": "Venezuela",
-    "cc": "VE",
-    "sponsor": "Hhnetwork T, C.a.",
-    "id": "64484",
-    "host": "speed.hhfalcon.com:8080",
-    "d": 4330.270140841028,
-    "latency": 90.56
+    "url": "http://ashburn.va.speedtest.frontier.com:8080/speedtest/upload.php",
+    "lat": "39.0516",
+    "lon": "-77.4832",
+    "name": "Ashburn, VA",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "Frontier",
+    "id": "14229",
+    "host": "ashburn.va.speedtest.frontier.com:8080",
+    "d": 1586.1399766794157,
+    "latency": 50.128
   },
-  "timestamp": "2026-12-26T00:54:16.674439Z",
-  "bytes_sent": 14704640,
-  "bytes_received": 100979876,
-  "share": "http://www.speedtest.net/result/20067150607.png",
+  "timestamp": "2026-12-26T00:59:17.313123Z",
+  "bytes_sent": 30441472,
+  "bytes_received": 117867508,
+  "share": "http://www.speedtest.net/result/20067155690.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-26T00:55:42Z",
+  "recorded_at": "2026-12-26T00:59:40Z",
   "host": "r510"
 }

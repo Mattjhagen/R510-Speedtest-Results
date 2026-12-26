@@ -5915,3 +5915,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T00:44:17.400531Z,r510,108.679,65.457,3.820,64484,Tucacas,"Hhnetwork T, C.a.","Tucacas, VE",,http://www.speedtest.net/result/20067137823.png
 2026-12-26T00:49:16.748264Z,r510,108.124,57.732,2.622,64484,Tucacas,"Hhnetwork T, C.a.","Tucacas, VE",,http://www.speedtest.net/result/20067144194.png
 2026-12-26T00:54:16.674439Z,r510,90.56,80.516,10.652,64484,Tucacas,"Hhnetwork T, C.a.","Tucacas, VE",,http://www.speedtest.net/result/20067150607.png
+2026-12-26T00:59:17.313123Z,r510,50.128,93.993,24.258,14229,"Ashburn, VA",Frontier,"Ashburn, VA, US",,http://www.speedtest.net/result/20067155690.png
