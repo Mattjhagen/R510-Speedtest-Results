@@ -5917,3 +5917,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T00:54:16.674439Z,r510,90.56,80.516,10.652,64484,Tucacas,"Hhnetwork T, C.a.","Tucacas, VE",,http://www.speedtest.net/result/20067150607.png
 2026-12-26T00:59:17.313123Z,r510,50.128,93.993,24.258,14229,"Ashburn, VA",Frontier,"Ashburn, VA, US",,http://www.speedtest.net/result/20067155690.png
 2026-12-26T01:04:17.227832Z,r510,58.372,67.829,25.580,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20067162856.png
+2026-12-26T01:09:17.300030Z,r510,45.739,59.153,24.409,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20067169320.png
