@@ -6023,3 +6023,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T09:44:17.703806Z,r510,49.612,94.487,22.708,70742,"Live Oak, FL",Uniti,"Live Oak, FL, US",,http://www.speedtest.net/result/20068048197.png
 2026-12-26T09:49:18.412859Z,r510,48.505,94.211,20.372,70742,"Live Oak, FL",Uniti,"Live Oak, FL, US",,http://www.speedtest.net/result/20068059272.png
 2026-12-26T09:54:18.255467Z,r510,52.367,98.212,22.352,70742,"Live Oak, FL",Uniti,"Live Oak, FL, US",,http://www.speedtest.net/result/20068070332.png
+2026-12-26T09:59:17.656186Z,r510,58.382,69.044,25.150,69057,"South Burlington, VT",Fidium,"South Burlington, VT, US",,http://www.speedtest.net/result/20068081242.png

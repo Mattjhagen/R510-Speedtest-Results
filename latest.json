@@ -1,24 +1,24 @@
 {
-  "download": 98211998.19262275,
-  "upload": 22351540.545751613,
-  "ping": 52.367,
+  "download": 69044387.3431705,
+  "upload": 25149526.974561874,
+  "ping": 58.382,
   "server": {
-    "url": "http://liveoak02.speedtest.windstream.net:8080/speedtest/upload.php",
-    "lat": "30.2949",
-    "lon": "-82.9840",
-    "name": "Live Oak, FL",
+    "url": "http://speedtest.vt.mycci.net:8080/speedtest/upload.php",
+    "lat": "44.4667",
+    "lon": "-73.1500",
+    "name": "South Burlington, VT",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Uniti",
-    "id": "70742",
-    "host": "liveoak02.speedtest.windstream.net:8080",
-    "d": 1685.2745579250752,
-    "latency": 52.367
+    "sponsor": "Fidium",
+    "id": "69057",
+    "host": "speedtest.vt.mycci.net:8080",
+    "d": 1887.0525230460942,
+    "latency": 58.382
   },
-  "timestamp": "2026-12-26T09:54:18.255467Z",
-  "bytes_sent": 28246016,
-  "bytes_received": 122989968,
-  "share": "http://www.speedtest.net/result/20068070332.png",
+  "timestamp": "2026-12-26T09:59:17.656186Z",
+  "bytes_sent": 31662080,
+  "bytes_received": 86505836,
+  "share": "http://www.speedtest.net/result/20068081242.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-26T09:54:40Z",
+  "recorded_at": "2026-12-26T09:59:40Z",
   "host": "r510"
 }
