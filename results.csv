@@ -5951,3 +5951,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T03:44:17.175054Z,r510,68.479,103.923,28.362,14229,"Ashburn, VA",Frontier,"Ashburn, VA, US",,http://www.speedtest.net/result/20067383647.png
 2026-12-26T03:49:16.946904Z,r510,45.856,90.719,23.291,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20067390927.png
 2026-12-26T03:54:16.732988Z,r510,49.208,73.079,23.999,75845,"Palmerton, PA",PenTeleData,"Palmerton, PA, US",,http://www.speedtest.net/result/20067398410.png
+2026-12-26T03:59:16.919721Z,r510,61.409,67.843,21.224,10161,"Orlando, FL",CenturyLink,"Orlando, FL, US",,http://www.speedtest.net/result/20067405651.png
