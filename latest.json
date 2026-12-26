@@ -1,24 +1,24 @@
 {
-  "download": 87124199.91060834,
-  "upload": 15743828.881833714,
-  "ping": 63.07,
+  "download": 92302106.77010031,
+  "upload": 17216132.94690842,
+  "ping": null,
   "server": {
-    "url": "http://ookla2.hub66.com:8080/speedtest/upload.php",
-    "lat": "43.7037",
-    "lon": "-72.2930",
-    "name": "Hanover, NH",
+    "url": "http://speed10.gonetspeed.com:8080/speedtest/upload.php",
+    "lat": "41.7634",
+    "lon": "-72.6128",
+    "name": "East Hartford, CT",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Hub66",
-    "id": "75738",
-    "host": "ookla2.hub66.com:8080",
-    "d": 1953.425012861404,
-    "latency": 63.07
+    "sponsor": "GoNetspeed",
+    "id": "60283",
+    "host": "speed10.gonetspeed.com:8080",
+    "d": 1939.114767884826,
+    "latency": null
   },
-  "timestamp": "2026-12-26T17:34:20.823285Z",
-  "bytes_sent": 3375104,
-  "bytes_received": 109348322,
-  "share": "http://www.speedtest.net/result/20069334221.png",
+  "timestamp": "2026-12-26T17:39:21.364459Z",
+  "bytes_sent": 3506176,
+  "bytes_received": 116453509,
+  "share": "http://www.speedtest.net/result/20069347606.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-26T17:34:35Z",
+  "recorded_at": "2026-12-26T17:39:35Z",
   "host": "r510"
 }
