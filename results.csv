@@ -6132,3 +6132,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T18:49:20.683448Z,r510,55.161,86.982,16.431,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069536763.png
 2026-12-26T18:54:21.145697Z,r510,52.602,81.167,16.159,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069549387.png
 2026-12-26T18:59:21.434651Z,r510,41.171,17.951,1.733,75612,"Atlanta, GA",GOZFLY LLC,"Atlanta, GA, US",,http://www.speedtest.net/result/20069562791.png
+2026-12-26T19:04:21.076064Z,r510,41.655,47.217,22.162,75612,"Atlanta, GA",GOZFLY LLC,"Atlanta, GA, US",,http://www.speedtest.net/result/20069575327.png
