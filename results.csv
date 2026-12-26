@@ -6118,3 +6118,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T17:39:21.364459Z,r510,,92.302,17.216,60283,"East Hartford, CT",GoNetspeed,"East Hartford, CT, US",,http://www.speedtest.net/result/20069347606.png
 2026-12-26T17:44:21.509988Z,r510,,85.416,19.821,60283,"East Hartford, CT",GoNetspeed,"East Hartford, CT, US",,http://www.speedtest.net/result/20069362141.png
 2026-12-26T17:49:20.557069Z,r510,55.37,86.965,16.167,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069376010.png
+2026-12-26T17:54:20.938063Z,r510,53.71,67.147,15.334,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069389855.png
