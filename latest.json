@@ -1,24 +1,24 @@
 {
-  "download": 82996764.78850833,
-  "upload": 27100682.115119148,
-  "ping": 65.118,
+  "download": 103923252.7240158,
+  "upload": 28362165.410576057,
+  "ping": 68.479,
   "server": {
-    "url": "http://speedtest3.ptd.net:8080/speedtest/upload.php",
-    "lat": "40.8015",
-    "lon": "-75.6102",
-    "name": "Palmerton, PA",
+    "url": "http://ashburn.va.speedtest.frontier.com:8080/speedtest/upload.php",
+    "lat": "39.0516",
+    "lon": "-77.4832",
+    "name": "Ashburn, VA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "PenTeleData",
-    "id": "75845",
-    "host": "speedtest3.ptd.net:8080",
-    "d": 1703.9585894211884,
-    "latency": 65.118
+    "sponsor": "Frontier",
+    "id": "14229",
+    "host": "ashburn.va.speedtest.frontier.com:8080",
+    "d": 1586.1399766794157,
+    "latency": 68.479
   },
-  "timestamp": "2026-12-26T03:39:17.302671Z",
-  "bytes_sent": 34021376,
-  "bytes_received": 103992308,
-  "share": "http://www.speedtest.net/result/20067375712.png",
+  "timestamp": "2026-12-26T03:44:17.175054Z",
+  "bytes_sent": 35627008,
+  "bytes_received": 130483188,
+  "share": "http://www.speedtest.net/result/20067383647.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-26T03:39:40Z",
+  "recorded_at": "2026-12-26T03:44:39Z",
   "host": "r510"
 }
