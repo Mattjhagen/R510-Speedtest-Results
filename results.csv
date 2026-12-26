@@ -6111,3 +6111,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T17:04:21.136967Z,r510,53.864,83.273,17.952,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069247634.png
 2026-12-26T17:09:21.327607Z,r510,53.78,84.578,16.212,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069262166.png
 2026-12-26T17:14:20.639816Z,r510,52.753,86.245,15.616,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069277169.png
+2026-12-26T17:19:20.607431Z,r510,52.376,81.005,16.213,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069291546.png
