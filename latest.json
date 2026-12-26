@@ -1,24 +1,24 @@
 {
-  "download": 95792457.04543144,
-  "upload": 22016873.112957153,
-  "ping": 56.166,
+  "download": 89121949.45021555,
+  "upload": 23774498.488739327,
+  "ping": 49.967,
   "server": {
-    "url": "http://ftmyfl-speedtest.i3broadband.com:8080/speedtest/upload.php",
-    "lat": "26.6317",
-    "lon": "-81.8572",
-    "name": "Fort Myers, FL",
+    "url": "http://liveoak02.speedtest.windstream.net:8080/speedtest/upload.php",
+    "lat": "30.2949",
+    "lon": "-82.9840",
+    "name": "Live Oak, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "I3 Broadband",
-    "id": "75849",
-    "host": "ftmyfl-speedtest.i3broadband.com:8080",
-    "d": 2075.6435951950616,
-    "latency": 56.166
+    "sponsor": "Uniti",
+    "id": "70742",
+    "host": "liveoak02.speedtest.windstream.net:8080",
+    "d": 1685.2745579250752,
+    "latency": 49.967
   },
-  "timestamp": "2026-12-26T06:54:16.875743Z",
-  "bytes_sent": 27762688,
-  "bytes_received": 121048700,
-  "share": "http://www.speedtest.net/result/20067706187.png",
+  "timestamp": "2026-12-26T06:59:17.239783Z",
+  "bytes_sent": 29925376,
+  "bytes_received": 111654288,
+  "share": "http://www.speedtest.net/result/20067715204.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-26T06:54:39Z",
+  "recorded_at": "2026-12-26T06:59:40Z",
   "host": "r510"
 }
