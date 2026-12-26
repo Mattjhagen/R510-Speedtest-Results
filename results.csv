@@ -6105,3 +6105,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T16:34:20.627135Z,r510,54.015,63.302,16.000,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069159278.png
 2026-12-26T16:39:20.888411Z,r510,53.053,71.542,16.328,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069174037.png
 2026-12-26T16:44:21.269921Z,r510,54.846,85.510,17.760,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069189317.png
+2026-12-26T16:49:21.410630Z,r510,52.507,79.177,9.963,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069203796.png
