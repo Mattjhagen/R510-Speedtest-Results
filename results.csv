@@ -6095,3 +6095,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T15:44:21.238340Z,r510,44.383,93.980,23.994,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20069013426.png
 2026-12-26T15:49:20.722937Z,r510,45.135,93.888,22.985,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20069028054.png
 2026-12-26T15:54:20.993723Z,r510,44.605,90.864,24.285,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20069042615.png
+2026-12-26T15:59:21.252468Z,r510,53.453,96.261,16.395,75738,"Hanover, NH",Hub66,"Hanover, NH, US",,http://www.speedtest.net/result/20069055279.png

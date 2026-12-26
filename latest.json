@@ -1,24 +1,24 @@
 {
-  "download": 90864242.57492216,
-  "upload": 24284524.29747904,
-  "ping": 44.605,
+  "download": 96261021.85057737,
+  "upload": 16394608.878481839,
+  "ping": 53.453,
   "server": {
-    "url": "http://ssrb-ict-irs-prod-speedtest-01.server.ufl.edu:8080/speedtest/upload.php",
-    "lat": "29.6516",
-    "lon": "-82.3248",
-    "name": "Gainesville, FL",
+    "url": "http://ookla2.hub66.com:8080/speedtest/upload.php",
+    "lat": "43.7037",
+    "lon": "-72.2930",
+    "name": "Hanover, NH",
     "country": "United States",
     "cc": "US",
-    "sponsor": "University of Florida",
-    "id": "31407",
-    "host": "ssrb-ict-irs-prod-speedtest-01.server.ufl.edu:8080",
-    "d": 1780.8897215962013,
-    "latency": 44.605
+    "sponsor": "Hub66",
+    "id": "75738",
+    "host": "ookla2.hub66.com:8080",
+    "d": 1953.425012861404,
+    "latency": 53.453
   },
-  "timestamp": "2026-12-26T15:54:20.993723Z",
-  "bytes_sent": 30597120,
-  "bytes_received": 113725722,
-  "share": "http://www.speedtest.net/result/20069042615.png",
+  "timestamp": "2026-12-26T15:59:21.252468Z",
+  "bytes_sent": 3407872,
+  "bytes_received": 120645502,
+  "share": "http://www.speedtest.net/result/20069055279.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-26T15:55:14Z",
+  "recorded_at": "2026-12-26T15:59:35Z",
   "host": "r510"
 }
