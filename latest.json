@@ -1,24 +1,24 @@
 {
-  "download": 49805223.12695566,
-  "upload": 23085620.30411388,
-  "ping": 43.786,
+  "download": 65593892.89671535,
+  "upload": 60153961.027070165,
+  "ping": 52.34,
   "server": {
-    "url": "http://speedtest1.atl1-us.gozfly.net:8080/speedtest/upload.php",
-    "lat": "33.7483",
-    "lon": "-84.3911",
-    "name": "Atlanta, GA",
+    "url": "http://speedtest.philasd.org:8080/speedtest/upload.php",
+    "lat": "39.9500",
+    "lon": "-75.1667",
+    "name": "Philadelphia, PA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "GOZFLY LLC",
-    "id": "75612",
-    "host": "speedtest1.atl1-us.gozfly.net:8080",
-    "d": 1315.6586760637645,
-    "latency": 43.786
+    "sponsor": "School District of Philadelphia",
+    "id": "10979",
+    "host": "speedtest.philasd.org:8080",
+    "d": 1757.2608826635758,
+    "latency": 52.34
   },
-  "timestamp": "2026-12-26T21:54:23.126526Z",
-  "bytes_sent": 29532160,
-  "bytes_received": 63061556,
-  "share": "http://www.speedtest.net/result/20069961591.png",
+  "timestamp": "2026-12-26T21:59:22.969466Z",
+  "bytes_sent": 11804672,
+  "bytes_received": 82267795,
+  "share": "http://www.speedtest.net/result/20069971771.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-26T21:54:45Z",
+  "recorded_at": "2026-12-26T22:00:09Z",
   "host": "r510"
 }
