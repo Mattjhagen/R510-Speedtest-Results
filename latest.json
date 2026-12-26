@@ -1,24 +1,24 @@
 {
-  "download": 81167152.09747978,
-  "upload": 16158768.974059846,
-  "ping": 52.602,
+  "download": 17950825.582178872,
+  "upload": 1733156.7439071704,
+  "ping": 41.171,
   "server": {
-    "url": "http://ookla2.hub66.com:8080/speedtest/upload.php",
-    "lat": "43.7037",
-    "lon": "-72.2930",
-    "name": "Hanover, NH",
+    "url": "http://speedtest1.atl1-us.gozfly.net:8080/speedtest/upload.php",
+    "lat": "33.7483",
+    "lon": "-84.3911",
+    "name": "Atlanta, GA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Hub66",
-    "id": "75738",
-    "host": "ookla2.hub66.com:8080",
-    "d": 1953.425012861404,
-    "latency": 52.602
+    "sponsor": "GOZFLY LLC",
+    "id": "75612",
+    "host": "speedtest1.atl1-us.gozfly.net:8080",
+    "d": 1315.6586760637645,
+    "latency": 41.171
   },
-  "timestamp": "2026-12-26T18:54:21.145697Z",
-  "bytes_sent": 3350528,
-  "bytes_received": 101750242,
-  "share": "http://www.speedtest.net/result/20069549387.png",
+  "timestamp": "2026-12-26T18:59:21.434651Z",
+  "bytes_sent": 2457600,
+  "bytes_received": 40601072,
+  "share": "http://www.speedtest.net/result/20069562791.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-26T18:54:35Z",
+  "recorded_at": "2026-12-26T18:59:54Z",
   "host": "r510"
 }
