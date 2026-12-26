@@ -5913,3 +5913,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-26T00:34:17.040518Z,r510,84.782,84.687,18.495,35041,Barquisimeto,Thundernet,"Barquisimeto, VE",,http://www.speedtest.net/result/20067124646.png
 2026-12-26T00:39:16.667513Z,r510,85.053,83.194,17.541,35041,Barquisimeto,Thundernet,"Barquisimeto, VE",,http://www.speedtest.net/result/20067130478.png
 2026-12-26T00:44:17.400531Z,r510,108.679,65.457,3.820,64484,Tucacas,"Hhnetwork T, C.a.","Tucacas, VE",,http://www.speedtest.net/result/20067137823.png
+2026-12-26T00:49:16.748264Z,r510,108.124,57.732,2.622,64484,Tucacas,"Hhnetwork T, C.a.","Tucacas, VE",,http://www.speedtest.net/result/20067144194.png
