@@ -6312,3 +6312,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-27T09:49:24.582552Z,r510,38.597,109.668,23.437,48043,"Atlanta, GA",Melbicom,"Atlanta, GA, US",,http://www.speedtest.net/result/20071138512.png
 2026-12-27T09:54:25.161699Z,r510,38.298,110.979,24.092,48043,"Atlanta, GA",Melbicom,"Atlanta, GA, US",,http://www.speedtest.net/result/20071148793.png
 2026-12-27T09:59:24.610398Z,r510,36.453,77.817,23.446,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/20071157799.png
+2026-12-27T10:04:24.823992Z,r510,35.959,73.990,23.515,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/20071168691.png
