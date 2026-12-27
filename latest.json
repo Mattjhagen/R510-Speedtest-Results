@@ -1,24 +1,24 @@
 {
-  "download": 81008496.54754642,
-  "upload": 23489626.165119916,
-  "ping": 41.772,
+  "download": 70691238.76573966,
+  "upload": 23879606.76204222,
+  "ping": 36.463,
   "server": {
-    "url": "http://nyc1-speedtest.webnx.com:8080/speedtest/upload.php",
-    "lat": "40.7128",
-    "lon": "-74.0060",
-    "name": "New York, NY",
+    "url": "http://ewr.speedtest.contabo.net:8080/speedtest/upload.php",
+    "lat": "40.8356",
+    "lon": "-74.0857",
+    "name": "Carlstadt, NJ",
     "country": "United States",
     "cc": "US",
-    "sponsor": "WebNX Inc",
-    "id": "51171",
-    "host": "nyc1-speedtest.webnx.com:8080",
-    "d": 1839.012047505879,
-    "latency": 41.772
+    "sponsor": "Contabo",
+    "id": "73509",
+    "host": "ewr.speedtest.contabo.net:8080",
+    "d": 1830.2803795402463,
+    "latency": 36.463
   },
-  "timestamp": "2026-12-27T02:39:23.894084Z",
-  "bytes_sent": 30646272,
-  "bytes_received": 101809316,
-  "share": "http://www.speedtest.net/result/20070409914.png",
+  "timestamp": "2026-12-27T02:44:23.647122Z",
+  "bytes_sent": 30064640,
+  "bytes_received": 88627976,
+  "share": "http://www.speedtest.net/result/20070417777.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-27T02:39:46Z",
+  "recorded_at": "2026-12-27T02:44:46Z",
   "host": "r510"
 }
