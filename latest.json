@@ -1,24 +1,24 @@
 {
-  "download": 76087805.50422992,
-  "upload": 24192209.28767541,
-  "ping": 38.425,
+  "download": 98912368.03481084,
+  "upload": 23689157.982755005,
+  "ping": 32.415,
   "server": {
-    "url": "http://ewr.speedtest.contabo.net:8080/speedtest/upload.php",
-    "lat": "40.8356",
-    "lon": "-74.0857",
-    "name": "Carlstadt, NJ",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "Contabo",
-    "id": "73509",
-    "host": "ewr.speedtest.contabo.net:8080",
-    "d": 1830.2803795402463,
-    "latency": 38.425
+    "url": "http://stbellevillewireless.rogers.com:8080/speedtest/upload.php",
+    "lat": "44.1628",
+    "lon": "-77.3832",
+    "name": "Belleville, ON",
+    "country": "Canada",
+    "cc": "CA",
+    "sponsor": "Rogers Wireless",
+    "id": "46760",
+    "host": "stbellevillewireless.rogers.com:8080",
+    "d": 1548.7061134255384,
+    "latency": 32.415
   },
-  "timestamp": "2026-12-27T03:54:24.242565Z",
-  "bytes_sent": 30654464,
-  "bytes_received": 95191816,
-  "share": "http://www.speedtest.net/result/20070522569.png",
+  "timestamp": "2026-12-27T03:59:23.827394Z",
+  "bytes_sent": 29794304,
+  "bytes_received": 123793514,
+  "share": "http://www.speedtest.net/result/20070530159.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-27T03:54:46Z",
+  "recorded_at": "2026-12-27T03:59:46Z",
   "host": "r510"
 }
