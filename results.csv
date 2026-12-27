@@ -6240,3 +6240,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-27T03:49:23.798371Z,r510,36.373,75.686,23.167,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20070515085.png
 2026-12-27T03:54:24.242565Z,r510,38.425,76.088,24.192,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20070522569.png
 2026-12-27T03:59:23.827394Z,r510,32.415,98.912,23.689,46760,"Belleville, ON",Rogers Wireless,"Belleville, ON, CA",,http://www.speedtest.net/result/20070530159.png
+2026-12-27T04:04:24.392449Z,r510,36.397,103.280,24.666,46760,"Belleville, ON",Rogers Wireless,"Belleville, ON, CA",,http://www.speedtest.net/result/20070538184.png
