@@ -6421,3 +6421,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-27T18:54:25.512743Z,r510,70.872,76.310,19.514,12334,Manati,DM Wireless,"Manati, PR",,http://www.speedtest.net/result/20072583252.png
 2026-12-27T18:59:25.402878Z,r510,27.165,111.958,23.505,2406,"Allendale, MI",Spectrum,"Allendale, MI, US",,http://www.speedtest.net/result/20072595482.png
 2026-12-27T19:04:25.347162Z,r510,26.837,109.878,23.862,2406,"Allendale, MI",Spectrum,"Allendale, MI, US",,http://www.speedtest.net/result/20072608496.png
+2026-12-27T19:09:24.688343Z,r510,23.349,110.878,23.963,2406,"Allendale, MI",Spectrum,"Allendale, MI, US",,http://www.speedtest.net/result/20072620879.png
