@@ -6253,3 +6253,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-27T04:54:23.864649Z,r510,32.437,93.934,23.878,46760,"Belleville, ON",Rogers Wireless,"Belleville, ON, CA",,http://www.speedtest.net/result/20070614760.png
 2026-12-27T04:59:24.287031Z,r510,31.768,99.426,23.550,46760,"Belleville, ON",Rogers Wireless,"Belleville, ON, CA",,http://www.speedtest.net/result/20070622356.png
 2026-12-27T05:04:24.008218Z,r510,33.127,93.596,22.938,46760,"Belleville, ON",Rogers Wireless,"Belleville, ON, CA",,http://www.speedtest.net/result/20070630556.png
+2026-12-27T05:09:23.822004Z,r510,33.003,100.057,23.682,46760,"Belleville, ON",Rogers Wireless,"Belleville, ON, CA",,http://www.speedtest.net/result/20070638471.png
