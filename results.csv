@@ -6385,3 +6385,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-27T15:54:25.007704Z,r510,33.083,106.184,23.950,46760,"Belleville, ON",Rogers Wireless,"Belleville, ON, CA",,http://www.speedtest.net/result/20072084955.png
 2026-12-27T15:59:25.509995Z,r510,72.273,89.532,20.232,12334,Manati,DM Wireless,"Manati, PR",,http://www.speedtest.net/result/20072099121.png
 2026-12-27T16:04:25.073475Z,r510,70.887,98.737,20.707,12334,Manati,DM Wireless,"Manati, PR",,http://www.speedtest.net/result/20072113784.png
+2026-12-27T16:09:24.756266Z,r510,74.433,90.615,22.800,12334,Manati,DM Wireless,"Manati, PR",,http://www.speedtest.net/result/20072127859.png
