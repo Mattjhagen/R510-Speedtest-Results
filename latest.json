@@ -1,7 +1,7 @@
 {
-  "download": 107491804.19019803,
-  "upload": 23558104.771249034,
-  "ping": 34.936,
+  "download": 92598015.97546111,
+  "upload": 23611623.03668849,
+  "ping": 33.018,
   "server": {
     "url": "http://stbellevillewireless.rogers.com:8080/speedtest/upload.php",
     "lat": "44.1628",
@@ -13,12 +13,12 @@
     "id": "46760",
     "host": "stbellevillewireless.rogers.com:8080",
     "d": 1548.7061134255384,
-    "latency": 34.936
+    "latency": 33.018
   },
-  "timestamp": "2026-12-27T05:44:23.739461Z",
-  "bytes_sent": 29638656,
-  "bytes_received": 134660614,
-  "share": "http://www.speedtest.net/result/20070695059.png",
+  "timestamp": "2026-12-27T05:49:24.241827Z",
+  "bytes_sent": 29802496,
+  "bytes_received": 116121882,
+  "share": "http://www.speedtest.net/result/20070702952.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-27T05:44:46Z",
+  "recorded_at": "2026-12-27T05:49:46Z",
   "host": "r510"
 }
