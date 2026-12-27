@@ -1,24 +1,24 @@
 {
-  "download": 106951819.41405429,
-  "upload": 24173040.732074305,
-  "ping": 32.499,
+  "download": 63538913.377625,
+  "upload": 23081178.657673113,
+  "ping": 42.806,
   "server": {
-    "url": "http://stbellevillewireless.rogers.com:8080/speedtest/upload.php",
-    "lat": "44.1628",
-    "lon": "-77.3832",
-    "name": "Belleville, ON",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "Rogers Wireless",
-    "id": "46760",
-    "host": "stbellevillewireless.rogers.com:8080",
-    "d": 1548.7061134255384,
-    "latency": 32.499
+    "url": "http://speedtest-atl.melbicom.net:8080/speedtest/upload.php",
+    "lat": "33.7483",
+    "lon": "-84.3911",
+    "name": "Atlanta, GA",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "Melbicom",
+    "id": "48043",
+    "host": "speedtest-atl.melbicom.net:8080",
+    "d": 1315.6586760637645,
+    "latency": 42.806
   },
-  "timestamp": "2026-12-27T06:54:23.783727Z",
-  "bytes_sent": 30367744,
-  "bytes_received": 134128134,
-  "share": "http://www.speedtest.net/result/20070807644.png",
+  "timestamp": "2026-12-27T06:59:23.987514Z",
+  "bytes_sent": 29548544,
+  "bytes_received": 79524616,
+  "share": "http://www.speedtest.net/result/20070817133.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-27T06:54:46Z",
+  "recorded_at": "2026-12-27T07:00:26Z",
   "host": "r510"
 }
