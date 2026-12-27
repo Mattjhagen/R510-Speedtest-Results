@@ -6455,3 +6455,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-27T21:44:25.198636Z,r510,24.706,111.740,23.137,2406,"Allendale, MI",Spectrum,"Allendale, MI, US",,http://www.speedtest.net/result/20072967393.png
 2026-12-27T21:49:25.114820Z,r510,24.029,107.692,23.721,2406,"Allendale, MI",Spectrum,"Allendale, MI, US",,http://www.speedtest.net/result/20072976811.png
 2026-12-27T21:54:24.574300Z,r510,24.577,113.396,23.647,2406,"Allendale, MI",Spectrum,"Allendale, MI, US",,http://www.speedtest.net/result/20072986049.png
+2026-12-27T21:59:25.049163Z,r510,55.111,77.572,24.334,75509,"Burlington, VT",Fidium,"Burlington, VT, US",,http://www.speedtest.net/result/20072995279.png

@@ -1,24 +1,24 @@
 {
-  "download": 113395888.0093847,
-  "upload": 23646693.34445991,
-  "ping": 24.577,
+  "download": 77571702.57645786,
+  "upload": 24334339.256298084,
+  "ping": 55.111,
   "server": {
-    "url": "http://aldlmi-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
-    "lat": "43.0161",
-    "lon": "-86.1267",
-    "name": "Allendale, MI",
+    "url": "http://speedtest2.vt.mycci.net:8080/speedtest/upload.php",
+    "lat": "44.4667",
+    "lon": "-73.1500",
+    "name": "Burlington, VT",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Spectrum",
-    "id": "2406",
-    "host": "aldlmi-speedtest-ookla-01.st.charter.com:8080",
-    "d": 833.9406478074461,
-    "latency": 24.577
+    "sponsor": "Fidium",
+    "id": "75509",
+    "host": "speedtest2.vt.mycci.net:8080",
+    "d": 1887.0525230460942,
+    "latency": 55.111
   },
-  "timestamp": "2026-12-27T21:54:24.574300Z",
-  "bytes_sent": 29745152,
-  "bytes_received": 142425488,
-  "share": "http://www.speedtest.net/result/20072986049.png",
+  "timestamp": "2026-12-27T21:59:25.049163Z",
+  "bytes_sent": 30867456,
+  "bytes_received": 97249562,
+  "share": "http://www.speedtest.net/result/20072995279.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-27T21:54:47Z",
+  "recorded_at": "2026-12-27T21:59:48Z",
   "host": "r510"
 }
