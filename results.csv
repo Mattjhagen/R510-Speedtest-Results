@@ -6229,3 +6229,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-27T02:54:23.711391Z,r510,41.546,82.140,23.547,51171,"New York, NY",WebNX Inc,"New York, NY, US",,http://www.speedtest.net/result/20070432147.png
 2026-12-27T02:59:24.480295Z,r510,36.188,84.839,23.039,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20070439338.png
 2026-12-27T03:04:24.325980Z,r510,39.266,72.844,23.148,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20070447285.png
+2026-12-27T03:09:24.263238Z,r510,38.62,76.111,24.771,36817,"New York, NY",Surfshark Ltd,"New York, NY, US",,http://www.speedtest.net/result/20070454572.png
