@@ -1,24 +1,24 @@
 {
-  "download": 106184175.17905937,
-  "upload": 23950463.480898745,
-  "ping": 33.083,
+  "download": 89531577.27686773,
+  "upload": 20231721.693815373,
+  "ping": 72.273,
   "server": {
-    "url": "http://stbellevillewireless.rogers.com:8080/speedtest/upload.php",
-    "lat": "44.1628",
-    "lon": "-77.3832",
-    "name": "Belleville, ON",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "Rogers Wireless",
-    "id": "46760",
-    "host": "stbellevillewireless.rogers.com:8080",
-    "d": 1548.7061134255384,
-    "latency": 33.083
+    "url": "http://mivelocidadpr.com:8080/speedtest/upload.php",
+    "lat": "18.4325",
+    "lon": "-66.4844",
+    "name": "Manati",
+    "country": "Puerto Rico",
+    "cc": "PR",
+    "sponsor": "DM Wireless",
+    "id": "12334",
+    "host": "mivelocidadpr.com:8080",
+    "d": 3775.871327913479,
+    "latency": 72.273
   },
-  "timestamp": "2026-12-27T15:54:25.007704Z",
-  "bytes_sent": 30121984,
-  "bytes_received": 133263642,
-  "share": "http://www.speedtest.net/result/20072084955.png",
+  "timestamp": "2026-12-27T15:59:25.509995Z",
+  "bytes_sent": 28278784,
+  "bytes_received": 113118608,
+  "share": "http://www.speedtest.net/result/20072099121.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-27T15:54:47Z",
+  "recorded_at": "2026-12-27T15:59:51Z",
   "host": "r510"
 }
