@@ -6322,3 +6322,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-27T10:39:25.384678Z,r510,40.396,68.780,22.068,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/20071244903.png
 2026-12-27T10:44:25.453370Z,r510,36.618,89.552,22.804,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/20071256908.png
 2026-12-27T10:49:24.951380Z,r510,40.31,78.226,22.613,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/20071268365.png
+2026-12-27T10:54:24.565892Z,r510,38.7,80.649,23.526,68990,"Carlisle, PA",Brightspeed,"Carlisle, PA, US",,http://www.speedtest.net/result/20071279762.png
