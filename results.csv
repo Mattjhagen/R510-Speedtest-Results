@@ -6596,3 +6596,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T09:44:28.604177Z,r510,152.627,39.870,11.510,34975,Sapucaí-Mirim,MiTelecom,"Sapucaí-Mirim, BR",,http://www.speedtest.net/result/20074322370.png
 2026-12-28T09:49:28.404698Z,r510,151.857,44.452,13.616,34975,Sapucaí-Mirim,MiTelecom,"Sapucaí-Mirim, BR",,http://www.speedtest.net/result/20074335087.png
 2026-12-28T09:54:27.670330Z,r510,152.111,33.405,11.151,34975,Sapucaí-Mirim,MiTelecom,"Sapucaí-Mirim, BR",,http://www.speedtest.net/result/20074347937.png
+2026-12-28T09:59:27.829058Z,r510,44.099,78.840,24.277,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/20074360372.png
