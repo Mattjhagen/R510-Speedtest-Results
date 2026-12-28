@@ -6742,3 +6742,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T21:54:33.071225Z,r510,110.293,65.359,13.180,14859,San José,Liberty Costa Rica,"San José, CR",,http://www.speedtest.net/result/20076633741.png
 2026-12-28T21:59:32.932710Z,r510,39.913,75.731,17.162,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20076645551.png
 2026-12-28T22:04:33.038299Z,r510,41.325,75.020,19.373,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20076657499.png
+2026-12-28T22:09:32.798111Z,r510,41.552,80.680,19.876,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20076668580.png
