@@ -1,7 +1,7 @@
 {
-  "download": 22296836.456261132,
-  "upload": 12987915.466629203,
-  "ping": 153.679,
+  "download": 33916933.06772399,
+  "upload": 11375185.521384533,
+  "ping": 153.548,
   "server": {
     "url": "http://ookla.mitelecom.net.br:8080/speedtest/upload.php",
     "lat": "-22.7486",
@@ -13,12 +13,12 @@
     "id": "34975",
     "host": "ookla.mitelecom.net.br:8080",
     "d": 8797.392020172094,
-    "latency": 153.679
+    "latency": 153.548
   },
-  "timestamp": "2026-12-28T08:39:28.235780Z",
-  "bytes_sent": 16859136,
-  "bytes_received": 28191307,
-  "share": "http://www.speedtest.net/result/20074158961.png",
+  "timestamp": "2026-12-28T08:44:27.658312Z",
+  "bytes_sent": 14393344,
+  "bytes_received": 43040350,
+  "share": "http://www.speedtest.net/result/20074171216.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-28T08:39:54Z",
+  "recorded_at": "2026-12-28T08:44:53Z",
   "host": "r510"
 }
