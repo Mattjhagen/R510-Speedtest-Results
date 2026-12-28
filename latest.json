@@ -1,7 +1,7 @@
 {
-  "download": 49826743.26921747,
-  "upload": 18236294.58973112,
-  "ping": 51.394,
+  "download": 40037864.02672321,
+  "upload": 19050859.475593604,
+  "ping": 49.639,
   "server": {
     "url": "http://ooklaspeedtest.wilcowireless.com:8080/speedtest/upload.php",
     "lat": "37.4184",
@@ -13,12 +13,12 @@
     "id": "38452",
     "host": "ooklaspeedtest.wilcowireless.com:8080",
     "d": 426.087953347941,
-    "latency": 51.394
+    "latency": 49.639
   },
-  "timestamp": "2026-12-28T17:24:32.478395Z",
-  "bytes_sent": 23748608,
-  "bytes_received": 62892974,
-  "share": "http://www.speedtest.net/result/20075836112.png",
+  "timestamp": "2026-12-28T17:29:31.734231Z",
+  "bytes_sent": 23904256,
+  "bytes_received": 50241832,
+  "share": "http://www.speedtest.net/result/20075853289.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-28T17:25:03Z",
+  "recorded_at": "2026-12-28T17:30:03Z",
   "host": "r510"
 }
