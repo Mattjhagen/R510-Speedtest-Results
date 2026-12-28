@@ -1,24 +1,24 @@
 {
-  "download": 104237468.81720956,
-  "upload": 24077469.002155434,
-  "ping": 39.132,
+  "download": 24343878.70352198,
+  "upload": 11918906.9779117,
+  "ping": 155.34,
   "server": {
-    "url": "http://speedtest.atl.fdcservers.net:8080/speedtest/upload.php",
-    "lat": "33.7483",
-    "lon": "-84.3911",
-    "name": "Atlanta, GA",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "fdcservers.net",
-    "id": "26653",
-    "host": "speedtest.atl.fdcservers.net:8080",
-    "d": 1315.6586760637645,
-    "latency": 39.132
+    "url": "http://ookla.mitelecom.net.br:8080/speedtest/upload.php",
+    "lat": "-22.7486",
+    "lon": "-45.7466",
+    "name": "Sapuca\u00ed-Mirim",
+    "country": "Brazil",
+    "cc": "BR",
+    "sponsor": "MiTelecom",
+    "id": "34975",
+    "host": "ookla.mitelecom.net.br:8080",
+    "d": 8797.392020172094,
+    "latency": 155.34
   },
-  "timestamp": "2026-12-28T06:54:27.259687Z",
-  "bytes_sent": 30400512,
-  "bytes_received": 130531144,
-  "share": "http://www.speedtest.net/result/20073919369.png",
+  "timestamp": "2026-12-28T06:59:26.813855Z",
+  "bytes_sent": 15032320,
+  "bytes_received": 30548993,
+  "share": "http://www.speedtest.net/result/20073930077.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-28T06:54:49Z",
+  "recorded_at": "2026-12-28T06:59:53Z",
   "host": "r510"
 }
