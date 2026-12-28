@@ -6574,3 +6574,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T07:54:27.890959Z,r510,153.665,21.200,14.231,34975,Sapucaí-Mirim,MiTelecom,"Sapucaí-Mirim, BR",,http://www.speedtest.net/result/20074053379.png
 2026-12-28T07:59:27.551584Z,r510,151.568,24.518,10.610,34975,Sapucaí-Mirim,MiTelecom,"Sapucaí-Mirim, BR",,http://www.speedtest.net/result/20074064620.png
 2026-12-28T08:04:28.253446Z,r510,153.127,17.361,10.519,34975,Sapucaí-Mirim,MiTelecom,"Sapucaí-Mirim, BR",,http://www.speedtest.net/result/20074076541.png
+2026-12-28T08:09:27.934012Z,r510,156.003,23.292,9.807,34975,Sapucaí-Mirim,MiTelecom,"Sapucaí-Mirim, BR",,http://www.speedtest.net/result/20074088209.png
