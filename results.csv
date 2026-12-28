@@ -6705,3 +6705,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T18:49:32.906317Z,r510,50.015,30.787,15.060,38452,"Neodesha, KS",Wilco Wireless Inc.,"Neodesha, KS, US",,http://www.speedtest.net/result/20076117686.png
 2026-12-28T18:54:32.826532Z,r510,50.699,39.119,16.875,38452,"Neodesha, KS",Wilco Wireless Inc.,"Neodesha, KS, US",,http://www.speedtest.net/result/20076133086.png
 2026-12-28T18:59:32.999912Z,r510,108.155,87.152,10.147,61035,San José,REYCOM CR,"San José, CR",,http://www.speedtest.net/result/20076148318.png
+2026-12-28T19:04:33.526924Z,r510,109.511,73.638,14.492,61035,San José,REYCOM CR,"San José, CR",,http://www.speedtest.net/result/20076163865.png
