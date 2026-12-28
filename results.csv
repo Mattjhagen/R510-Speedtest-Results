@@ -6491,3 +6491,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T00:44:25.624629Z,r510,51.868,71.243,24.692,75509,"Burlington, VT",Fidium,"Burlington, VT, US",,http://www.speedtest.net/result/20073261811.png
 2026-12-28T00:49:26.357084Z,r510,61.032,89.935,24.924,75509,"Burlington, VT",Fidium,"Burlington, VT, US",,http://www.speedtest.net/result/20073269345.png
 2026-12-28T00:54:25.784813Z,r510,50.484,84.131,24.052,75509,"Burlington, VT",Fidium,"Burlington, VT, US",,http://www.speedtest.net/result/20073276613.png
+2026-12-28T01:04:26.205393Z,r510,58.438,8.925,6.783,17457,"Dalton, GA",Dalton Utilities - OptiLink,"Dalton, GA, US",,http://www.speedtest.net/result/20073292474.png
