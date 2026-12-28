@@ -1,24 +1,24 @@
 {
-  "download": 70293909.93430877,
-  "upload": 14308042.092226917,
-  "ping": 107.484,
+  "download": 35712548.571243025,
+  "upload": 8000786.812614144,
+  "ping": 94.59,
   "server": {
-    "url": "http://speedtest.reycom.cr:8080/speedtest/upload.php",
-    "lat": "9.9281",
-    "lon": "-84.0907",
-    "name": "San Jos\u00e9",
-    "country": "Costa Rica",
-    "cc": "CR",
-    "sponsor": "REYCOM CR",
-    "id": "61035",
-    "host": "speedtest.reycom.cr:8080",
-    "d": 3671.68972591126,
-    "latency": 107.484
+    "url": "http://speed-01.ideay.com:8080/speedtest/upload.php",
+    "lat": "12.1364",
+    "lon": "-86.2514",
+    "name": "Managua",
+    "country": "Nicaragua",
+    "cc": "NI",
+    "sponsor": "IDEAY - EQUIPOS Y SISTEMAS S.A.",
+    "id": "51587",
+    "host": "speed-01.ideay.com:8080",
+    "d": 3371.949568600763,
+    "latency": 94.59
   },
-  "timestamp": "2026-12-28T21:39:32.978843Z",
-  "bytes_sent": 17973248,
-  "bytes_received": 88028148,
-  "share": "http://www.speedtest.net/result/20076597325.png",
+  "timestamp": "2026-12-28T21:44:33.364543Z",
+  "bytes_sent": 10092544,
+  "bytes_received": 44830755,
+  "share": "http://www.speedtest.net/result/20076610108.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-28T21:39:57Z",
+  "recorded_at": "2026-12-28T21:44:58Z",
   "host": "r510"
 }
