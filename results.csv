@@ -6589,3 +6589,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T09:09:27.855842Z,r510,157.149,13.249,7.345,32624,Caçapava,Vello 100% Fibra,"Caçapava, BR",,http://www.speedtest.net/result/20074231795.png
 2026-12-28T09:14:28.409079Z,r510,152.9,26.151,12.006,34975,Sapucaí-Mirim,MiTelecom,"Sapucaí-Mirim, BR",,http://www.speedtest.net/result/20074244821.png
 2026-12-28T09:19:27.954148Z,r510,151.922,20.686,12.198,34975,Sapucaí-Mirim,MiTelecom,"Sapucaí-Mirim, BR",,http://www.speedtest.net/result/20074257588.png
+2026-12-28T09:24:28.489747Z,r510,153.309,29.005,12.348,34975,Sapucaí-Mirim,MiTelecom,"Sapucaí-Mirim, BR",,http://www.speedtest.net/result/20074270245.png
