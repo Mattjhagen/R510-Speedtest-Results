@@ -6680,3 +6680,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T16:44:31.601423Z,r510,49.98,36.488,18.077,38452,"Neodesha, KS",Wilco Wireless Inc.,"Neodesha, KS, US",,http://www.speedtest.net/result/20075695117.png
 2026-12-28T16:49:31.775857Z,r510,,53.285,13.325,10936,"Tulsa, OK","Encore Communications, Inc.","Tulsa, OK, US",,http://www.speedtest.net/result/20075712575.png
 2026-12-28T16:54:31.991317Z,r510,50.719,36.287,18.856,38452,"Neodesha, KS",Wilco Wireless Inc.,"Neodesha, KS, US",,http://www.speedtest.net/result/20075730226.png
+2026-12-28T16:59:32.027236Z,r510,,61.638,16.368,10936,"Tulsa, OK","Encore Communications, Inc.","Tulsa, OK, US",,http://www.speedtest.net/result/20075747660.png
