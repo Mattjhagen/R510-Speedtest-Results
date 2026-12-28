@@ -6634,3 +6634,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T12:54:30.209379Z,r510,44.767,85.576,23.673,6030,"Ashburn, VA",fdcservers.net,"Ashburn, VA, US",,http://www.speedtest.net/result/20074868962.png
 2026-12-28T12:59:30.396139Z,r510,161.394,55.792,6.109,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20074885647.png
 2026-12-28T13:04:30.392852Z,r510,163.693,51.030,3.833,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20074902950.png
+2026-12-28T13:09:29.747282Z,r510,154.602,57.617,4.914,56792,Taubaté,NipBr Telecom,"Taubaté, BR",,http://www.speedtest.net/result/20074919767.png
