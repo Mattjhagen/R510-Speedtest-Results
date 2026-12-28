@@ -1,24 +1,24 @@
 {
-  "download": 13248802.333160294,
-  "upload": 7345189.284516403,
-  "ping": 157.149,
+  "download": 26151182.302802566,
+  "upload": 12005627.218831921,
+  "ping": 152.9,
   "server": {
-    "url": "http://speed.vello.com.br:8080/speedtest/upload.php",
-    "lat": "-23.0997",
-    "lon": "-45.7081",
-    "name": "Ca\u00e7apava",
+    "url": "http://ookla.mitelecom.net.br:8080/speedtest/upload.php",
+    "lat": "-22.7486",
+    "lon": "-45.7466",
+    "name": "Sapuca\u00ed-Mirim",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "Vello 100% Fibra",
-    "id": "32624",
-    "host": "speed.vello.com.br:8080",
-    "d": 8831.282988590889,
-    "latency": 157.149
+    "sponsor": "MiTelecom",
+    "id": "34975",
+    "host": "ookla.mitelecom.net.br:8080",
+    "d": 8797.392020172094,
+    "latency": 152.9
   },
-  "timestamp": "2026-12-28T09:09:27.855842Z",
-  "bytes_sent": 9322496,
-  "bytes_received": 16783108,
-  "share": "http://www.speedtest.net/result/20074231795.png",
+  "timestamp": "2026-12-28T09:14:28.409079Z",
+  "bytes_sent": 15228928,
+  "bytes_received": 33064995,
+  "share": "http://www.speedtest.net/result/20074244821.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-28T09:09:54Z",
+  "recorded_at": "2026-12-28T09:14:54Z",
   "host": "r510"
 }
