@@ -1,6 +1,6 @@
 {
-  "download": 917529.2287211894,
-  "upload": 32134.756359977328,
+  "download": 1579672.2290813655,
+  "upload": 173599.9809225136,
   "ping": null,
   "server": {
     "url": "http://speedtest.gta.g6internet.com.br:8080/speedtest/upload.php",
@@ -15,10 +15,10 @@
     "d": 8836.277333455126,
     "latency": null
   },
-  "timestamp": "2026-12-28T15:24:29.635195Z",
-  "bytes_sent": 40960,
-  "bytes_received": 1762020,
-  "share": "http://www.speedtest.net/result/20075410811.png",
+  "timestamp": "2026-12-28T15:29:29.766154Z",
+  "bytes_sent": 221184,
+  "bytes_received": 2252796,
+  "share": "http://www.speedtest.net/result/20075428778.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-28T15:26:00Z",
+  "recorded_at": "2026-12-28T15:30:56Z",
   "host": "r510"
 }
