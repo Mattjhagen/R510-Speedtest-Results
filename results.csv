@@ -6738,3 +6738,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T21:34:33.114903Z,r510,104.452,69.355,15.370,14859,San José,Liberty Costa Rica,"San José, CR",,http://www.speedtest.net/result/20076585166.png
 2026-12-28T21:39:32.978843Z,r510,107.484,70.294,14.308,61035,San José,REYCOM CR,"San José, CR",,http://www.speedtest.net/result/20076597325.png
 2026-12-28T21:44:33.364543Z,r510,94.59,35.713,8.001,51587,Managua,IDEAY - EQUIPOS Y SISTEMAS S.A.,"Managua, NI",,http://www.speedtest.net/result/20076610108.png
+2026-12-28T21:49:33.094210Z,r510,96.178,47.763,11.063,51587,Managua,IDEAY - EQUIPOS Y SISTEMAS S.A.,"Managua, NI",,http://www.speedtest.net/result/20076621867.png
