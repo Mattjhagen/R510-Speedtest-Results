@@ -6740,3 +6740,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T21:44:33.364543Z,r510,94.59,35.713,8.001,51587,Managua,IDEAY - EQUIPOS Y SISTEMAS S.A.,"Managua, NI",,http://www.speedtest.net/result/20076610108.png
 2026-12-28T21:49:33.094210Z,r510,96.178,47.763,11.063,51587,Managua,IDEAY - EQUIPOS Y SISTEMAS S.A.,"Managua, NI",,http://www.speedtest.net/result/20076621867.png
 2026-12-28T21:54:33.071225Z,r510,110.293,65.359,13.180,14859,San José,Liberty Costa Rica,"San José, CR",,http://www.speedtest.net/result/20076633741.png
+2026-12-28T21:59:32.932710Z,r510,39.913,75.731,17.162,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20076645551.png
