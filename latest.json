@@ -1,24 +1,24 @@
 {
-  "download": 96345449.10328831,
-  "upload": 23363901.54791544,
-  "ping": 44.012,
+  "download": 102287157.84535457,
+  "upload": 14383158.983411603,
+  "ping": 43.771,
   "server": {
-    "url": "http://speedtest.iad.fdcservers.net:8080/speedtest/upload.php",
-    "lat": "39.0438",
-    "lon": "-77.4874",
+    "url": "http://ashburn.va.speedtest.frontier.com:8080/speedtest/upload.php",
+    "lat": "39.0516",
+    "lon": "-77.4832",
     "name": "Ashburn, VA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "fdcservers.net",
-    "id": "6030",
-    "host": "speedtest.iad.fdcservers.net:8080",
-    "d": 1586.0100810102185,
-    "latency": 44.012
+    "sponsor": "Frontier",
+    "id": "14229",
+    "host": "ashburn.va.speedtest.frontier.com:8080",
+    "d": 1586.1399766794157,
+    "latency": 43.771
   },
-  "timestamp": "2026-12-28T11:54:30.320228Z",
-  "bytes_sent": 29892608,
-  "bytes_received": 121494928,
-  "share": "http://www.speedtest.net/result/20074679326.png",
+  "timestamp": "2026-12-28T11:59:29.725424Z",
+  "bytes_sent": 21938176,
+  "bytes_received": 135062928,
+  "share": "http://www.speedtest.net/result/20074694320.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-28T11:54:53Z",
+  "recorded_at": "2026-12-28T11:59:55Z",
   "host": "r510"
 }
