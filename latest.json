@@ -1,24 +1,24 @@
 {
-  "download": 43649131.637210175,
-  "upload": 14531652.323386975,
-  "ping": null,
+  "download": 27017648.15810304,
+  "upload": 14942806.93912826,
+  "ping": 53.255,
   "server": {
-    "url": "http://speedtest.okencore.com:8080/speedtest/upload.php",
-    "lat": "36.1539",
-    "lon": "-95.9925",
-    "name": "Tulsa, OK",
+    "url": "http://ooklaspeedtest.wilcowireless.com:8080/speedtest/upload.php",
+    "lat": "37.4184",
+    "lon": "-95.6803",
+    "name": "Neodesha, KS",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Encore Communications, Inc.",
-    "id": "10936",
-    "host": "speedtest.okencore.com:8080",
-    "d": 566.0225915626906,
-    "latency": null
+    "sponsor": "Wilco Wireless Inc.",
+    "id": "38452",
+    "host": "ooklaspeedtest.wilcowireless.com:8080",
+    "d": 426.087953347941,
+    "latency": 53.255
   },
-  "timestamp": "2026-12-28T17:59:33.243103Z",
-  "bytes_sent": 18235392,
-  "bytes_received": 54705716,
-  "share": "http://www.speedtest.net/result/20075954805.png",
+  "timestamp": "2026-12-28T18:04:33.586366Z",
+  "bytes_sent": 19185664,
+  "bytes_received": 33893872,
+  "share": "http://www.speedtest.net/result/20075972007.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-28T18:00:03Z",
+  "recorded_at": "2026-12-28T18:05:04Z",
   "host": "r510"
 }
