@@ -6561,3 +6561,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T06:49:26.731774Z,r510,40.424,94.986,23.308,26653,"Atlanta, GA",fdcservers.net,"Atlanta, GA, US",,http://www.speedtest.net/result/20073909080.png
 2026-12-28T06:54:27.259687Z,r510,39.132,104.237,24.077,26653,"Atlanta, GA",fdcservers.net,"Atlanta, GA, US",,http://www.speedtest.net/result/20073919369.png
 2026-12-28T06:59:26.813855Z,r510,155.34,24.344,11.919,34975,Sapucaí-Mirim,MiTelecom,"Sapucaí-Mirim, BR",,http://www.speedtest.net/result/20073930077.png
+2026-12-28T07:04:27.281550Z,r510,154.316,35.068,11.308,34975,Sapucaí-Mirim,MiTelecom,"Sapucaí-Mirim, BR",,http://www.speedtest.net/result/20073941233.png
