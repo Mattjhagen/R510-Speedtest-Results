@@ -1,24 +1,24 @@
 {
-  "download": 47763079.737544805,
-  "upload": 11062516.09293124,
-  "ping": 96.178,
+  "download": 65358889.47855007,
+  "upload": 13180018.203587376,
+  "ping": 110.293,
   "server": {
-    "url": "http://speed-01.ideay.com:8080/speedtest/upload.php",
-    "lat": "12.1364",
-    "lon": "-86.2514",
-    "name": "Managua",
-    "country": "Nicaragua",
-    "cc": "NI",
-    "sponsor": "IDEAY - EQUIPOS Y SISTEMAS S.A.",
-    "id": "51587",
-    "host": "speed-01.ideay.com:8080",
-    "d": 3371.949568600763,
-    "latency": 96.178
+    "url": "http://speedtest.ct.co.cr:8080/speedtest/upload.php",
+    "lat": "9.9408",
+    "lon": "-84.0247",
+    "name": "San Jos\u00e9",
+    "country": "Costa Rica",
+    "cc": "CR",
+    "sponsor": "Liberty Costa Rica",
+    "id": "14859",
+    "host": "speedtest.ct.co.cr:8080",
+    "d": 3672.3928873423874,
+    "latency": 110.293
   },
-  "timestamp": "2026-12-28T21:49:33.094210Z",
-  "bytes_sent": 13983744,
-  "bytes_received": 60281196,
-  "share": "http://www.speedtest.net/result/20076621867.png",
+  "timestamp": "2026-12-28T21:54:33.071225Z",
+  "bytes_sent": 16678912,
+  "bytes_received": 82717036,
+  "share": "http://www.speedtest.net/result/20076633741.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-28T21:49:57Z",
+  "recorded_at": "2026-12-28T21:54:57Z",
   "host": "r510"
 }
