@@ -6719,3 +6719,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T19:59:32.973849Z,r510,108.159,84.487,12.992,61035,San José,REYCOM CR,"San José, CR",,http://www.speedtest.net/result/20076328650.png
 2026-12-28T20:04:33.066095Z,r510,108.297,92.660,14.067,14859,San José,Liberty Costa Rica,"San José, CR",,http://www.speedtest.net/result/20076343361.png
 2026-12-28T20:09:32.740750Z,r510,105.213,85.835,10.875,14859,San José,Liberty Costa Rica,"San José, CR",,http://www.speedtest.net/result/20076357677.png
+2026-12-28T20:14:32.760273Z,r510,105.244,81.406,18.043,14859,San José,Liberty Costa Rica,"San José, CR",,http://www.speedtest.net/result/20076372321.png
