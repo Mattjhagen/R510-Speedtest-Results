@@ -1,7 +1,7 @@
 {
-  "download": 97720212.964593,
-  "upload": 23140793.21425464,
-  "ping": 41.448,
+  "download": 95881419.93790148,
+  "upload": 23478007.445498165,
+  "ping": 39.473,
   "server": {
     "url": "http://speedtest.atl.fdcservers.net:8080/speedtest/upload.php",
     "lat": "33.7483",
@@ -13,12 +13,12 @@
     "id": "26653",
     "host": "speedtest.atl.fdcservers.net:8080",
     "d": 1315.6586760637645,
-    "latency": 41.448
+    "latency": 39.473
   },
-  "timestamp": "2026-12-28T04:49:27.505871Z",
-  "bytes_sent": 29065216,
-  "bytes_received": 123409808,
-  "share": "http://www.speedtest.net/result/20073675598.png",
+  "timestamp": "2026-12-28T04:54:27.136627Z",
+  "bytes_sent": 29499392,
+  "bytes_received": 121514624,
+  "share": "http://www.speedtest.net/result/20073684435.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-28T04:49:50Z",
+  "recorded_at": "2026-12-28T04:54:49Z",
   "host": "r510"
 }
