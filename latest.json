@@ -1,24 +1,24 @@
 {
-  "download": 90703211.87226894,
-  "upload": 13313074.694320405,
-  "ping": 105.237,
+  "download": 70781058.38162936,
+  "upload": 10620827.123116838,
+  "ping": 110.416,
   "server": {
-    "url": "http://speedtest.ct.co.cr:8080/speedtest/upload.php",
-    "lat": "9.9408",
-    "lon": "-84.0247",
+    "url": "http://speedtest.reycom.cr:8080/speedtest/upload.php",
+    "lat": "9.9281",
+    "lon": "-84.0907",
     "name": "San Jos\u00e9",
     "country": "Costa Rica",
     "cc": "CR",
-    "sponsor": "Liberty Costa Rica",
-    "id": "14859",
-    "host": "speedtest.ct.co.cr:8080",
-    "d": 3672.3928873423874,
-    "latency": 105.237
+    "sponsor": "REYCOM CR",
+    "id": "61035",
+    "host": "speedtest.reycom.cr:8080",
+    "d": 3671.68972591126,
+    "latency": 110.416
   },
-  "timestamp": "2026-12-28T21:09:33.430651Z",
-  "bytes_sent": 16752640,
-  "bytes_received": 113902662,
-  "share": "http://www.speedtest.net/result/20076521991.png",
+  "timestamp": "2026-12-28T21:14:33.551036Z",
+  "bytes_sent": 14131200,
+  "bytes_received": 89377368,
+  "share": "http://www.speedtest.net/result/20076535486.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-28T21:09:58Z",
+  "recorded_at": "2026-12-28T21:15:00Z",
   "host": "r510"
 }
