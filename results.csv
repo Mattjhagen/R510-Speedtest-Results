@@ -6668,3 +6668,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T15:44:30.595737Z,r510,,0.697,0.395,76069,Guaratinguetá,G6 internet,"Guaratinguetá, BR",,http://www.speedtest.net/result/20075483595.png
 2026-12-28T15:49:30.406713Z,r510,,0.375,0.129,76069,Guaratinguetá,G6 internet,"Guaratinguetá, BR",,http://www.speedtest.net/result/20075502099.png
 2026-12-28T15:54:30.480652Z,r510,,3.687,0.148,76069,Guaratinguetá,G6 internet,"Guaratinguetá, BR",,http://www.speedtest.net/result/20075518805.png
+2026-12-28T15:59:30.656087Z,r510,52.137,42.297,18.043,38452,"Neodesha, KS",Wilco Wireless Inc.,"Neodesha, KS, US",,http://www.speedtest.net/result/20075533441.png
