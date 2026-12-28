@@ -6733,3 +6733,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T21:09:33.430651Z,r510,105.237,90.703,13.313,14859,San José,Liberty Costa Rica,"San José, CR",,http://www.speedtest.net/result/20076521991.png
 2026-12-28T21:14:33.551036Z,r510,110.416,70.781,10.621,61035,San José,REYCOM CR,"San José, CR",,http://www.speedtest.net/result/20076535486.png
 2026-12-28T21:19:33.456604Z,r510,110.322,78.638,11.390,61035,San José,REYCOM CR,"San José, CR",,http://www.speedtest.net/result/20076547933.png
+2026-12-28T21:24:33.379272Z,r510,93.93,47.092,7.307,51587,Managua,IDEAY - EQUIPOS Y SISTEMAS S.A.,"Managua, NI",,http://www.speedtest.net/result/20076560607.png
