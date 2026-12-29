@@ -1,6 +1,6 @@
 {
-  "download": 50325177.68056124,
-  "upload": 21219902.749621794,
+  "download": 23584105.264064163,
+  "upload": 13806206.578721933,
   "ping": null,
   "server": {
     "url": "http://speedtest1.acentek.net:8080/speedtest/upload.php",
@@ -15,10 +15,10 @@
     "d": 456.0197518638703,
     "latency": null
   },
-  "timestamp": "2026-12-29T04:54:35.131668Z",
-  "bytes_sent": 26656768,
-  "bytes_received": 63144795,
-  "share": "http://www.speedtest.net/result/20077410957.png",
+  "timestamp": "2026-12-29T04:59:35.291112Z",
+  "bytes_sent": 17301504,
+  "bytes_received": 30129153,
+  "share": "http://www.speedtest.net/result/20077420044.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-29T04:54:58Z",
+  "recorded_at": "2026-12-29T04:59:57Z",
   "host": "r510"
 }
