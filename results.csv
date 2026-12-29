@@ -6921,3 +6921,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-29T12:49:37.036092Z,r510,35.289,82.394,20.878,70686,"La Crosse, WI",Brightspeed,"La Crosse, WI, US",,http://www.speedtest.net/result/20078576580.png
 2026-12-29T12:54:36.739622Z,r510,31.611,86.944,19.471,70686,"La Crosse, WI",Brightspeed,"La Crosse, WI, US",,http://www.speedtest.net/result/20078592751.png
 2026-12-29T12:59:37.308826Z,r510,55.629,73.125,23.051,28914,"Bonita Springs, FL",Summit Broadband,"Bonita Springs, FL, US",,http://www.speedtest.net/result/20078609009.png
+2026-12-29T13:04:37.213318Z,r510,58.989,57.455,6.139,28914,"Bonita Springs, FL",Summit Broadband,"Bonita Springs, FL, US",,http://www.speedtest.net/result/20078626451.png
