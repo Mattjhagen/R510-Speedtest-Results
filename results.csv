@@ -6945,3 +6945,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-29T14:49:36.965951Z,r510,61.917,68.661,23.369,28914,"Bonita Springs, FL",Summit Broadband,"Bonita Springs, FL, US",,http://www.speedtest.net/result/20079000628.png
 2026-12-29T14:54:37.304521Z,r510,98.105,61.594,30.756,28914,"Bonita Springs, FL",Summit Broadband,"Bonita Springs, FL, US",,http://www.speedtest.net/result/20079018670.png
 2026-12-29T14:59:36.768581Z,r510,58.486,40.307,25.477,28914,"Bonita Springs, FL",Summit Broadband,"Bonita Springs, FL, US",,http://www.speedtest.net/result/20079036598.png
+2026-12-29T15:04:37.170694Z,r510,97.651,38.871,15.501,68036,"Miami, FL",Orbius,"Miami, FL, US",,http://www.speedtest.net/result/20079055125.png
