@@ -6906,3 +6906,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-29T11:34:36.549547Z,r510,29.168,80.723,21.695,70686,"La Crosse, WI",Brightspeed,"La Crosse, WI, US",,http://www.speedtest.net/result/20078346797.png
 2026-12-29T11:39:36.991783Z,r510,32.833,97.352,22.834,2404,"Eau Claire, WI",Spectrum,"Eau Claire, WI, US",,http://www.speedtest.net/result/20078361001.png
 2026-12-29T11:44:36.623401Z,r510,33.094,99.834,23.141,2404,"Eau Claire, WI",Spectrum,"Eau Claire, WI, US",,http://www.speedtest.net/result/20078375947.png
+2026-12-29T11:49:37.442625Z,r510,34.628,100.638,23.162,2404,"Eau Claire, WI",Spectrum,"Eau Claire, WI, US",,http://www.speedtest.net/result/20078390474.png
