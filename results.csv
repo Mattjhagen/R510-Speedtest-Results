@@ -6764,3 +6764,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-28T23:44:33.646273Z,r510,42.499,63.873,22.931,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20076858333.png
 2026-12-28T23:49:34.163481Z,r510,41.377,69.113,23.757,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20076867191.png
 2026-12-28T23:54:34.003853Z,r510,42.118,83.247,21.268,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20076875986.png
+2026-12-28T23:59:33.732117Z,r510,46.527,64.471,22.573,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20076884817.png
