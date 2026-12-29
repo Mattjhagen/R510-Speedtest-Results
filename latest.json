@@ -1,7 +1,7 @@
 {
-  "download": 99559645.0151752,
-  "upload": 23632664.14994828,
-  "ping": 38.27,
+  "download": 111789568.82046722,
+  "upload": 23461929.591412395,
+  "ping": 32.64,
   "server": {
     "url": "http://euclwi-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
     "lat": "44.8167",
@@ -13,12 +13,12 @@
     "id": "2404",
     "host": "euclwi-speedtest-ookla-01.st.charter.com:8080",
     "d": 537.6176319828134,
-    "latency": 38.27
+    "latency": 32.64
   },
-  "timestamp": "2026-12-29T12:19:36.719148Z",
-  "bytes_sent": 29655040,
-  "bytes_received": 125105316,
-  "share": "http://www.speedtest.net/result/20078481680.png",
+  "timestamp": "2026-12-29T12:24:37.463342Z",
+  "bytes_sent": 29638656,
+  "bytes_received": 139927422,
+  "share": "http://www.speedtest.net/result/20078496934.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-29T12:19:58Z",
+  "recorded_at": "2026-12-29T12:24:59Z",
   "host": "r510"
 }
