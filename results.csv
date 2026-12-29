@@ -6801,3 +6801,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-29T02:49:35.543887Z,r510,39.121,97.991,22.853,26653,"Atlanta, GA",fdcservers.net,"Atlanta, GA, US",,http://www.speedtest.net/result/20077182320.png
 2026-12-29T02:54:34.905173Z,r510,39.525,96.200,23.320,26653,"Atlanta, GA",fdcservers.net,"Atlanta, GA, US",,http://www.speedtest.net/result/20077191049.png
 2026-12-29T02:59:35.041216Z,r510,38.949,93.392,23.299,26653,"Atlanta, GA",fdcservers.net,"Atlanta, GA, US",,http://www.speedtest.net/result/20077199771.png
+2026-12-29T03:04:35.140011Z,r510,56.856,91.797,10.571,2401,"Sugar Hill, GA",Spectrum,"Sugar Hill, GA, US",,http://www.speedtest.net/result/20077209285.png
