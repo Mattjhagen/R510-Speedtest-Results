@@ -6899,3 +6899,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-29T10:59:37.571663Z,r510,32.708,99.364,22.187,70686,"La Crosse, WI",Brightspeed,"La Crosse, WI, US",,http://www.speedtest.net/result/20078248575.png
 2026-12-29T11:04:37.132672Z,r510,31.529,83.819,21.412,70686,"La Crosse, WI",Brightspeed,"La Crosse, WI, US",,http://www.speedtest.net/result/20078262818.png
 2026-12-29T11:09:37.373893Z,r510,32.397,83.010,23.082,70686,"La Crosse, WI",Brightspeed,"La Crosse, WI, US",,http://www.speedtest.net/result/20078276631.png
+2026-12-29T11:14:37.378147Z,r510,28.422,59.748,20.573,70686,"La Crosse, WI",Brightspeed,"La Crosse, WI, US",,http://www.speedtest.net/result/20078291109.png
