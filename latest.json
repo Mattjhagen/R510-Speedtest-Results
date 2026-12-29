@@ -1,24 +1,24 @@
 {
-  "download": 58159973.108628795,
-  "upload": 23362101.8641115,
-  "ping": 37.964,
+  "download": 49795539.20022763,
+  "upload": 22252776.464529354,
+  "ping": 48.431,
   "server": {
-    "url": "http://ewr.speedtest.contabo.net:8080/speedtest/upload.php",
-    "lat": "40.8356",
-    "lon": "-74.0857",
-    "name": "Carlstadt, NJ",
+    "url": "http://speedtest.wilkes.net:8080/speedtest/upload.php",
+    "lat": "36.1460",
+    "lon": "-81.1606",
+    "name": "Wilkesboro, NC",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Contabo",
-    "id": "73509",
-    "host": "ewr.speedtest.contabo.net:8080",
-    "d": 1830.2803795402463,
-    "latency": 37.964
+    "sponsor": "Riverstreet Networks",
+    "id": "12125",
+    "host": "speedtest.wilkes.net:8080",
+    "d": 1401.4965779440965,
+    "latency": 48.431
   },
-  "timestamp": "2026-12-29T18:54:38.920402Z",
-  "bytes_sent": 29401088,
-  "bytes_received": 73882376,
-  "share": "http://www.speedtest.net/result/20079856426.png",
+  "timestamp": "2026-12-29T18:59:39.004967Z",
+  "bytes_sent": 28327936,
+  "bytes_received": 62284635,
+  "share": "http://www.speedtest.net/result/20079871752.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-29T18:55:01Z",
+  "recorded_at": "2026-12-29T19:00:05Z",
   "host": "r510"
 }
