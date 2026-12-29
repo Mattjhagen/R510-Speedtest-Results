@@ -1,24 +1,24 @@
 {
-  "download": 77997159.3709828,
-  "upload": 24047098.967138648,
-  "ping": 32.265,
+  "download": 98328064.44470958,
+  "upload": 23286876.799599227,
+  "ping": 40.981,
   "server": {
-    "url": "http://lcrs-speedtest-02.brightspeed.com:8080/speedtest/upload.php",
-    "lat": "43.8138",
-    "lon": "-91.2519",
-    "name": "La Crosse, WI",
+    "url": "http://euclwi-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
+    "lat": "44.8167",
+    "lon": "-91.5000",
+    "name": "Eau Claire, WI",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Brightspeed",
-    "id": "70686",
-    "host": "lcrs-speedtest-02.brightspeed.com:8080",
-    "d": 479.94502322840754,
-    "latency": 32.265
+    "sponsor": "Spectrum",
+    "id": "2404",
+    "host": "euclwi-speedtest-ookla-01.st.charter.com:8080",
+    "d": 537.6176319828134,
+    "latency": 40.981
   },
-  "timestamp": "2026-12-29T10:04:36.997781Z",
-  "bytes_sent": 30433280,
-  "bytes_received": 97830782,
-  "share": "http://www.speedtest.net/result/20078099534.png",
+  "timestamp": "2026-12-29T10:09:36.631894Z",
+  "bytes_sent": 29351936,
+  "bytes_received": 123518116,
+  "share": "http://www.speedtest.net/result/20078112639.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-29T10:04:59Z",
+  "recorded_at": "2026-12-29T10:09:58Z",
   "host": "r510"
 }
