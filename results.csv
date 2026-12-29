@@ -6865,3 +6865,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-29T08:09:36.780277Z,r510,48.435,70.854,15.084,28032,"New York, NY",Uniti,"New York, NY, US",,http://www.speedtest.net/result/20077815062.png
 2026-12-29T08:14:36.824302Z,r510,42.427,67.656,19.444,28032,"New York, NY",Uniti,"New York, NY, US",,http://www.speedtest.net/result/20077827054.png
 2026-12-29T08:19:36.817986Z,r510,42.935,84.378,19.925,28032,"New York, NY",Uniti,"New York, NY, US",,http://www.speedtest.net/result/20077838675.png
+2026-12-29T08:24:37.067619Z,r510,42.662,77.855,23.106,28032,"New York, NY",Uniti,"New York, NY, US",,http://www.speedtest.net/result/20077850147.png
