@@ -1,7 +1,7 @@
 {
-  "download": 39764799.9844128,
-  "upload": 18471761.887257688,
-  "ping": 84.693,
+  "download": 40052569.78294624,
+  "upload": 11710051.223746106,
+  "ping": 117.73,
   "server": {
     "url": "http://st02.mtnsat.net:8080/speedtest/upload.php",
     "lat": "25.7878",
@@ -13,12 +13,12 @@
     "id": "68036",
     "host": "st02.mtnsat.net:8080",
     "d": 2246.7351862895885,
-    "latency": 84.693
+    "latency": 117.73
   },
-  "timestamp": "2026-12-29T13:24:36.647509Z",
-  "bytes_sent": 23896064,
-  "bytes_received": 50194233,
-  "share": "http://www.speedtest.net/result/20078694502.png",
+  "timestamp": "2026-12-29T13:29:36.880693Z",
+  "bytes_sent": 14893056,
+  "bytes_received": 50186275,
+  "share": "http://www.speedtest.net/result/20078711696.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-29T13:24:59Z",
+  "recorded_at": "2026-12-29T13:30:00Z",
   "host": "r510"
 }
