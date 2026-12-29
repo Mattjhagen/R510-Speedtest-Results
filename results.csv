@@ -6776,3 +6776,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-29T00:44:33.737952Z,r510,46.052,68.377,19.451,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20076963588.png
 2026-12-29T00:49:34.296582Z,r510,41.587,73.091,21.221,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20076971895.png
 2026-12-29T00:54:33.786684Z,r510,40.937,71.618,20.279,70616,"Clinton, NJ",Brightspeed,"Clinton, NJ, US",,http://www.speedtest.net/result/20076980442.png
+2026-12-29T00:59:33.857650Z,r510,41.727,105.182,23.651,26653,"Atlanta, GA",fdcservers.net,"Atlanta, GA, US",,http://www.speedtest.net/result/20076988541.png
