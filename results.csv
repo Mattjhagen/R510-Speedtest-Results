@@ -6957,3 +6957,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-29T15:49:37.477610Z,r510,57.319,69.995,25.612,28914,"Bonita Springs, FL",Summit Broadband,"Bonita Springs, FL, US",,http://www.speedtest.net/result/20079220948.png
 2026-12-29T15:54:37.434852Z,r510,58.735,45.044,23.827,28914,"Bonita Springs, FL",Summit Broadband,"Bonita Springs, FL, US",,http://www.speedtest.net/result/20079238949.png
 2026-12-29T15:59:37.317432Z,r510,38.096,78.121,23.692,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20079256896.png
+2026-12-29T16:04:37.378802Z,r510,35.883,66.645,23.743,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20079275459.png
