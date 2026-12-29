@@ -6903,3 +6903,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-29T11:19:36.592295Z,r510,29.01,91.187,22.792,70686,"La Crosse, WI",Brightspeed,"La Crosse, WI, US",,http://www.speedtest.net/result/20078304907.png
 2026-12-29T11:24:37.163533Z,r510,35.166,76.583,24.633,2404,"Eau Claire, WI",Spectrum,"Eau Claire, WI, US",,http://www.speedtest.net/result/20078318896.png
 2026-12-29T11:29:36.805457Z,r510,29.29,81.882,22.611,70686,"La Crosse, WI",Brightspeed,"La Crosse, WI, US",,http://www.speedtest.net/result/20078332591.png
+2026-12-29T11:34:36.549547Z,r510,29.168,80.723,21.695,70686,"La Crosse, WI",Brightspeed,"La Crosse, WI, US",,http://www.speedtest.net/result/20078346797.png
