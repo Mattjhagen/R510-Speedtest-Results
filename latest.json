@@ -1,24 +1,24 @@
 {
-  "download": 47166985.644588545,
-  "upload": 19042707.851883665,
-  "ping": null,
+  "download": 85935247.08018972,
+  "upload": 17426283.607689418,
+  "ping": 45.955,
   "server": {
-    "url": "http://speedtest1.acentek.net:8080/speedtest/upload.php",
-    "lat": "43.7633",
-    "lon": "-91.5685",
-    "name": "Houston, MN",
+    "url": "http://newyork02.speedtest.windstream.net:8080/speedtest/upload.php",
+    "lat": "40.7127",
+    "lon": "-74.0059",
+    "name": "New York, NY",
     "country": "United States",
     "cc": "US",
-    "sponsor": "AcenTek",
-    "id": "12427",
-    "host": "speedtest1.acentek.net:8080",
-    "d": 456.0197518638703,
-    "latency": null
+    "sponsor": "Uniti",
+    "id": "28032",
+    "host": "newyork02.speedtest.windstream.net:8080",
+    "d": 1839.022122284477,
+    "latency": 45.955
   },
-  "timestamp": "2026-12-29T06:54:35.918329Z",
-  "bytes_sent": 26157056,
-  "bytes_received": 59154796,
-  "share": "http://www.speedtest.net/result/20077646800.png",
+  "timestamp": "2026-12-29T06:59:35.649248Z",
+  "bytes_sent": 22020096,
+  "bytes_received": 107725082,
+  "share": "http://www.speedtest.net/result/20077657245.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-29T06:55:00Z",
+  "recorded_at": "2026-12-29T06:59:58Z",
   "host": "r510"
 }
