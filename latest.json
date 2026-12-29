@@ -1,24 +1,24 @@
 {
-  "download": 100528564.10828853,
-  "upload": 23632877.62550096,
-  "ping": 39.872,
+  "download": 30722296.488445207,
+  "upload": 21718814.81564494,
+  "ping": null,
   "server": {
-    "url": "http://speedtest.atl.fdcservers.net:8080/speedtest/upload.php",
-    "lat": "33.7483",
-    "lon": "-84.3911",
-    "name": "Atlanta, GA",
+    "url": "http://speedtest1.acentek.net:8080/speedtest/upload.php",
+    "lat": "43.7633",
+    "lon": "-91.5685",
+    "name": "Houston, MN",
     "country": "United States",
     "cc": "US",
-    "sponsor": "fdcservers.net",
-    "id": "26653",
-    "host": "speedtest.atl.fdcservers.net:8080",
-    "d": 1315.6586760637645,
-    "latency": 39.872
+    "sponsor": "AcenTek",
+    "id": "12427",
+    "host": "speedtest1.acentek.net:8080",
+    "d": 456.0197518638703,
+    "latency": null
   },
-  "timestamp": "2026-12-29T03:54:35.160383Z",
-  "bytes_sent": 29843456,
-  "bytes_received": 126629500,
-  "share": "http://www.speedtest.net/result/20077300435.png",
+  "timestamp": "2026-12-29T03:59:35.435926Z",
+  "bytes_sent": 27328512,
+  "bytes_received": 38560274,
+  "share": "http://www.speedtest.net/result/20077309410.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-29T03:54:58Z",
+  "recorded_at": "2026-12-29T03:59:58Z",
   "host": "r510"
 }
