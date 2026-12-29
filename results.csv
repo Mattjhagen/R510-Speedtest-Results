@@ -7008,3 +7008,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-29T20:04:40.134195Z,r510,48.194,90.464,22.396,12125,"Wilkesboro, NC",Riverstreet Networks,"Wilkesboro, NC, US",,http://www.speedtest.net/result/20080064960.png
 2026-12-29T20:09:40.520239Z,r510,47.593,82.969,22.989,12125,"Wilkesboro, NC",Riverstreet Networks,"Wilkesboro, NC, US",,http://www.speedtest.net/result/20080079102.png
 2026-12-29T20:14:41.270913Z,r510,48.772,99.959,23.891,12125,"Wilkesboro, NC",Riverstreet Networks,"Wilkesboro, NC, US",,http://www.speedtest.net/result/20080093807.png
+2026-12-29T20:19:40.620122Z,r510,45.656,70.647,23.715,12125,"Wilkesboro, NC",Riverstreet Networks,"Wilkesboro, NC, US",,http://www.speedtest.net/result/20080108106.png
