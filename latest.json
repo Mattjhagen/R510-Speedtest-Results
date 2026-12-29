@@ -1,24 +1,24 @@
 {
-  "download": 91797155.430361,
-  "upload": 10570569.509248896,
-  "ping": 56.856,
+  "download": 93481630.11803555,
+  "upload": 17803292.25606789,
+  "ping": 40.274,
   "server": {
-    "url": "http://sghlga-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
-    "lat": "34.0099",
-    "lon": "-84.1580",
-    "name": "Sugar Hill, GA",
+    "url": "http://speedtest.atl.fdcservers.net:8080/speedtest/upload.php",
+    "lat": "33.7483",
+    "lon": "-84.3911",
+    "name": "Atlanta, GA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Spectrum",
-    "id": "2401",
-    "host": "sghlga-speedtest-ookla-01.st.charter.com:8080",
-    "d": 1312.2180813112632,
-    "latency": 56.856
+    "sponsor": "fdcservers.net",
+    "id": "26653",
+    "host": "speedtest.atl.fdcservers.net:8080",
+    "d": 1315.6586760637645,
+    "latency": 40.274
   },
-  "timestamp": "2026-12-29T03:04:35.140011Z",
-  "bytes_sent": 13459456,
-  "bytes_received": 115065790,
-  "share": "http://www.speedtest.net/result/20077209285.png",
+  "timestamp": "2026-12-29T03:09:35.480496Z",
+  "bytes_sent": 23846912,
+  "bytes_received": 117979364,
+  "share": "http://www.speedtest.net/result/20077218187.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-29T03:04:58Z",
+  "recorded_at": "2026-12-29T03:09:58Z",
   "host": "r510"
 }
