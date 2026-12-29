@@ -6986,3 +6986,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-29T18:14:38.961925Z,r510,42.062,76.811,23.005,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20079731218.png
 2026-12-29T18:19:39.191372Z,r510,37.772,74.881,22.779,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20079747022.png
 2026-12-29T18:24:39.146091Z,r510,41.361,97.741,23.120,16976,"New York, NY",Spectrum,"New York, NY, US",,http://www.speedtest.net/result/20079762933.png
+2026-12-29T18:29:39.177442Z,r510,46.257,79.130,23.548,73509,"Carlstadt, NJ",Contabo,"Carlstadt, NJ, US",,http://www.speedtest.net/result/20079778401.png
