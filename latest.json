@@ -1,7 +1,7 @@
 {
-  "download": 11385688.313496655,
-  "upload": 3615920.87914141,
-  "ping": 86.97,
+  "download": 12648353.739362383,
+  "upload": 5848465.638173451,
+  "ping": 76.881,
   "server": {
     "url": "http://speedtestmiabr.telxius.com:8080/speedtest/upload.php",
     "lat": "25.7878",
@@ -13,12 +13,12 @@
     "id": "69408",
     "host": "speedtestmiabr.telxius.com:8080",
     "d": 2246.7351862895885,
-    "latency": 86.97
+    "latency": 76.881
   },
-  "timestamp": "2026-12-30T20:14:48.102570Z",
-  "bytes_sent": 5644288,
-  "bytes_received": 14355204,
-  "share": "http://www.speedtest.net/result/20083689865.png",
+  "timestamp": "2026-12-30T20:19:47.778653Z",
+  "bytes_sent": 7495680,
+  "bytes_received": 16046656,
+  "share": "http://www.speedtest.net/result/20083703969.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-30T20:15:14Z",
+  "recorded_at": "2026-12-30T20:20:14Z",
   "host": "r510"
 }
