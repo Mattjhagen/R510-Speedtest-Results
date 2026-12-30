@@ -7210,3 +7210,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-30T15:54:47.087468Z,r510,23.507,92.304,22.166,27472,"Steelville, MO",Steelville Communications,"Steelville, MO, US",,http://www.speedtest.net/result/20082871871.png
 2026-12-30T15:59:47.197188Z,r510,32.269,73.816,23.380,77239,"Kitchener, ON",TechMinds.ca Internet,"Kitchener, ON, CA",,http://www.speedtest.net/result/20082888863.png
 2026-12-30T16:04:46.965317Z,r510,31.298,82.109,23.467,46765,"Waterloo, ON",Rogers,"Waterloo, ON, CA",,http://www.speedtest.net/result/20082906708.png
+2026-12-30T16:09:47.459033Z,r510,41.801,82.862,22.954,46765,"Waterloo, ON",Rogers,"Waterloo, ON, CA",,http://www.speedtest.net/result/20082923924.png
