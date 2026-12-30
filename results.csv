@@ -7045,3 +7045,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-30T02:09:43.444059Z,r510,88.537,82.780,13.635,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20080819221.png
 2026-12-30T02:14:42.783930Z,r510,87.475,26.066,10.872,77322,Caracas,TCA SERVICES C.A.,"Caracas, VE",,http://www.speedtest.net/result/20080828136.png
 2026-12-30T02:19:42.839434Z,r510,89.673,23.496,14.094,77322,Caracas,TCA SERVICES C.A.,"Caracas, VE",,http://www.speedtest.net/result/20080836659.png
+2026-12-30T02:24:42.608368Z,r510,88.918,80.938,13.063,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20080844986.png
