@@ -7181,3 +7181,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-30T13:29:46.063529Z,r510,37.716,83.555,25.546,27472,"Steelville, MO",Steelville Communications,"Steelville, MO, US",,http://www.speedtest.net/result/20082369639.png
 2026-12-30T13:34:46.290998Z,r510,38.689,97.576,26.585,27472,"Steelville, MO",Steelville Communications,"Steelville, MO, US",,http://www.speedtest.net/result/20082386454.png
 2026-12-30T13:39:46.310754Z,r510,24.899,91.886,23.585,2391,"Olivette, MO",Spectrum,"Olivette, MO, US",,http://www.speedtest.net/result/20082403235.png
+2026-12-30T13:44:45.629773Z,r510,32.732,79.314,12.867,31860,"St. Louis, MO",Contabo,"St. Louis, MO, US",,http://www.speedtest.net/result/20082420736.png

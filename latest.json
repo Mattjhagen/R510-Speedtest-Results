@@ -1,24 +1,24 @@
 {
-  "download": 91886481.16309223,
-  "upload": 23584802.90137595,
-  "ping": 24.899,
+  "download": 79313993.66937073,
+  "upload": 12866665.941209003,
+  "ping": 32.732,
   "server": {
-    "url": "http://olvemo-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
-    "lat": "38.8021",
-    "lon": "-90.6270",
-    "name": "Olivette, MO",
+    "url": "http://stl.speedtest.contabo.net:8080/speedtest/upload.php",
+    "lat": "38.6270",
+    "lon": "-90.1994",
+    "name": "St. Louis, MO",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Spectrum",
-    "id": "2391",
-    "host": "olvemo-speedtest-ookla-01.st.charter.com:8080",
-    "d": 528.95204228499,
-    "latency": 24.899
+    "sponsor": "Contabo",
+    "id": "31860",
+    "host": "stl.speedtest.contabo.net:8080",
+    "d": 570.7014287928461,
+    "latency": 32.732
   },
-  "timestamp": "2026-12-30T13:39:46.310754Z",
-  "bytes_sent": 29655040,
-  "bytes_received": 114912480,
-  "share": "http://www.speedtest.net/result/20082403235.png",
+  "timestamp": "2026-12-30T13:44:45.629773Z",
+  "bytes_sent": 17301504,
+  "bytes_received": 102869356,
+  "share": "http://www.speedtest.net/result/20082420736.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-30T13:40:09Z",
+  "recorded_at": "2026-12-30T13:45:08Z",
   "host": "r510"
 }
