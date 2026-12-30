@@ -7137,3 +7137,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-30T09:49:46.252277Z,r510,55.22,78.813,23.090,76866,"Moneta, VA",ZiTEL,"Moneta, VA, US",,http://www.speedtest.net/result/20081735073.png
 2026-12-30T09:54:45.503389Z,r510,50.144,54.883,23.725,76866,"Moneta, VA",ZiTEL,"Moneta, VA, US",,http://www.speedtest.net/result/20081747659.png
 2026-12-30T09:59:46.471949Z,r510,60.577,94.020,22.803,17170,"Tampa, FL",Spectrum,"Tampa, FL, US",,http://www.speedtest.net/result/20081760646.png
+2026-12-30T10:04:45.957725Z,r510,57.399,83.045,23.711,17170,"Tampa, FL",Spectrum,"Tampa, FL, US",,http://www.speedtest.net/result/20081774500.png
