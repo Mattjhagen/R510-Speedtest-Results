@@ -1,24 +1,24 @@
 {
-  "download": 41898821.919866145,
-  "upload": 2441587.0621144474,
-  "ping": null,
+  "download": 56694716.71786951,
+  "upload": 23286950.66029334,
+  "ping": 51.728,
   "server": {
-    "url": "http://spt-mia.edgeuno.com:8080/speedtest/upload.php",
-    "lat": "25.7878",
-    "lon": "-80.2242",
-    "name": "Miami, FL",
+    "url": "http://ooklaspdtstsvr.zitel.com:8080/speedtest/upload.php",
+    "lat": "37.1813",
+    "lon": "-79.6173",
+    "name": "Moneta, VA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "EdgeUno",
-    "id": "34059",
-    "host": "spt-mia.edgeuno.com:8080",
-    "d": 2246.7351862895885,
-    "latency": null
+    "sponsor": "ZiTEL",
+    "id": "76866",
+    "host": "ooklaspdtstsvr.zitel.com:8080",
+    "d": 1476.0204824773098,
+    "latency": 51.728
   },
-  "timestamp": "2026-12-30T06:54:45.262827Z",
-  "bytes_sent": 3244032,
-  "bytes_received": 52452353,
-  "share": "http://www.speedtest.net/result/20081335559.png",
+  "timestamp": "2026-12-30T06:59:44.987566Z",
+  "bytes_sent": 29245440,
+  "bytes_received": 71007302,
+  "share": "http://www.speedtest.net/result/20081345722.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-30T06:55:08Z",
+  "recorded_at": "2026-12-30T07:00:07Z",
   "host": "r510"
 }
