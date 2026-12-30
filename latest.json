@@ -1,24 +1,24 @@
 {
-  "download": 61703011.63419587,
-  "upload": 20663235.047267757,
-  "ping": 99.91,
+  "download": 20056872.76502113,
+  "upload": 21189399.298423637,
+  "ping": 68.612,
   "server": {
-    "url": "http://st11.speedtest.techminds.ca:8080/speedtest/upload.php",
-    "lat": "43.4500",
-    "lon": "-80.4833",
-    "name": "Kitchener, ON",
+    "url": "http://stwaterloo.rogers.com:8080/speedtest/upload.php",
+    "lat": "43.4667",
+    "lon": "-80.5167",
+    "name": "Waterloo, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "TechMinds.ca Internet",
-    "id": "77239",
-    "host": "st11.speedtest.techminds.ca:8080",
-    "d": 1293.3279230746614,
-    "latency": 99.91
+    "sponsor": "Rogers",
+    "id": "46765",
+    "host": "stwaterloo.rogers.com:8080",
+    "d": 1290.8289733360975,
+    "latency": 68.612
   },
-  "timestamp": "2026-12-30T18:04:46.733554Z",
-  "bytes_sent": 26501120,
-  "bytes_received": 77227902,
-  "share": "http://www.speedtest.net/result/20083308016.png",
+  "timestamp": "2026-12-30T18:09:47.546605Z",
+  "bytes_sent": 26599424,
+  "bytes_received": 25179908,
+  "share": "http://www.speedtest.net/result/20083323267.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-30T18:05:09Z",
+  "recorded_at": "2026-12-30T18:10:10Z",
   "host": "r510"
 }
