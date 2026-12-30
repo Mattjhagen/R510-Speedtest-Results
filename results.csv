@@ -7088,3 +7088,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-30T05:44:45.048915Z,r510,,34.899,1.686,34059,"Miami, FL",EdgeUno,"Miami, FL, US",,http://www.speedtest.net/result/20081200114.png
 2026-12-30T05:49:44.609317Z,r510,,36.283,1.736,34059,"Miami, FL",EdgeUno,"Miami, FL, US",,http://www.speedtest.net/result/20081209139.png
 2026-12-30T05:54:44.555296Z,r510,,32.678,1.979,34059,"Miami, FL",EdgeUno,"Miami, FL, US",,http://www.speedtest.net/result/20081218431.png
+2026-12-30T05:59:45.034828Z,r510,,41.470,1.516,34059,"Miami, FL",EdgeUno,"Miami, FL, US",,http://www.speedtest.net/result/20081227574.png
