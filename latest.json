@@ -1,24 +1,24 @@
 {
-  "download": 45449577.52458747,
-  "upload": 11668060.344018416,
-  "ping": 86.081,
+  "download": 84053151.90836413,
+  "upload": 12299889.493381644,
+  "ping": 88.616,
   "server": {
-    "url": "http://speed.tcaservices.com.ve:8080/speedtest/upload.php",
+    "url": "http://testcaracas.somosthunder.net:8080/speedtest/upload.php",
     "lat": "10.5000",
     "lon": "-66.8992",
     "name": "Caracas",
     "country": "Venezuela",
     "cc": "VE",
-    "sponsor": "TCA SERVICES C.A.",
-    "id": "77322",
-    "host": "speed.tcaservices.com.ve:8080",
+    "sponsor": "Thundernet",
+    "id": "51075",
+    "host": "testcaracas.somosthunder.net:8080",
     "d": 4444.445887250123,
-    "latency": 86.081
+    "latency": 88.616
   },
-  "timestamp": "2026-12-30T01:09:42.910451Z",
-  "bytes_sent": 14655488,
-  "bytes_received": 57065920,
-  "share": "http://www.speedtest.net/result/20080718113.png",
+  "timestamp": "2026-12-30T01:14:43.255901Z",
+  "bytes_sent": 16424960,
+  "bytes_received": 105182514,
+  "share": "http://www.speedtest.net/result/20080727380.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-30T01:10:07Z",
+  "recorded_at": "2026-12-30T01:15:15Z",
   "host": "r510"
 }
