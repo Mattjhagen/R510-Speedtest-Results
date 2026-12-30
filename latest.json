@@ -1,7 +1,7 @@
 {
-  "download": 94301254.84508917,
-  "upload": 10014683.408704987,
-  "ping": 46.822,
+  "download": 85478816.46953955,
+  "upload": 18038134.18484218,
+  "ping": 45.632,
   "server": {
     "url": "http://toronto-oh-speedtest.brdband.com:8080/speedtest/upload.php",
     "lat": "40.4642",
@@ -13,12 +13,12 @@
     "id": "15342",
     "host": "toronto-oh-speedtest.brdband.com:8080",
     "d": 1292.9910452510662,
-    "latency": 46.822
+    "latency": 45.632
   },
-  "timestamp": "2026-12-30T22:29:48.463062Z",
-  "bytes_sent": 3358720,
-  "bytes_received": 118983668,
-  "share": "http://www.speedtest.net/result/20084020810.png",
+  "timestamp": "2026-12-30T22:34:48.375003Z",
+  "bytes_sent": 3375104,
+  "bytes_received": 108144922,
+  "share": "http://www.speedtest.net/result/20084030439.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-30T22:30:24Z",
+  "recorded_at": "2026-12-30T22:35:06Z",
   "host": "r510"
 }
