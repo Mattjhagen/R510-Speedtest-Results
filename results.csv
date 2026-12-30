@@ -7185,3 +7185,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-30T13:49:45.761044Z,r510,21.193,83.567,23.995,27472,"Steelville, MO",Steelville Communications,"Steelville, MO, US",,http://www.speedtest.net/result/20082437920.png
 2026-12-30T13:54:45.787484Z,r510,22.014,92.704,24.058,27472,"Steelville, MO",Steelville Communications,"Steelville, MO, US",,http://www.speedtest.net/result/20082455201.png
 2026-12-30T13:59:46.328508Z,r510,22.018,97.506,23.766,27472,"Steelville, MO",Steelville Communications,"Steelville, MO, US",,http://www.speedtest.net/result/20082472593.png
+2026-12-30T14:04:46.259409Z,r510,56.164,89.919,8.816,31860,"St. Louis, MO",Contabo,"St. Louis, MO, US",,http://www.speedtest.net/result/20082490289.png
