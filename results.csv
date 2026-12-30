@@ -7041,3 +7041,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-30T01:49:42.913593Z,r510,84.242,45.048,11.545,77322,Caracas,TCA SERVICES C.A.,"Caracas, VE",,http://www.speedtest.net/result/20080785421.png
 2026-12-30T01:54:43.230828Z,r510,89.598,87.181,17.586,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20080793618.png
 2026-12-30T01:59:43.324278Z,r510,88.517,60.874,14.390,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20080802063.png
+2026-12-30T02:04:42.688991Z,r510,89.614,80.379,16.555,51075,Caracas,Thundernet,"Caracas, VE",,http://www.speedtest.net/result/20080810799.png
