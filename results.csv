@@ -7243,3 +7243,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-30T18:39:48.506974Z,r510,33.822,94.291,22.491,77239,"Kitchener, ON",TechMinds.ca Internet,"Kitchener, ON, CA",,http://www.speedtest.net/result/20083414546.png
 2026-12-30T18:44:48.037644Z,r510,32.105,81.191,23.875,77239,"Kitchener, ON",TechMinds.ca Internet,"Kitchener, ON, CA",,http://www.speedtest.net/result/20083429872.png
 2026-12-30T18:49:47.780921Z,r510,35.205,81.206,22.995,77239,"Kitchener, ON",TechMinds.ca Internet,"Kitchener, ON, CA",,http://www.speedtest.net/result/20083444398.png
+2026-12-30T18:54:48.385561Z,r510,32.525,80.361,23.932,46765,"Waterloo, ON",Rogers,"Waterloo, ON, CA",,http://www.speedtest.net/result/20083459234.png
