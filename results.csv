@@ -7259,3 +7259,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-30T19:59:47.520569Z,r510,51.826,67.108,25.124,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20083646815.png
 2026-12-30T20:04:48.223900Z,r510,58.485,56.111,23.635,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20083661536.png
 2026-12-30T20:09:47.872021Z,r510,48.326,49.486,23.110,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20083675486.png
+2026-12-30T20:14:48.102570Z,r510,86.97,11.386,3.616,69408,"Miami, FL",Telxius,"Miami, FL, US",,http://www.speedtest.net/result/20083689865.png
