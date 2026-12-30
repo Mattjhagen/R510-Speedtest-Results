@@ -1,24 +1,24 @@
 {
-  "download": 96035362.63666393,
-  "upload": 23883185.267526224,
-  "ping": 24.738,
+  "download": 83555279.24309066,
+  "upload": 25545763.472524673,
+  "ping": 37.716,
   "server": {
-    "url": "http://olvemo-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
-    "lat": "38.8021",
-    "lon": "-90.6270",
-    "name": "Olivette, MO",
+    "url": "http://speedtest.misn.com:8080/speedtest/upload.php",
+    "lat": "37.9681",
+    "lon": "-91.3549",
+    "name": "Steelville, MO",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Spectrum",
-    "id": "2391",
-    "host": "olvemo-speedtest-ookla-01.st.charter.com:8080",
-    "d": 528.95204228499,
-    "latency": 24.738
+    "sponsor": "Steelville Communications",
+    "id": "27472",
+    "host": "speedtest.misn.com:8080",
+    "d": 536.8214610085104,
+    "latency": 37.716
   },
-  "timestamp": "2026-12-30T13:24:46.474600Z",
-  "bytes_sent": 30031872,
-  "bytes_received": 120760602,
-  "share": "http://www.speedtest.net/result/20082353391.png",
+  "timestamp": "2026-12-30T13:29:46.063529Z",
+  "bytes_sent": 32129024,
+  "bytes_received": 104625316,
+  "share": "http://www.speedtest.net/result/20082369639.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-30T13:25:08Z",
+  "recorded_at": "2026-12-30T13:30:08Z",
   "host": "r510"
 }
