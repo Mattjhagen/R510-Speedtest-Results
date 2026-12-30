@@ -1,24 +1,24 @@
 {
-  "download": 89919254.2477716,
-  "upload": 8816255.096129961,
-  "ping": 56.164,
+  "download": 95122571.5214574,
+  "upload": 25823093.551394634,
+  "ping": 44.278,
   "server": {
-    "url": "http://stl.speedtest.contabo.net:8080/speedtest/upload.php",
-    "lat": "38.6270",
-    "lon": "-90.1994",
-    "name": "St. Louis, MO",
+    "url": "http://speedtest.misn.com:8080/speedtest/upload.php",
+    "lat": "37.9681",
+    "lon": "-91.3549",
+    "name": "Steelville, MO",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Contabo",
-    "id": "31860",
-    "host": "stl.speedtest.contabo.net:8080",
-    "d": 570.7014287928461,
-    "latency": 56.164
+    "sponsor": "Steelville Communications",
+    "id": "27472",
+    "host": "speedtest.misn.com:8080",
+    "d": 536.8214610085104,
+    "latency": 44.278
   },
-  "timestamp": "2026-12-30T14:04:46.259409Z",
-  "bytes_sent": 12427264,
-  "bytes_received": 112560234,
-  "share": "http://www.speedtest.net/result/20082490289.png",
+  "timestamp": "2026-12-30T14:09:45.622145Z",
+  "bytes_sent": 32432128,
+  "bytes_received": 119176356,
+  "share": "http://www.speedtest.net/result/20082507281.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-30T14:05:09Z",
+  "recorded_at": "2026-12-30T14:10:07Z",
   "host": "r510"
 }
