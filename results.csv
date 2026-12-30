@@ -7239,3 +7239,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-30T18:19:48.066528Z,r510,56.699,13.781,21.297,46765,"Waterloo, ON",Rogers,"Waterloo, ON, CA",,http://www.speedtest.net/result/20083354878.png
 2026-12-30T18:24:48.053854Z,r510,99.22,16.958,20.645,46765,"Waterloo, ON",Rogers,"Waterloo, ON, CA",,http://www.speedtest.net/result/20083370253.png
 2026-12-30T18:29:48.338500Z,r510,49.535,21.917,22.671,1061,"Kitchener, ON",Netflash Internet,"Kitchener, ON, CA",,http://www.speedtest.net/result/20083384937.png
+2026-12-30T18:34:47.573701Z,r510,31.948,79.849,23.634,77239,"Kitchener, ON",TechMinds.ca Internet,"Kitchener, ON, CA",,http://www.speedtest.net/result/20083399583.png
