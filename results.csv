@@ -7095,3 +7095,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-30T06:19:44.889198Z,r510,,30.807,1.512,34059,"Miami, FL",EdgeUno,"Miami, FL, US",,http://www.speedtest.net/result/20081265972.png
 2026-12-30T06:24:45.392756Z,r510,,41.598,2.490,34059,"Miami, FL",EdgeUno,"Miami, FL, US",,http://www.speedtest.net/result/20081275544.png
 2026-12-30T06:29:45.425107Z,r510,,39.131,2.432,34059,"Miami, FL",EdgeUno,"Miami, FL, US",,http://www.speedtest.net/result/20081285208.png
+2026-12-30T06:34:45.158762Z,r510,,32.739,1.630,34059,"Miami, FL",EdgeUno,"Miami, FL, US",,http://www.speedtest.net/result/20081295104.png
