@@ -1,24 +1,24 @@
 {
-  "download": 104968393.29919103,
-  "upload": 23127136.952561334,
-  "ping": 45.368,
+  "download": 28566360.81431767,
+  "upload": 6484222.521497262,
+  "ping": 84.882,
   "server": {
-    "url": "http://speedtest.wilkes.net:8080/speedtest/upload.php",
-    "lat": "36.1460",
-    "lon": "-81.1606",
-    "name": "Wilkesboro, NC",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "Riverstreet Networks",
-    "id": "12125",
-    "host": "speedtest.wilkes.net:8080",
-    "d": 1401.4965779440965,
-    "latency": 45.368
+    "url": "http://speed.tcaservices.com.ve:8080/speedtest/upload.php",
+    "lat": "10.5000",
+    "lon": "-66.8992",
+    "name": "Caracas",
+    "country": "Venezuela",
+    "cc": "VE",
+    "sponsor": "TCA SERVICES C.A.",
+    "id": "77322",
+    "host": "speed.tcaservices.com.ve:8080",
+    "d": 4444.445887250123,
+    "latency": 84.882
   },
-  "timestamp": "2026-12-29T21:54:42.089061Z",
-  "bytes_sent": 29048832,
-  "bytes_received": 132236688,
-  "share": "http://www.speedtest.net/result/20080354252.png",
+  "timestamp": "2026-12-30T00:59:43.092684Z",
+  "bytes_sent": 8192000,
+  "bytes_received": 35845533,
+  "share": "http://www.speedtest.net/result/20080701458.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-29T21:55:08Z",
+  "recorded_at": "2026-12-30T01:00:07Z",
   "host": "r510"
 }
