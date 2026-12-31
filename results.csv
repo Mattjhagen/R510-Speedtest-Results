@@ -7534,3 +7534,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-31T18:54:52.075876Z,r510,37.247,80.592,23.897,77238,"Kingston, ON",TechMinds.ca Internet,"Kingston, ON, CA",,http://www.speedtest.net/result/20086713750.png
 2026-12-31T18:59:52.091770Z,r510,104.948,51.456,7.550,71023,Managua,ITEL,"Managua, NI",,http://www.speedtest.net/result/20086727246.png
 2026-12-31T19:04:52.175304Z,r510,109.681,43.802,6.394,71023,Managua,ITEL,"Managua, NI",,http://www.speedtest.net/result/20086738114.png
+2026-12-31T19:09:52.448868Z,r510,108.242,35.162,6.639,71023,Managua,ITEL,"Managua, NI",,http://www.speedtest.net/result/20086749393.png
