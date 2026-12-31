@@ -1,24 +1,24 @@
 {
-  "download": 56988863.51451579,
-  "upload": 8808201.216103662,
-  "ping": 121.497,
+  "download": 43439110.33194031,
+  "upload": 23372382.331528,
+  "ping": 20.997,
   "server": {
-    "url": "http://speedtest.itel.com.ni:8080/speedtest/upload.php",
-    "lat": "12.1150",
-    "lon": "-86.2362",
-    "name": "Managua",
-    "country": "Nicaragua",
-    "cc": "NI",
-    "sponsor": "ITEL",
-    "id": "71023",
-    "host": "speedtest.itel.com.ni:8080",
-    "d": 3374.667976016898,
-    "latency": 121.497
+    "url": "http://speedtest.chie.fdcservers.net:8080/speedtest/upload.php",
+    "lat": "41.8369",
+    "lon": "-87.6847",
+    "name": "Chicago, IL",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "fdcservers.net",
+    "id": "11750",
+    "host": "speedtest.chie.fdcservers.net:8080",
+    "d": 691.601103150883,
+    "latency": 20.997
   },
-  "timestamp": "2026-12-31T21:54:53.336461Z",
-  "bytes_sent": 16801792,
-  "bytes_received": 71530861,
-  "share": "http://www.speedtest.net/result/20087072380.png",
+  "timestamp": "2026-12-31T21:59:53.473110Z",
+  "bytes_sent": 29343744,
+  "bytes_received": 54735295,
+  "share": "http://www.speedtest.net/result/20087079687.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-31T21:56:23Z",
+  "recorded_at": "2026-12-31T22:00:45Z",
   "host": "r510"
 }
