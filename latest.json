@@ -1,24 +1,24 @@
 {
-  "download": 95562175.61090389,
-  "upload": 16803135.244285077,
-  "ping": 44.259,
+  "download": 72539237.51737854,
+  "upload": 18994388.77536294,
+  "ping": 46.694,
   "server": {
-    "url": "http://toronto-oh-speedtest.brdband.com:8080/speedtest/upload.php",
-    "lat": "40.4642",
-    "lon": "-80.6009",
-    "name": "Toronto, OH",
+    "url": "http://charlotte02.speedtest.windstream.net:8080/speedtest/upload.php",
+    "lat": "35.2269",
+    "lon": "-80.8433",
+    "name": "Charlotte, NC",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Jefferson County Cable",
-    "id": "15342",
-    "host": "toronto-oh-speedtest.brdband.com:8080",
-    "d": 1292.9910452510662,
-    "latency": 44.259
+    "sponsor": "Uniti",
+    "id": "27833",
+    "host": "charlotte02.speedtest.windstream.net:8080",
+    "d": 1477.2889375742648,
+    "latency": 46.694
   },
-  "timestamp": "2026-12-31T00:54:47.882396Z",
-  "bytes_sent": 3407872,
-  "bytes_received": 120914202,
-  "share": "http://www.speedtest.net/result/20084276686.png",
+  "timestamp": "2026-12-31T00:59:48.062983Z",
+  "bytes_sent": 23871488,
+  "bytes_received": 91118756,
+  "share": "http://www.speedtest.net/result/20084284683.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-31T00:55:02Z",
+  "recorded_at": "2026-12-31T01:00:12Z",
   "host": "r510"
 }
