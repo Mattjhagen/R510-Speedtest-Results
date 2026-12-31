@@ -1,7 +1,7 @@
 {
-  "download": 96044631.92687896,
-  "upload": 23235920.43430412,
-  "ping": 30.728,
+  "download": 96084875.97745366,
+  "upload": 23668624.438850384,
+  "ping": 33.877,
   "server": {
     "url": "http://st10.speedtest.techminds.ca:8080/speedtest/upload.php",
     "lat": "44.2300",
@@ -12,17 +12,17 @@
     "sponsor": "TechMinds.ca Internet",
     "id": "77238",
     "host": "st10.speedtest.techminds.ca:8080",
-    "d": 441.32283261252,
-    "latency": 30.728
+    "d": 1619.5058004356456,
+    "latency": 33.877
   },
-  "timestamp": "2026-12-31T18:09:51.528827Z",
-  "bytes_sent": 29204480,
-  "bytes_received": 120330522,
-  "share": "http://www.speedtest.net/result/20086607646.png",
+  "timestamp": "2026-12-31T18:14:51.538966Z",
+  "bytes_sent": 29712384,
+  "bytes_received": 120317328,
+  "share": "http://www.speedtest.net/result/20086620431.png",
   "client": {
-    "lat": "40.7123",
-    "lon": "-74.0068",
-    "isp": "Datacamp",
+    "lat": "41.2442",
+    "lon": "-95.9599",
+    "isp": "Cox Communications",
     "isprating": "3.7",
     "rating": "0",
     "ispdlavg": "0",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-31T18:10:14Z",
+  "recorded_at": "2026-12-31T18:15:14Z",
   "host": "r510"
 }
