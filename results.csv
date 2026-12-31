@@ -7513,3 +7513,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-31T17:09:51.380544Z,r510,31.471,74.429,23.087,77238,"Kingston, ON",TechMinds.ca Internet,"Kingston, ON, CA",,http://www.speedtest.net/result/20086452249.png
 2026-12-31T17:14:51.522427Z,r510,31.778,76.632,22.590,77238,"Kingston, ON",TechMinds.ca Internet,"Kingston, ON, CA",,http://www.speedtest.net/result/20086466398.png
 2026-12-31T17:19:51.569147Z,r510,31.471,94.507,22.825,77238,"Kingston, ON",TechMinds.ca Internet,"Kingston, ON, CA",,http://www.speedtest.net/result/20086479672.png
+2026-12-31T17:24:52.018259Z,r510,32.229,82.353,22.013,77238,"Kingston, ON",TechMinds.ca Internet,"Kingston, ON, CA",,http://www.speedtest.net/result/20086492812.png
