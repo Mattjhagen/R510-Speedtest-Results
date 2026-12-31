@@ -7353,3 +7353,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-31T03:49:48.203174Z,r510,46.849,74.357,15.234,27833,"Charlotte, NC",Uniti,"Charlotte, NC, US",,http://www.speedtest.net/result/20084560944.png
 2026-12-31T03:54:48.369488Z,r510,47.29,58.595,7.516,27833,"Charlotte, NC",Uniti,"Charlotte, NC, US",,http://www.speedtest.net/result/20084568968.png
 2026-12-31T03:59:48.360361Z,r510,49.561,55.898,14.222,76623,"Elkin, NC",Brightspeed,"Elkin, NC, US",,http://www.speedtest.net/result/20084576758.png
+2026-12-31T04:04:48.503718Z,r510,53.406,62.992,15.814,76623,"Elkin, NC",Brightspeed,"Elkin, NC, US",,http://www.speedtest.net/result/20084585374.png
