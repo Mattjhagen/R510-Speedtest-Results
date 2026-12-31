@@ -1,24 +1,24 @@
 {
-  "download": 52758318.94609109,
-  "upload": 21885771.693181664,
-  "ping": 50.537,
+  "download": 49272785.84519331,
+  "upload": 16882510.559750844,
+  "ping": 53.616,
   "server": {
-    "url": "http://ooklaspdtstsvr.zitel.com:8080/speedtest/upload.php",
-    "lat": "37.1813",
-    "lon": "-79.6173",
-    "name": "Moneta, VA",
+    "url": "http://elkn-speedtest-02.brightspeed.com:8080/speedtest/upload.php",
+    "lat": "36.2416",
+    "lon": "-80.8471",
+    "name": "Elkin, NC",
     "country": "United States",
     "cc": "US",
-    "sponsor": "ZiTEL",
-    "id": "76866",
-    "host": "ooklaspdtstsvr.zitel.com:8080",
-    "d": 1476.0204824773098,
-    "latency": 50.537
+    "sponsor": "Brightspeed",
+    "id": "76623",
+    "host": "elkn-speedtest-02.brightspeed.com:8080",
+    "d": 1421.3545468126113,
+    "latency": 53.616
   },
-  "timestamp": "2026-12-31T05:44:48.467447Z",
-  "bytes_sent": 27598848,
-  "bytes_received": 66068021,
-  "share": "http://www.speedtest.net/result/20084758806.png",
+  "timestamp": "2026-12-31T05:49:48.417624Z",
+  "bytes_sent": 21331968,
+  "bytes_received": 61812454,
+  "share": "http://www.speedtest.net/result/20084767387.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-31T05:45:11Z",
+  "recorded_at": "2026-12-31T05:50:11Z",
   "host": "r510"
 }
