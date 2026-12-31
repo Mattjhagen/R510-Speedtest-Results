@@ -7462,3 +7462,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-31T12:54:50.397925Z,r510,191.255,16.673,11.930,59198,Caraguatatuba,Seja Fibra Internet,"Caraguatatuba, BR",,http://www.speedtest.net/result/20085718594.png
 2026-12-31T12:59:49.776907Z,r510,29.0,71.412,14.809,70727,"Warsaw, IN",Brightspeed,"Warsaw, IN, US",,http://www.speedtest.net/result/20085731973.png
 2026-12-31T13:04:50.445154Z,r510,41.274,71.190,15.845,70727,"Warsaw, IN",Brightspeed,"Warsaw, IN, US",,http://www.speedtest.net/result/20085746268.png
+2026-12-31T13:09:50.351856Z,r510,43.354,88.539,18.828,70727,"Warsaw, IN",Brightspeed,"Warsaw, IN, US",,http://www.speedtest.net/result/20085759705.png
