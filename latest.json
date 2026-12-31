@@ -1,7 +1,7 @@
 {
-  "download": 13027176.598437285,
-  "upload": 9865471.68545504,
-  "ping": 160.265,
+  "download": 16673040.288284259,
+  "upload": 11929714.961459678,
+  "ping": 191.255,
   "server": {
     "url": "http://test.vitortelecom.com.br:8080/speedtest/upload.php",
     "lat": "-23.6201",
@@ -13,12 +13,12 @@
     "id": "59198",
     "host": "test.vitortelecom.com.br:8080",
     "d": 8895.845473312267,
-    "latency": 160.265
+    "latency": 191.255
   },
-  "timestamp": "2026-12-31T12:49:49.503715Z",
-  "bytes_sent": 14000128,
-  "bytes_received": 16435224,
-  "share": "http://www.speedtest.net/result/20085704890.png",
+  "timestamp": "2026-12-31T12:54:50.397925Z",
+  "bytes_sent": 15335424,
+  "bytes_received": 21094148,
+  "share": "http://www.speedtest.net/result/20085718594.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-31T12:50:18Z",
+  "recorded_at": "2026-12-31T12:55:18Z",
   "host": "r510"
 }
