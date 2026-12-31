@@ -7390,3 +7390,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-31T06:54:48.105454Z,r510,55.342,62.360,14.587,76623,"Elkin, NC",Brightspeed,"Elkin, NC, US",,http://www.speedtest.net/result/20084887858.png
 2026-12-31T06:59:48.085111Z,r510,36.926,86.888,23.188,46143,"Toronto, ON",Rogers,"Toronto, ON, CA",,http://www.speedtest.net/result/20084897306.png
 2026-12-31T07:04:47.890395Z,r510,35.383,81.546,23.279,77251,"Richmond Hill, ON",TechMinds.ca Internet,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20084907579.png
+2026-12-31T07:09:48.383903Z,r510,33.02,94.493,23.480,46147,"Mississauga, ON",Rogers,"Mississauga, ON, CA",,http://www.speedtest.net/result/20084917295.png
