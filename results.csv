@@ -7473,3 +7473,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-31T13:49:50.955884Z,r510,30.147,78.900,16.859,70727,"Warsaw, IN",Brightspeed,"Warsaw, IN, US",,http://www.speedtest.net/result/20085872866.png
 2026-12-31T13:54:51.228482Z,r510,32.561,72.138,20.112,70727,"Warsaw, IN",Brightspeed,"Warsaw, IN, US",,http://www.speedtest.net/result/20085887039.png
 2026-12-31T13:59:50.612558Z,r510,29.993,83.375,17.192,70727,"Warsaw, IN",Brightspeed,"Warsaw, IN, US",,http://www.speedtest.net/result/20085901158.png
+2026-12-31T14:04:50.597509Z,r510,37.72,83.370,15.766,70727,"Warsaw, IN",Brightspeed,"Warsaw, IN, US",,http://www.speedtest.net/result/20085915972.png
