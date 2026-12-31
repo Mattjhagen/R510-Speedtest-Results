@@ -7388,3 +7388,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-31T06:44:47.984841Z,r510,49.121,51.733,12.998,76623,"Elkin, NC",Brightspeed,"Elkin, NC, US",,http://www.speedtest.net/result/20084868763.png
 2026-12-31T06:49:48.185569Z,r510,72.793,74.895,24.187,76866,"Moneta, VA",ZiTEL,"Moneta, VA, US",,http://www.speedtest.net/result/20084878314.png
 2026-12-31T06:54:48.105454Z,r510,55.342,62.360,14.587,76623,"Elkin, NC",Brightspeed,"Elkin, NC, US",,http://www.speedtest.net/result/20084887858.png
+2026-12-31T06:59:48.085111Z,r510,36.926,86.888,23.188,46143,"Toronto, ON",Rogers,"Toronto, ON, CA",,http://www.speedtest.net/result/20084897306.png
