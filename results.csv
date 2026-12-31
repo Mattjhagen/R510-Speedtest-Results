@@ -7367,3 +7367,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-31T04:59:48.035130Z,r510,50.168,52.121,23.678,76866,"Moneta, VA",ZiTEL,"Moneta, VA, US",,http://www.speedtest.net/result/20084678833.png
 2026-12-31T05:04:47.979791Z,r510,46.62,51.306,14.994,76623,"Elkin, NC",Brightspeed,"Elkin, NC, US",,http://www.speedtest.net/result/20084688019.png
 2026-12-31T05:09:47.675640Z,r510,75.305,28.922,20.086,76623,"Elkin, NC",Brightspeed,"Elkin, NC, US",,http://www.speedtest.net/result/20084696690.png
+2026-12-31T05:14:47.559112Z,r510,52.075,61.089,14.417,76623,"Elkin, NC",Brightspeed,"Elkin, NC, US",,http://www.speedtest.net/result/20084706073.png
