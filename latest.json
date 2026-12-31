@@ -1,24 +1,24 @@
 {
-  "download": 22442727.18976198,
-  "upload": 11086244.738587145,
-  "ping": 166.207,
+  "download": 22620376.71926883,
+  "upload": 8215815.379596425,
+  "ping": 172.719,
   "server": {
-    "url": "http://test.vitortelecom.com.br:8080/speedtest/upload.php",
-    "lat": "-23.6201",
-    "lon": "-45.4121",
-    "name": "Caraguatatuba",
+    "url": "http://speedtest.provale.com.br:8080/speedtest/upload.php",
+    "lat": "-22.8037",
+    "lon": "-45.1859",
+    "name": "Guaratinguet\u00e1",
     "country": "Brazil",
     "cc": "BR",
-    "sponsor": "Seja Fibra Internet",
-    "id": "59198",
-    "host": "test.vitortelecom.com.br:8080",
-    "d": 8895.845473312267,
-    "latency": 166.207
+    "sponsor": "Provale Telecom",
+    "id": "20459",
+    "host": "speedtest.provale.com.br:8080",
+    "d": 8836.277333455126,
+    "latency": 172.719
   },
-  "timestamp": "2026-12-31T10:59:48.959575Z",
-  "bytes_sent": 14286848,
-  "bytes_received": 28439829,
-  "share": "http://www.speedtest.net/result/20085421089.png",
+  "timestamp": "2026-12-31T11:04:49.092804Z",
+  "bytes_sent": 10829824,
+  "bytes_received": 28466672,
+  "share": "http://www.speedtest.net/result/20085433765.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-31T11:00:16Z",
+  "recorded_at": "2026-12-31T11:05:16Z",
   "host": "r510"
 }
