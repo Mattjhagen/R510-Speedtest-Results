@@ -1,24 +1,24 @@
 {
-  "download": 83439515.12698835,
-  "upload": 17809495.73631435,
-  "ping": 46.014,
+  "download": 90480154.34011935,
+  "upload": 23626743.687538445,
+  "ping": 40.602,
   "server": {
-    "url": "http://wrsw-speedtest-02.brightspeed.com:8080/speedtest/upload.php",
-    "lat": "41.2381",
-    "lon": "-85.8530",
-    "name": "Warsaw, IN",
-    "country": "United States",
-    "cc": "US",
-    "sponsor": "Brightspeed",
-    "id": "70727",
-    "host": "wrsw-speedtest-02.brightspeed.com:8080",
-    "d": 844.5824576293403,
-    "latency": 46.014
+    "url": "http://st10.speedtest.techminds.ca:8080/speedtest/upload.php",
+    "lat": "44.2300",
+    "lon": "-76.5000",
+    "name": "Kingston, ON",
+    "country": "Canada",
+    "cc": "CA",
+    "sponsor": "TechMinds.ca Internet",
+    "id": "77238",
+    "host": "st10.speedtest.techminds.ca:8080",
+    "d": 1619.5058004356456,
+    "latency": 40.602
   },
-  "timestamp": "2026-12-31T15:54:50.686387Z",
-  "bytes_sent": 22355968,
-  "bytes_received": 104550682,
-  "share": "http://www.speedtest.net/result/20086239562.png",
+  "timestamp": "2026-12-31T15:59:51.195029Z",
+  "bytes_sent": 29876224,
+  "bytes_received": 113467262,
+  "share": "http://www.speedtest.net/result/20086253744.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-31T15:55:12Z",
+  "recorded_at": "2026-12-31T16:00:14Z",
   "host": "r510"
 }
