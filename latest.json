@@ -1,24 +1,24 @@
 {
-  "download": 58595416.91746966,
-  "upload": 7516221.533325172,
-  "ping": 47.29,
+  "download": 55898443.52471893,
+  "upload": 14221587.558490787,
+  "ping": 49.561,
   "server": {
-    "url": "http://charlotte02.speedtest.windstream.net:8080/speedtest/upload.php",
-    "lat": "35.2269",
-    "lon": "-80.8433",
-    "name": "Charlotte, NC",
+    "url": "http://elkn-speedtest-02.brightspeed.com:8080/speedtest/upload.php",
+    "lat": "36.2416",
+    "lon": "-80.8471",
+    "name": "Elkin, NC",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Uniti",
-    "id": "27833",
-    "host": "charlotte02.speedtest.windstream.net:8080",
-    "d": 1477.2889375742648,
-    "latency": 47.29
+    "sponsor": "Brightspeed",
+    "id": "76623",
+    "host": "elkn-speedtest-02.brightspeed.com:8080",
+    "d": 1421.3545468126113,
+    "latency": 49.561
   },
-  "timestamp": "2026-12-31T03:54:48.369488Z",
-  "bytes_sent": 9445376,
-  "bytes_received": 73442056,
-  "share": "http://www.speedtest.net/result/20084568968.png",
+  "timestamp": "2026-12-31T03:59:48.360361Z",
+  "bytes_sent": 17965056,
+  "bytes_received": 70059255,
+  "share": "http://www.speedtest.net/result/20084576758.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-31T03:55:13Z",
+  "recorded_at": "2026-12-31T04:00:11Z",
   "host": "r510"
 }
