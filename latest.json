@@ -1,24 +1,24 @@
 {
-  "download": 15324134.148655536,
-  "upload": 12498722.844037665,
-  "ping": 154.542,
+  "download": 39105828.92362931,
+  "upload": 6554182.617842905,
+  "ping": 108.577,
   "server": {
-    "url": "http://speedtest.tecomunica.com.ni:8080/speedtest/upload.php",
-    "lat": "12.1364",
-    "lon": "-86.2514",
+    "url": "http://speedtest.itel.com.ni:8080/speedtest/upload.php",
+    "lat": "12.1150",
+    "lon": "-86.2362",
     "name": "Managua",
     "country": "Nicaragua",
     "cc": "NI",
-    "sponsor": "Tecomunica S.A.",
-    "id": "22870",
-    "host": "speedtest.tecomunica.com.ni:8080",
-    "d": 3371.949568600763,
-    "latency": 154.542
+    "sponsor": "ITEL",
+    "id": "71023",
+    "host": "speedtest.itel.com.ni:8080",
+    "d": 3374.667976016898,
+    "latency": 108.577
   },
-  "timestamp": "2026-12-31T21:19:53.414587Z",
-  "bytes_sent": 15785984,
-  "bytes_received": 19363864,
-  "share": "http://www.speedtest.net/result/20087010769.png",
+  "timestamp": "2026-12-31T21:24:52.864432Z",
+  "bytes_sent": 8323072,
+  "bytes_received": 48956032,
+  "share": "http://www.speedtest.net/result/20087019757.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-31T21:21:18Z",
+  "recorded_at": "2026-12-31T21:26:17Z",
   "host": "r510"
 }
