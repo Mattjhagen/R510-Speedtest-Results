@@ -1,24 +1,24 @@
 {
-  "download": 16673040.288284259,
-  "upload": 11929714.961459678,
-  "ping": 191.255,
+  "download": 71411536.98615354,
+  "upload": 14809316.857820734,
+  "ping": 29.0,
   "server": {
-    "url": "http://test.vitortelecom.com.br:8080/speedtest/upload.php",
-    "lat": "-23.6201",
-    "lon": "-45.4121",
-    "name": "Caraguatatuba",
-    "country": "Brazil",
-    "cc": "BR",
-    "sponsor": "Seja Fibra Internet",
-    "id": "59198",
-    "host": "test.vitortelecom.com.br:8080",
-    "d": 8895.845473312267,
-    "latency": 191.255
+    "url": "http://wrsw-speedtest-02.brightspeed.com:8080/speedtest/upload.php",
+    "lat": "41.2381",
+    "lon": "-85.8530",
+    "name": "Warsaw, IN",
+    "country": "United States",
+    "cc": "US",
+    "sponsor": "Brightspeed",
+    "id": "70727",
+    "host": "wrsw-speedtest-02.brightspeed.com:8080",
+    "d": 844.5824576293403,
+    "latency": 29.0
   },
-  "timestamp": "2026-12-31T12:54:50.397925Z",
-  "bytes_sent": 15335424,
-  "bytes_received": 21094148,
-  "share": "http://www.speedtest.net/result/20085718594.png",
+  "timestamp": "2026-12-31T12:59:49.776907Z",
+  "bytes_sent": 20578304,
+  "bytes_received": 92526956,
+  "share": "http://www.speedtest.net/result/20085731973.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-31T12:55:18Z",
+  "recorded_at": "2026-12-31T13:00:13Z",
   "host": "r510"
 }
