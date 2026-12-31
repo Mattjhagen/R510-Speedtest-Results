@@ -7424,3 +7424,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-31T09:44:49.021513Z,r510,38.995,81.232,23.759,46147,"Mississauga, ON",Rogers,"Mississauga, ON, CA",,http://www.speedtest.net/result/20085247145.png
 2026-12-31T09:49:49.499596Z,r510,42.424,84.207,23.204,46147,"Mississauga, ON",Rogers,"Mississauga, ON, CA",,http://www.speedtest.net/result/20085258053.png
 2026-12-31T09:54:48.923768Z,r510,41.654,90.069,23.396,46147,"Mississauga, ON",Rogers,"Mississauga, ON, CA",,http://www.speedtest.net/result/20085269051.png
+2026-12-31T09:59:49.570777Z,r510,171.213,21.748,10.907,20459,Guaratinguetá,Provale Telecom,"Guaratinguetá, BR",,http://www.speedtest.net/result/20085280473.png

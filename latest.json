@@ -1,24 +1,24 @@
 {
-  "download": 90068618.18158266,
-  "upload": 23396482.89064307,
-  "ping": 41.654,
+  "download": 21748037.516189013,
+  "upload": 10907268.293477373,
+  "ping": 171.213,
   "server": {
-    "url": "http://stmississauga.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.6000",
-    "lon": "-79.6500",
-    "name": "Mississauga, ON",
-    "country": "Canada",
-    "cc": "CA",
-    "sponsor": "Rogers",
-    "id": "46147",
-    "host": "stmississauga.rogers.com:8080",
-    "d": 1361.81011481439,
-    "latency": 41.654
+    "url": "http://speedtest.provale.com.br:8080/speedtest/upload.php",
+    "lat": "-22.8037",
+    "lon": "-45.1859",
+    "name": "Guaratinguet\u00e1",
+    "country": "Brazil",
+    "cc": "BR",
+    "sponsor": "Provale Telecom",
+    "id": "20459",
+    "host": "speedtest.provale.com.br:8080",
+    "d": 8836.277333455126,
+    "latency": 171.213
   },
-  "timestamp": "2026-12-31T09:54:48.923768Z",
-  "bytes_sent": 29556736,
-  "bytes_received": 112827556,
-  "share": "http://www.speedtest.net/result/20085269051.png",
+  "timestamp": "2026-12-31T09:59:49.570777Z",
+  "bytes_sent": 14622720,
+  "bytes_received": 27411952,
+  "share": "http://www.speedtest.net/result/20085280473.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-31T09:55:11Z",
+  "recorded_at": "2026-12-31T10:00:17Z",
   "host": "r510"
 }
