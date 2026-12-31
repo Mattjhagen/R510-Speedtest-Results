@@ -7403,3 +7403,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2026-12-31T07:59:47.945254Z,r510,31.655,77.409,23.080,46143,"Toronto, ON",Rogers,"Toronto, ON, CA",,http://www.speedtest.net/result/20085019670.png
 2026-12-31T08:04:48.219546Z,r510,31.24,81.930,23.727,46143,"Toronto, ON",Rogers,"Toronto, ON, CA",,http://www.speedtest.net/result/20085030421.png
 2026-12-31T08:09:48.291128Z,r510,31.149,85.039,22.684,77251,"Richmond Hill, ON",TechMinds.ca Internet,"Richmond Hill, ON, CA",,http://www.speedtest.net/result/20085040666.png
+2026-12-31T08:14:47.847023Z,r510,32.461,84.436,23.464,46147,"Mississauga, ON",Rogers,"Mississauga, ON, CA",,http://www.speedtest.net/result/20085051496.png
