@@ -1,24 +1,24 @@
 {
-  "download": 98366580.1459869,
-  "upload": 23284114.209304128,
-  "ping": 33.992,
+  "download": 96504311.01265869,
+  "upload": 23520579.082951557,
+  "ping": 51.549,
   "server": {
-    "url": "http://sttoronto.rogers.com:8080/speedtest/upload.php",
-    "lat": "43.6481",
-    "lon": "-79.4042",
-    "name": "Toronto, ON",
+    "url": "http://st23.speedtest.techminds.ca:8080/speedtest/upload.php",
+    "lat": "43.8828",
+    "lon": "-79.4403",
+    "name": "Richmond Hill, ON",
     "country": "Canada",
     "cc": "CA",
-    "sponsor": "Rogers",
-    "id": "46143",
-    "host": "sttoronto.rogers.com:8080",
-    "d": 1382.0142405219935,
-    "latency": 33.992
+    "sponsor": "TechMinds.ca Internet",
+    "id": "77251",
+    "host": "st23.speedtest.techminds.ca:8080",
+    "d": 1381.8566837715787,
+    "latency": 51.549
   },
-  "timestamp": "2026-12-31T08:44:47.820877Z",
-  "bytes_sent": 29220864,
-  "bytes_received": 123115802,
-  "share": "http://www.speedtest.net/result/20085114362.png",
+  "timestamp": "2026-12-31T08:49:48.090004Z",
+  "bytes_sent": 29458432,
+  "bytes_received": 121497098,
+  "share": "http://www.speedtest.net/result/20085125241.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2026-12-31T08:45:09Z",
+  "recorded_at": "2026-12-31T08:50:10Z",
   "host": "r510"
 }
