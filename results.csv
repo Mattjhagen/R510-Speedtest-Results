@@ -7745,3 +7745,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-01T12:29:58.397623Z,r510,41.751,52.810,22.612,28032,"New York, NY",Uniti,"New York, NY, US",,http://www.speedtest.net/result/20088382891.png
 2027-01-01T12:34:57.844011Z,r510,40.15,96.920,21.799,28032,"New York, NY",Uniti,"New York, NY, US",,http://www.speedtest.net/result/20088393976.png
 2027-01-01T12:39:58.392131Z,r510,41.863,94.328,23.655,28032,"New York, NY",Uniti,"New York, NY, US",,http://www.speedtest.net/result/20088404867.png
+2027-01-01T12:44:58.099623Z,r510,39.683,88.703,23.417,28032,"New York, NY",Uniti,"New York, NY, US",,http://www.speedtest.net/result/20088416534.png
