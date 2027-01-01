@@ -1,24 +1,24 @@
 {
-  "download": 56133406.258078694,
-  "upload": 29839592.655004106,
-  "ping": 82.801,
+  "download": 70898120.35889862,
+  "upload": 22089007.73099105,
+  "ping": 48.341,
   "server": {
-    "url": "http://speed-server1.summit-broadband.com:8080/speedtest/upload.php",
-    "lat": "28.4158",
-    "lon": "-81.2989",
-    "name": "Orlando, FL",
+    "url": "http://speedtest.fit.edu:8080/speedtest/upload.php",
+    "lat": "28.0836",
+    "lon": "-80.6081",
+    "name": "Melbourne, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Summit Broadband",
-    "id": "28307",
-    "host": "speed-server1.summit-broadband.com:8080",
-    "d": 1950.3507744991705,
-    "latency": 82.801
+    "sponsor": "Florida Institute of Technology",
+    "id": "44471",
+    "host": "speedtest.fit.edu:8080",
+    "d": 2021.8438671561019,
+    "latency": 48.341
   },
-  "timestamp": "2027-01-01T04:04:53.701377Z",
-  "bytes_sent": 37871616,
-  "bytes_received": 70354896,
-  "share": "http://www.speedtest.net/result/20087551036.png",
+  "timestamp": "2027-01-01T04:09:53.753796Z",
+  "bytes_sent": 27828224,
+  "bytes_received": 89244742,
+  "share": "http://www.speedtest.net/result/20087556959.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-01T04:05:16Z",
+  "recorded_at": "2027-01-01T04:10:16Z",
   "host": "r510"
 }
