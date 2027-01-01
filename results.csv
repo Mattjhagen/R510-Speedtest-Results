@@ -7864,3 +7864,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-01T22:24:57.994428Z,r510,54.978,61.835,17.250,72757,"Manchester, NH",Netafy Broadband,"Manchester, NH, US",,http://www.speedtest.net/result/20089786263.png
 2027-01-01T22:29:57.767682Z,r510,55.142,86.609,16.145,72757,"Manchester, NH",Netafy Broadband,"Manchester, NH, US",,http://www.speedtest.net/result/20089794620.png
 2027-01-01T22:34:57.886969Z,r510,56.927,49.924,10.044,72757,"Manchester, NH",Netafy Broadband,"Manchester, NH, US",,http://www.speedtest.net/result/20089802645.png
+2027-01-01T22:39:57.638539Z,r510,55.155,79.608,16.829,72757,"Manchester, NH",Netafy Broadband,"Manchester, NH, US",,http://www.speedtest.net/result/20089810642.png
