@@ -7776,3 +7776,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-01T15:04:57.838774Z,r510,43.742,78.010,23.234,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20088760993.png
 2027-01-01T15:09:57.599150Z,r510,45.359,86.551,23.234,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20088773846.png
 2027-01-01T15:14:58.472206Z,r510,47.376,71.584,21.426,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20088787353.png
+2027-01-01T15:19:58.250904Z,r510,56.051,69.947,23.985,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20088800393.png
