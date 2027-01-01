@@ -1,24 +1,24 @@
 {
-  "download": 97994328.79392964,
-  "upload": 23704266.51591837,
-  "ping": 49.881,
+  "download": 72136276.6544108,
+  "upload": 10468423.915089248,
+  "ping": 47.787,
   "server": {
-    "url": "http://nycny-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
+    "url": "http://newyork02.speedtest.windstream.net:8080/speedtest/upload.php",
     "lat": "40.7127",
     "lon": "-74.0059",
     "name": "New York, NY",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Spectrum",
-    "id": "16976",
-    "host": "nycny-speedtest-ookla-01.st.charter.com:8080",
+    "sponsor": "Uniti",
+    "id": "28032",
+    "host": "newyork02.speedtest.windstream.net:8080",
     "d": 1839.022122284477,
-    "latency": 49.881
+    "latency": 47.787
   },
-  "timestamp": "2027-01-01T10:49:57.089870Z",
-  "bytes_sent": 29827072,
-  "bytes_received": 123489268,
-  "share": "http://www.speedtest.net/result/20088170166.png",
+  "timestamp": "2027-01-01T10:54:56.653303Z",
+  "bytes_sent": 13434880,
+  "bytes_received": 90417516,
+  "share": "http://www.speedtest.net/result/20088180074.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-01T10:50:19Z",
+  "recorded_at": "2027-01-01T10:55:19Z",
   "host": "r510"
 }
