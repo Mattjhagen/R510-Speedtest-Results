@@ -1,24 +1,24 @@
 {
-  "download": 71153557.90825854,
-  "upload": 23084700.10448916,
-  "ping": 48.882,
+  "download": 104391589.8995062,
+  "upload": 23759152.435817916,
+  "ping": 22.957,
   "server": {
-    "url": "http://speedtest.fit.edu:8080/speedtest/upload.php",
-    "lat": "28.0836",
-    "lon": "-80.6081",
-    "name": "Melbourne, FL",
+    "url": "http://aldlmi-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
+    "lat": "43.0161",
+    "lon": "-86.1267",
+    "name": "Allendale, MI",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Florida Institute of Technology",
-    "id": "44471",
-    "host": "speedtest.fit.edu:8080",
-    "d": 2021.8438671561019,
-    "latency": 48.882
+    "sponsor": "Spectrum",
+    "id": "2406",
+    "host": "aldlmi-speedtest-ookla-01.st.charter.com:8080",
+    "d": 833.9406478074461,
+    "latency": 22.957
   },
-  "timestamp": "2027-01-01T06:54:54.978686Z",
-  "bytes_sent": 28999680,
-  "bytes_received": 89370576,
-  "share": "http://www.speedtest.net/result/20087777616.png",
+  "timestamp": "2027-01-01T06:59:54.950200Z",
+  "bytes_sent": 29884416,
+  "bytes_received": 130606068,
+  "share": "http://www.speedtest.net/result/20087784746.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-01T06:55:17Z",
+  "recorded_at": "2027-01-01T07:00:18Z",
   "host": "r510"
 }
