@@ -7826,3 +7826,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-01T19:14:57.647271Z,r510,30.171,90.775,22.988,70290,"Southfield, MI",Brightspeed,"Southfield, MI, US",,http://www.speedtest.net/result/20089395188.png
 2027-01-01T19:19:57.959434Z,r510,26.414,73.397,21.953,70290,"Southfield, MI",Brightspeed,"Southfield, MI, US",,http://www.speedtest.net/result/20089406691.png
 2027-01-01T19:24:58.433100Z,r510,27.4,88.988,23.223,70290,"Southfield, MI",Brightspeed,"Southfield, MI, US",,http://www.speedtest.net/result/20089417962.png
+2027-01-01T19:29:57.553214Z,r510,28.792,91.090,24.208,70290,"Southfield, MI",Brightspeed,"Southfield, MI, US",,http://www.speedtest.net/result/20089428952.png
