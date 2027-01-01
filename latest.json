@@ -1,7 +1,7 @@
 {
-  "download": 97172244.48885502,
-  "upload": 23228385.23656883,
-  "ping": 67.223,
+  "download": 91594435.46047808,
+  "upload": 23841664.4992029,
+  "ping": 24.967,
   "server": {
     "url": "http://aldlmi-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
     "lat": "43.0161",
@@ -13,12 +13,12 @@
     "id": "2406",
     "host": "aldlmi-speedtest-ookla-01.st.charter.com:8080",
     "d": 833.9406478074461,
-    "latency": 67.223
+    "latency": 24.967
   },
-  "timestamp": "2027-01-01T07:54:54.984545Z",
-  "bytes_sent": 29319168,
-  "bytes_received": 126355974,
-  "share": "http://www.speedtest.net/result/20087867949.png",
+  "timestamp": "2027-01-01T07:59:54.716372Z",
+  "bytes_sent": 29908992,
+  "bytes_received": 115002768,
+  "share": "http://www.speedtest.net/result/20087875279.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-01T07:55:17Z",
+  "recorded_at": "2027-01-01T08:00:17Z",
   "host": "r510"
 }
