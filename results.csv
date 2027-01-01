@@ -7711,3 +7711,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-01T09:39:54.812594Z,r510,23.582,92.284,23.740,2406,"Allendale, MI",Spectrum,"Allendale, MI, US",,http://www.speedtest.net/result/20088038517.png
 2027-01-01T09:44:55.070375Z,r510,25.066,87.348,22.989,2406,"Allendale, MI",Spectrum,"Allendale, MI, US",,http://www.speedtest.net/result/20088047926.png
 2027-01-01T09:49:54.749004Z,r510,23.421,70.108,23.687,2406,"Allendale, MI",Spectrum,"Allendale, MI, US",,http://www.speedtest.net/result/20088056561.png
+2027-01-01T09:54:54.821506Z,r510,23.187,101.860,23.532,2406,"Allendale, MI",Spectrum,"Allendale, MI, US",,http://www.speedtest.net/result/20088065428.png
