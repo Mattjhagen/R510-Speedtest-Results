@@ -7821,3 +7821,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-01T18:49:57.782631Z,r510,61.391,74.255,22.268,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20089336917.png
 2027-01-01T18:54:58.011659Z,r510,47.473,74.176,22.435,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20089348627.png
 2027-01-01T18:59:58.051587Z,r510,30.546,78.335,23.025,70290,"Southfield, MI",Brightspeed,"Southfield, MI, US",,http://www.speedtest.net/result/20089360191.png
+2027-01-01T19:04:57.852524Z,r510,28.061,81.886,23.958,70290,"Southfield, MI",Brightspeed,"Southfield, MI, US",,http://www.speedtest.net/result/20089371853.png
