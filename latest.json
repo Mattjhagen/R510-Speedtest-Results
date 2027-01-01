@@ -1,24 +1,24 @@
 {
-  "download": 99875026.82577339,
-  "upload": 23856805.83820179,
-  "ping": 22.741,
+  "download": 97996393.41428642,
+  "upload": 24077963.935556132,
+  "ping": 37.693,
   "server": {
-    "url": "http://speedtest.chie.fdcservers.net:8080/speedtest/upload.php",
-    "lat": "41.8369",
-    "lon": "-87.6847",
-    "name": "Chicago, IL",
+    "url": "http://speedtest-01.omnitel.biz:8080/speedtest/upload.php",
+    "lat": "43.1427",
+    "lon": "-93.0044",
+    "name": "Nora Springs, IA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "fdcservers.net",
-    "id": "11750",
-    "host": "speedtest.chie.fdcservers.net:8080",
-    "d": 691.601103150883,
-    "latency": 22.741
+    "sponsor": "OmniTel Communications",
+    "id": "63850",
+    "host": "speedtest-01.omnitel.biz:8080",
+    "d": 322.21554952393177,
+    "latency": 37.693
   },
-  "timestamp": "2027-01-01T00:54:54.363989Z",
-  "bytes_sent": 30015488,
-  "bytes_received": 125703568,
-  "share": "http://www.speedtest.net/result/20087326716.png",
+  "timestamp": "2027-01-01T00:59:53.785502Z",
+  "bytes_sent": 30277632,
+  "bytes_received": 122922620,
+  "share": "http://www.speedtest.net/result/20087332104.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-01T00:55:46Z",
+  "recorded_at": "2027-01-01T01:00:16Z",
   "host": "r510"
 }
