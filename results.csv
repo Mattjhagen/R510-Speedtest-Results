@@ -7748,3 +7748,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-01T12:44:58.099623Z,r510,39.683,88.703,23.417,28032,"New York, NY",Uniti,"New York, NY, US",,http://www.speedtest.net/result/20088416534.png
 2027-01-01T12:49:57.985256Z,r510,43.445,93.855,23.520,28032,"New York, NY",Uniti,"New York, NY, US",,http://www.speedtest.net/result/20088427765.png
 2027-01-01T12:54:57.605678Z,r510,42.73,100.440,23.490,28032,"New York, NY",Uniti,"New York, NY, US",,http://www.speedtest.net/result/20088439113.png
+2027-01-01T12:59:58.474471Z,r510,45.87,80.347,23.406,31407,"Gainesville, FL",University of Florida,"Gainesville, FL, US",,http://www.speedtest.net/result/20088450465.png
