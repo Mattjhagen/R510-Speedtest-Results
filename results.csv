@@ -7849,3 +7849,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-01T21:09:57.667003Z,r510,32.442,92.932,23.491,70290,"Southfield, MI",Brightspeed,"Southfield, MI, US",,http://www.speedtest.net/result/20089645593.png
 2027-01-01T21:14:58.225189Z,r510,27.461,89.660,23.807,70290,"Southfield, MI",Brightspeed,"Southfield, MI, US",,http://www.speedtest.net/result/20089656187.png
 2027-01-01T21:19:58.539101Z,r510,54.06,81.824,23.523,39292,"Ann Arbor, MI",University of Michigan,"Ann Arbor, MI, US",,http://www.speedtest.net/result/20089666090.png
+2027-01-01T21:24:58.094383Z,r510,27.895,88.953,23.843,70290,"Southfield, MI",Brightspeed,"Southfield, MI, US",,http://www.speedtest.net/result/20089675957.png

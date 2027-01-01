@@ -1,24 +1,24 @@
 {
-  "download": 81823672.55496937,
-  "upload": 23523194.434506565,
-  "ping": 54.06,
+  "download": 88953045.82138304,
+  "upload": 23842877.347116955,
+  "ping": 27.895,
   "server": {
-    "url": "http://speedtest.it.umich.edu:8080/speedtest/upload.php",
-    "lat": "42.2814",
-    "lon": "-83.7483",
-    "name": "Ann Arbor, MI",
+    "url": "http://sofd-speedtest-02.brightspeed.com:8080/speedtest/upload.php",
+    "lat": "42.4717",
+    "lon": "-83.2381",
+    "name": "Southfield, MI",
     "country": "United States",
     "cc": "US",
-    "sponsor": "University of Michigan",
-    "id": "39292",
-    "host": "speedtest.it.umich.edu:8080",
-    "d": 1018.497012166099,
-    "latency": 54.06
+    "sponsor": "Brightspeed",
+    "id": "70290",
+    "host": "sofd-speedtest-02.brightspeed.com:8080",
+    "d": 1061.3740332957675,
+    "latency": 27.895
   },
-  "timestamp": "2027-01-01T21:19:58.539101Z",
-  "bytes_sent": 29777920,
-  "bytes_received": 102403236,
-  "share": "http://www.speedtest.net/result/20089666090.png",
+  "timestamp": "2027-01-01T21:24:58.094383Z",
+  "bytes_sent": 29990912,
+  "bytes_received": 111434038,
+  "share": "http://www.speedtest.net/result/20089675957.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-01T21:20:21Z",
+  "recorded_at": "2027-01-01T21:25:20Z",
   "host": "r510"
 }
