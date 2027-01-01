@@ -1,24 +1,24 @@
 {
-  "download": 92331058.92226051,
-  "upload": 23127381.549192935,
-  "ping": 24.392,
+  "download": 91596091.62521316,
+  "upload": 23184498.92071175,
+  "ping": 50.362,
   "server": {
-    "url": "http://aldlmi-speedtest-ookla-01.st.charter.com:8080/speedtest/upload.php",
-    "lat": "43.0161",
-    "lon": "-86.1267",
-    "name": "Allendale, MI",
+    "url": "http://speedtest.grr1-mi.incx.net:8080/speedtest/upload.php",
+    "lat": "42.8123",
+    "lon": "-85.7228",
+    "name": "Byron Center, MI",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Spectrum",
-    "id": "2406",
-    "host": "aldlmi-speedtest-ookla-01.st.charter.com:8080",
-    "d": 833.9406478074461,
-    "latency": 24.392
+    "sponsor": "Interconnecx, LLC",
+    "id": "73659",
+    "host": "speedtest.grr1-mi.incx.net:8080",
+    "d": 862.7637816803169,
+    "latency": 50.362
   },
-  "timestamp": "2027-01-01T07:04:54.563001Z",
-  "bytes_sent": 29130752,
-  "bytes_received": 119938448,
-  "share": "http://www.speedtest.net/result/20087792541.png",
+  "timestamp": "2027-01-01T07:09:55.171135Z",
+  "bytes_sent": 29564928,
+  "bytes_received": 114821896,
+  "share": "http://www.speedtest.net/result/20087799929.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-01T07:05:17Z",
+  "recorded_at": "2027-01-01T07:10:18Z",
   "host": "r510"
 }
