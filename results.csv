@@ -7670,3 +7670,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-01T06:14:53.445162Z,r510,69.014,69.052,25.559,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20087720056.png
 2027-01-01T06:19:54.493363Z,r510,68.15,66.837,26.938,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20087727070.png
 2027-01-01T06:24:54.649434Z,r510,48.295,59.789,20.504,44471,"Melbourne, FL",Florida Institute of Technology,"Melbourne, FL, US",,http://www.speedtest.net/result/20087734132.png
+2027-01-01T06:29:54.871551Z,r510,56.206,64.599,14.082,44471,"Melbourne, FL",Florida Institute of Technology,"Melbourne, FL, US",,http://www.speedtest.net/result/20087741198.png
