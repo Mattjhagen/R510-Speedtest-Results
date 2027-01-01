@@ -7858,3 +7858,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-01T21:54:58.454058Z,r510,30.614,86.156,23.854,70290,"Southfield, MI",Brightspeed,"Southfield, MI, US",,http://www.speedtest.net/result/20089733508.png
 2027-01-01T21:59:58.408073Z,r510,55.3,66.706,8.086,72757,"Manchester, NH",Netafy Broadband,"Manchester, NH, US",,http://www.speedtest.net/result/20089742058.png
 2027-01-01T22:04:57.852209Z,r510,59.979,64.867,17.961,72757,"Manchester, NH",Netafy Broadband,"Manchester, NH, US",,http://www.speedtest.net/result/20089751320.png
+2027-01-01T22:09:58.074229Z,r510,57.959,66.953,18.522,72757,"Manchester, NH",Netafy Broadband,"Manchester, NH, US",,http://www.speedtest.net/result/20089760135.png
