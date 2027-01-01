@@ -1,24 +1,24 @@
 {
-  "download": 97833759.48388319,
-  "upload": 24059614.082352076,
-  "ping": 31.484,
+  "download": 63260629.64739234,
+  "upload": 21290619.53514524,
+  "ping": 50.744,
   "server": {
-    "url": "http://speedtest-01.omnitel.biz:8080/speedtest/upload.php",
-    "lat": "43.1427",
-    "lon": "-93.0044",
-    "name": "Nora Springs, IA",
+    "url": "http://speed-server1.summit-broadband.com:8080/speedtest/upload.php",
+    "lat": "28.4158",
+    "lon": "-81.2989",
+    "name": "Orlando, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "OmniTel Communications",
-    "id": "63850",
-    "host": "speedtest-01.omnitel.biz:8080",
-    "d": 322.21554952393177,
-    "latency": 31.484
+    "sponsor": "Summit Broadband",
+    "id": "28307",
+    "host": "speed-server1.summit-broadband.com:8080",
+    "d": 1950.3507744991705,
+    "latency": 50.744
   },
-  "timestamp": "2027-01-01T03:54:54.482514Z",
-  "bytes_sent": 30547968,
-  "bytes_received": 122698916,
-  "share": "http://www.speedtest.net/result/20087538761.png",
+  "timestamp": "2027-01-01T03:59:53.628370Z",
+  "bytes_sent": 26738688,
+  "bytes_received": 79253456,
+  "share": "http://www.speedtest.net/result/20087544690.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-01T03:55:16Z",
+  "recorded_at": "2027-01-01T04:00:16Z",
   "host": "r510"
 }
