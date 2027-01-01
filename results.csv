@@ -7681,3 +7681,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-01T07:09:55.171135Z,r510,50.362,91.596,23.184,73659,"Byron Center, MI","Interconnecx, LLC","Byron Center, MI, US",,http://www.speedtest.net/result/20087799929.png
 2027-01-01T07:14:54.942210Z,r510,23.554,100.667,23.749,2406,"Allendale, MI",Spectrum,"Allendale, MI, US",,http://www.speedtest.net/result/20087807837.png
 2027-01-01T07:19:54.487462Z,r510,24.153,103.856,23.820,2406,"Allendale, MI",Spectrum,"Allendale, MI, US",,http://www.speedtest.net/result/20087815160.png
+2027-01-01T07:24:55.017218Z,r510,40.394,104.975,23.602,2406,"Allendale, MI",Spectrum,"Allendale, MI, US",,http://www.speedtest.net/result/20087822409.png
