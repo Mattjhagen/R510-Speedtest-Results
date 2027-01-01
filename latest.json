@@ -1,7 +1,7 @@
 {
-  "download": 69947354.3882113,
-  "upload": 23984650.34580136,
-  "ping": 56.051,
+  "download": 73076092.57768057,
+  "upload": 23475584.73368277,
+  "ping": 50.361,
   "server": {
     "url": "http://ssrb-ict-irs-prod-speedtest-01.server.ufl.edu:8080/speedtest/upload.php",
     "lat": "29.6516",
@@ -13,12 +13,12 @@
     "id": "31407",
     "host": "ssrb-ict-irs-prod-speedtest-01.server.ufl.edu:8080",
     "d": 1780.8897215962013,
-    "latency": 56.051
+    "latency": 50.361
   },
-  "timestamp": "2027-01-01T15:19:58.250904Z",
-  "bytes_sent": 30121984,
-  "bytes_received": 87522056,
-  "share": "http://www.speedtest.net/result/20088800393.png",
+  "timestamp": "2027-01-01T15:24:57.895512Z",
+  "bytes_sent": 29466624,
+  "bytes_received": 91525896,
+  "share": "http://www.speedtest.net/result/20088813307.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-01T15:20:20Z",
+  "recorded_at": "2027-01-01T15:25:20Z",
   "host": "r510"
 }
