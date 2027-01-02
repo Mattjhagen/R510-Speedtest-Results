@@ -8046,3 +8046,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-02T13:35:01.018686Z,r510,55.866,66.483,23.798,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20091395943.png
 2027-01-02T13:40:01.534528Z,r510,61.247,54.761,24.623,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20091409742.png
 2027-01-02T13:45:01.795292Z,r510,86.188,87.031,19.541,10161,"Orlando, FL",CenturyLink,"Orlando, FL, US",,http://www.speedtest.net/result/20091424782.png
+2027-01-02T13:50:01.680894Z,r510,51.289,65.477,11.630,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20091439425.png
