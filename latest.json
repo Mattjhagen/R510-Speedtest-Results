@@ -1,7 +1,7 @@
 {
-  "download": 91457799.87608908,
-  "upload": 22903451.33235666,
-  "ping": 27.681,
+  "download": 100495069.39724372,
+  "upload": 23157914.226179767,
+  "ping": 26.424,
   "server": {
     "url": "http://speedtest.mereofiber.com:8080/speedtest/upload.php",
     "lat": "44.8480",
@@ -13,12 +13,12 @@
     "id": "76287",
     "host": "speedtest.mereofiber.com:8080",
     "d": 461.5955970289501,
-    "latency": 27.681
+    "latency": 26.424
   },
-  "timestamp": "2027-01-02T09:05:00.401157Z",
-  "bytes_sent": 28663808,
-  "bytes_received": 114556540,
-  "share": "http://www.speedtest.net/result/20090764478.png",
+  "timestamp": "2027-01-02T09:10:00.182202Z",
+  "bytes_sent": 29589504,
+  "bytes_received": 126880384,
+  "share": "http://www.speedtest.net/result/20090773971.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-02T09:05:23Z",
+  "recorded_at": "2027-01-02T09:10:22Z",
   "host": "r510"
 }
