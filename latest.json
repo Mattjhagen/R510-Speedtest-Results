@@ -1,24 +1,24 @@
 {
-  "download": 180670265.24764845,
-  "upload": 21146823.9419458,
-  "ping": 28.454,
+  "download": 89381164.64481856,
+  "upload": 23086431.51259353,
+  "ping": 29.897,
   "server": {
-    "url": "http://speedtest.summithq.com:8080/speedtest/upload.php",
-    "lat": "41.8369",
-    "lon": "-87.6847",
-    "name": "Chicago, IL",
+    "url": "http://speedtest.mereofiber.com:8080/speedtest/upload.php",
+    "lat": "44.8480",
+    "lon": "-93.1387",
+    "name": "Minneapolis, MN",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Summit",
-    "id": "72724",
-    "host": "speedtest.summithq.com:8080",
-    "d": 691.601103150883,
-    "latency": 28.454
+    "sponsor": "Mereo Fiber",
+    "id": "76287",
+    "host": "speedtest.mereofiber.com:8080",
+    "d": 461.5955970289501,
+    "latency": 29.897
   },
-  "timestamp": "2027-01-02T06:54:57.838504Z",
-  "bytes_sent": 3751936,
-  "bytes_received": 226147466,
-  "share": "http://www.speedtest.net/result/20090528973.png",
+  "timestamp": "2027-01-02T06:59:58.459793Z",
+  "bytes_sent": 28934144,
+  "bytes_received": 111884394,
+  "share": "http://www.speedtest.net/result/20090537387.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-02T06:55:11Z",
+  "recorded_at": "2027-01-02T07:00:21Z",
   "host": "r510"
 }
