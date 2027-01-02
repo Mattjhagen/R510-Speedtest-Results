@@ -7913,3 +7913,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-02T02:29:58.245934Z,r510,,57.134,31.908,77495,"Ashburn, VA",poohslab,"Ashburn, VA, US",,http://www.speedtest.net/result/20090131196.png
 2027-01-02T02:34:57.982555Z,r510,,71.614,20.260,77495,"Ashburn, VA",poohslab,"Ashburn, VA, US",,http://www.speedtest.net/result/20090137966.png
 2027-01-02T02:39:58.195718Z,r510,,43.406,32.165,77495,"Ashburn, VA",poohslab,"Ashburn, VA, US",,http://www.speedtest.net/result/20090144671.png
+2027-01-02T02:44:57.915273Z,r510,,43.304,26.831,77495,"Ashburn, VA",poohslab,"Ashburn, VA, US",,http://www.speedtest.net/result/20090152020.png
