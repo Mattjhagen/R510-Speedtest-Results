@@ -7965,3 +7965,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-02T06:49:58.165514Z,r510,19.67,239.120,20.981,72724,"Chicago, IL",Summit,"Chicago, IL, US",,http://www.speedtest.net/result/20090520808.png
 2027-01-02T06:54:57.838504Z,r510,28.454,180.670,21.147,72724,"Chicago, IL",Summit,"Chicago, IL, US",,http://www.speedtest.net/result/20090528973.png
 2027-01-02T06:59:58.459793Z,r510,29.897,89.381,23.086,76287,"Minneapolis, MN",Mereo Fiber,"Minneapolis, MN, US",,http://www.speedtest.net/result/20090537387.png
+2027-01-02T07:04:57.563146Z,r510,28.114,101.166,22.733,76287,"Minneapolis, MN",Mereo Fiber,"Minneapolis, MN, US",,http://www.speedtest.net/result/20090545873.png
