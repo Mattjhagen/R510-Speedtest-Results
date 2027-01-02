@@ -8074,3 +8074,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-02T15:55:03.345898Z,r510,68.259,56.904,27.325,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20091809942.png
 2027-01-02T16:00:02.958136Z,r510,63.48,44.104,11.051,10148,"Fort Myers, FL",CenturyLink,"Fort Myers, FL, US",,http://www.speedtest.net/result/20091824893.png
 2027-01-02T16:05:03.932895Z,r510,62.651,74.460,9.469,10148,"Fort Myers, FL",CenturyLink,"Fort Myers, FL, US",,http://www.speedtest.net/result/20091840240.png
+2027-01-02T16:10:02.754600Z,r510,63.227,89.086,17.182,10148,"Fort Myers, FL",CenturyLink,"Fort Myers, FL, US",,http://www.speedtest.net/result/20091854444.png
