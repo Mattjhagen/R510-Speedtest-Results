@@ -7959,3 +7959,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-02T06:19:57.847455Z,r510,20.536,133.194,27.832,72724,"Chicago, IL",Summit,"Chicago, IL, US",,http://www.speedtest.net/result/20090471522.png
 2027-01-02T06:24:57.715171Z,r510,22.841,206.701,23.526,72724,"Chicago, IL",Summit,"Chicago, IL, US",,http://www.speedtest.net/result/20090479619.png
 2027-01-02T06:29:58.377333Z,r510,20.999,213.435,20.792,72724,"Chicago, IL",Summit,"Chicago, IL, US",,http://www.speedtest.net/result/20090487486.png
+2027-01-02T06:34:58.384159Z,r510,20.703,177.360,15.619,72724,"Chicago, IL",Summit,"Chicago, IL, US",,http://www.speedtest.net/result/20090495506.png
