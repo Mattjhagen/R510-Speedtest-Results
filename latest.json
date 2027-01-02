@@ -1,6 +1,6 @@
 {
-  "download": 43304277.74031659,
-  "upload": 26830656.816111926,
+  "download": 48471055.75730127,
+  "upload": 35165821.05441014,
   "ping": null,
   "server": {
     "url": "http://speedtest2.poohslab.xyz:8080/speedtest/upload.php",
@@ -15,10 +15,10 @@
     "d": 1586.0100810102185,
     "latency": null
   },
-  "timestamp": "2027-01-02T02:44:57.915273Z",
-  "bytes_sent": 6365184,
-  "bytes_received": 60873975,
-  "share": "http://www.speedtest.net/result/20090152020.png",
+  "timestamp": "2027-01-02T02:49:58.019127Z",
+  "bytes_sent": 8716288,
+  "bytes_received": 68685282,
+  "share": "http://www.speedtest.net/result/20090158570.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-02T02:45:14Z",
+  "recorded_at": "2027-01-02T02:50:15Z",
   "host": "r510"
 }
