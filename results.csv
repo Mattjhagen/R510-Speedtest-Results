@@ -8079,3 +8079,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-02T16:20:03.454407Z,r510,61.684,73.457,19.810,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20091885147.png
 2027-01-02T16:25:03.453420Z,r510,58.942,86.558,16.837,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20091900186.png
 2027-01-02T16:30:03.505528Z,r510,60.118,86.349,6.861,14237,"Miami, FL",Frontier,"Miami, FL, US",,http://www.speedtest.net/result/20091915265.png
+2027-01-02T16:35:03.403160Z,r510,63.548,74.850,11.904,10148,"Fort Myers, FL",CenturyLink,"Fort Myers, FL, US",,http://www.speedtest.net/result/20091930269.png
