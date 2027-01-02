@@ -1,24 +1,24 @@
 {
-  "download": 63646451.270381175,
-  "upload": 10373805.405374933,
-  "ping": 63.841,
+  "download": 82300478.59361075,
+  "upload": 23690177.11987289,
+  "ping": 49.267,
   "server": {
-    "url": "http://speedtest-florida.hyperfiber.com:8080/speedtest/upload.php",
-    "lat": "26.6409",
-    "lon": "-81.8606",
-    "name": "Ft Myers, FL",
+    "url": "http://speed-server1.summit-broadband.com:8080/speedtest/upload.php",
+    "lat": "28.4158",
+    "lon": "-81.2989",
+    "name": "Orlando, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "RippleFiber",
-    "id": "69422",
-    "host": "speedtest-florida.hyperfiber.com:8080",
-    "d": 2074.6113639499617,
-    "latency": 63.841
+    "sponsor": "Summit Broadband",
+    "id": "28307",
+    "host": "speed-server1.summit-broadband.com:8080",
+    "d": 1950.3507744991705,
+    "latency": 49.267
   },
-  "timestamp": "2027-01-02T12:55:00.715765Z",
-  "bytes_sent": 3522560,
-  "bytes_received": 93501628,
-  "share": "http://www.speedtest.net/result/20091286218.png",
+  "timestamp": "2027-01-02T13:00:01.643471Z",
+  "bytes_sent": 30720000,
+  "bytes_received": 103079076,
+  "share": "http://www.speedtest.net/result/20091298995.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-02T12:55:48Z",
+  "recorded_at": "2027-01-02T13:00:31Z",
   "host": "r510"
 }
