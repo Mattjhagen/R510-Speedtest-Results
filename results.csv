@@ -8000,3 +8000,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-02T09:44:59.941451Z,r510,28.34,84.090,23.546,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20090845039.png
 2027-01-02T09:49:59.929506Z,r510,33.758,91.584,23.338,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20090855238.png
 2027-01-02T09:54:59.976606Z,r510,29.986,97.812,22.993,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20090865522.png
+2027-01-02T10:00:00.123912Z,r510,64.008,74.147,16.370,69422,"Ft Myers, FL",RippleFiber,"Ft Myers, FL, US",,http://www.speedtest.net/result/20090876696.png

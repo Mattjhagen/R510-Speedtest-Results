@@ -1,24 +1,24 @@
 {
-  "download": 97811922.53368156,
-  "upload": 22992744.123433214,
-  "ping": 29.986,
+  "download": 74147042.71549468,
+  "upload": 16370152.587863287,
+  "ping": 64.008,
   "server": {
-    "url": "http://speedtest.minneapolis.intrepidfiber.com:8080/speedtest/upload.php",
-    "lat": "44.8480",
-    "lon": "-93.1387",
-    "name": "Minneapolis, MN",
+    "url": "http://speedtest-florida.hyperfiber.com:8080/speedtest/upload.php",
+    "lat": "26.6409",
+    "lon": "-81.8606",
+    "name": "Ft Myers, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "T-Mobile Fiber | Intrepid",
-    "id": "61280",
-    "host": "speedtest.minneapolis.intrepidfiber.com:8080",
-    "d": 461.5955970289501,
-    "latency": 29.986
+    "sponsor": "RippleFiber",
+    "id": "69422",
+    "host": "speedtest-florida.hyperfiber.com:8080",
+    "d": 2074.6113639499617,
+    "latency": 64.008
   },
-  "timestamp": "2027-01-02T09:54:59.976606Z",
-  "bytes_sent": 29483008,
-  "bytes_received": 124256774,
-  "share": "http://www.speedtest.net/result/20090865522.png",
+  "timestamp": "2027-01-02T10:00:00.123912Z",
+  "bytes_sent": 3899392,
+  "bytes_received": 92977022,
+  "share": "http://www.speedtest.net/result/20090876696.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-02T09:55:23Z",
+  "recorded_at": "2027-01-02T10:00:45Z",
   "host": "r510"
 }
