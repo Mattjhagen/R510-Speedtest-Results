@@ -7997,3 +7997,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-02T09:29:59.687637Z,r510,28.5,88.410,23.477,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20090813881.png
 2027-01-02T09:35:00.250883Z,r510,26.768,85.428,23.940,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20090824089.png
 2027-01-02T09:40:00.201072Z,r510,26.501,55.856,23.709,76287,"Minneapolis, MN",Mereo Fiber,"Minneapolis, MN, US",,http://www.speedtest.net/result/20090834454.png
+2027-01-02T09:44:59.941451Z,r510,28.34,84.090,23.546,61280,"Minneapolis, MN",T-Mobile Fiber | Intrepid,"Minneapolis, MN, US",,http://www.speedtest.net/result/20090845039.png
