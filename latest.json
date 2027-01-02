@@ -1,24 +1,24 @@
 {
-  "download": 98916185.74005099,
-  "upload": 23091235.37203082,
-  "ping": 37.211,
+  "download": 96313541.11318517,
+  "upload": 23721275.025651522,
+  "ping": 28.554,
   "server": {
-    "url": "http://speedtest.mereofiber.com:8080/speedtest/upload.php",
+    "url": "http://speedtest.minneapolis.intrepidfiber.com:8080/speedtest/upload.php",
     "lat": "44.8480",
     "lon": "-93.1387",
     "name": "Minneapolis, MN",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Mereo Fiber",
-    "id": "76287",
-    "host": "speedtest.mereofiber.com:8080",
+    "sponsor": "T-Mobile Fiber | Intrepid",
+    "id": "61280",
+    "host": "speedtest.minneapolis.intrepidfiber.com:8080",
     "d": 461.5955970289501,
-    "latency": 37.211
+    "latency": 28.554
   },
-  "timestamp": "2027-01-02T07:14:57.891690Z",
-  "bytes_sent": 29229056,
-  "bytes_received": 123771162,
-  "share": "http://www.speedtest.net/result/20090563365.png",
+  "timestamp": "2027-01-02T07:19:57.682400Z",
+  "bytes_sent": 29851648,
+  "bytes_received": 121116048,
+  "share": "http://www.speedtest.net/result/20090571708.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-02T07:15:20Z",
+  "recorded_at": "2027-01-02T07:20:20Z",
   "host": "r510"
 }
