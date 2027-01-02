@@ -1,24 +1,24 @@
 {
-  "download": 73933677.37864946,
-  "upload": 15885646.783284726,
-  "ping": 61.789,
+  "download": 49618166.24480725,
+  "upload": 27443096.829778865,
+  "ping": null,
   "server": {
-    "url": "http://speedtest.netafy.com:8080/speedtest/upload.php",
-    "lat": "42.9956",
-    "lon": "-71.4548",
-    "name": "Manchester, NH",
+    "url": "http://speedtest2.poohslab.xyz:8080/speedtest/upload.php",
+    "lat": "39.0438",
+    "lon": "-77.4874",
+    "name": "Ashburn, VA",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Netafy Broadband",
-    "id": "72757",
-    "host": "speedtest.netafy.com:8080",
-    "d": 2023.2625387926769,
-    "latency": 61.789
+    "sponsor": "poohslab",
+    "id": "77495",
+    "host": "speedtest2.poohslab.xyz:8080",
+    "d": 1586.0100810102185,
+    "latency": null
   },
-  "timestamp": "2027-01-02T00:54:57.870741Z",
-  "bytes_sent": 3407872,
-  "bytes_received": 92697588,
-  "share": "http://www.speedtest.net/result/20090003570.png",
+  "timestamp": "2027-01-02T00:59:58.372948Z",
+  "bytes_sent": 12206080,
+  "bytes_received": 62745435,
+  "share": "http://www.speedtest.net/result/20090010045.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-02T00:55:12Z",
+  "recorded_at": "2027-01-02T01:00:15Z",
   "host": "r510"
 }
