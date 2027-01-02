@@ -8029,3 +8029,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-02T12:09:59.904391Z,r510,64.362,43.107,17.481,69422,"Ft Myers, FL",RippleFiber,"Ft Myers, FL, US",,http://www.speedtest.net/result/20091171356.png
 2027-01-02T12:15:00.346702Z,r510,66.38,65.701,17.503,69422,"Ft Myers, FL",RippleFiber,"Ft Myers, FL, US",,http://www.speedtest.net/result/20091184530.png
 2027-01-02T12:19:59.666536Z,r510,63.296,42.846,13.708,69422,"Ft Myers, FL",RippleFiber,"Ft Myers, FL, US",,http://www.speedtest.net/result/20091196666.png
+2027-01-02T12:24:59.548115Z,r510,63.151,65.816,16.751,69422,"Ft Myers, FL",RippleFiber,"Ft Myers, FL, US",,http://www.speedtest.net/result/20091209015.png
