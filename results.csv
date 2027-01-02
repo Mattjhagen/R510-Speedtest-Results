@@ -7894,3 +7894,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-02T00:54:57.870741Z,r510,61.789,73.934,15.886,72757,"Manchester, NH",Netafy Broadband,"Manchester, NH, US",,http://www.speedtest.net/result/20090003570.png
 2027-01-02T00:59:58.372948Z,r510,,49.618,27.443,77495,"Ashburn, VA",poohslab,"Ashburn, VA, US",,http://www.speedtest.net/result/20090010045.png
 2027-01-02T01:04:57.775016Z,r510,,53.481,28.053,77495,"Ashburn, VA",poohslab,"Ashburn, VA, US",,http://www.speedtest.net/result/20090016997.png
+2027-01-02T01:09:57.651814Z,r510,,60.044,38.635,77495,"Ashburn, VA",poohslab,"Ashburn, VA, US",,http://www.speedtest.net/result/20090023608.png
