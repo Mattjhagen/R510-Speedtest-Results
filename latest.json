@@ -1,24 +1,24 @@
 {
-  "download": 54760714.0069603,
-  "upload": 24623160.501187414,
-  "ping": 61.247,
+  "download": 87030977.47369342,
+  "upload": 19541280.23723511,
+  "ping": 86.188,
   "server": {
-    "url": "http://speed-server1.summit-broadband.com:8080/speedtest/upload.php",
+    "url": "http://orlando.speedtest.centurylink.net:8080/speedtest/upload.php",
     "lat": "28.4158",
     "lon": "-81.2989",
     "name": "Orlando, FL",
     "country": "United States",
     "cc": "US",
-    "sponsor": "Summit Broadband",
-    "id": "28307",
-    "host": "speed-server1.summit-broadband.com:8080",
+    "sponsor": "CenturyLink",
+    "id": "10161",
+    "host": "orlando.speedtest.centurylink.net:8080",
     "d": 1950.3507744991705,
-    "latency": 61.247
+    "latency": 86.188
   },
-  "timestamp": "2027-01-02T13:40:01.534528Z",
-  "bytes_sent": 30949376,
-  "bytes_received": 68770156,
-  "share": "http://www.speedtest.net/result/20091409742.png",
+  "timestamp": "2027-01-02T13:45:01.795292Z",
+  "bytes_sent": 24625152,
+  "bytes_received": 110253774,
+  "share": "http://www.speedtest.net/result/20091424782.png",
   "client": {
     "lat": "41.2442",
     "lon": "-95.9599",
@@ -30,6 +30,6 @@
     "loggedin": "0",
     "country": "US"
   },
-  "recorded_at": "2027-01-02T13:40:24Z",
+  "recorded_at": "2027-01-02T13:45:25Z",
   "host": "r510"
 }
