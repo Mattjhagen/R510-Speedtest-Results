@@ -8069,3 +8069,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-02T15:30:02.837516Z,r510,48.768,59.132,23.210,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20091735981.png
 2027-01-02T15:35:03.337391Z,r510,60.877,63.361,23.255,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20091750845.png
 2027-01-02T15:40:03.308340Z,r510,63.419,70.052,27.333,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20091765511.png
+2027-01-02T15:45:03.130592Z,r510,49.532,62.350,15.438,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20091780960.png
