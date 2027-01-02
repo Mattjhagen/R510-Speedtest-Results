@@ -8040,3 +8040,4 @@ timestamp,host,ping_ms,download_mbps,upload_mbps,server_id,server_name,server_sp
 2027-01-02T13:05:01.168898Z,r510,49.573,65.089,28.250,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20091312478.png
 2027-01-02T13:10:00.665028Z,r510,59.895,63.897,28.537,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20091325899.png
 2027-01-02T13:15:01.034476Z,r510,56.597,55.239,23.538,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20091340097.png
+2027-01-02T13:20:00.838853Z,r510,73.552,58.041,27.239,28307,"Orlando, FL",Summit Broadband,"Orlando, FL, US",,http://www.speedtest.net/result/20091353750.png
